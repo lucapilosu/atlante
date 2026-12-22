@@ -14,3 +14,4 @@ Registri delle verifiche delle voci di base su fonti specifiche, con gli script 
 - `applica.py data/atlante.json <registro> "<nota editoriale>"`: applica il registro. Si può rilanciare: ogni volta riparte dallo stato attuale della voce.
 - Avanzamento: `python3 tools/verifica/da_fare.py`.
 - `../voci/nuove_v068.json`: 23 voci nuove della v0.68; lo stesso file serve a `tools/voci/inserisci.py` (crea le voci) e ad `applica.py` (fonti e nota).
+- `registro_v080.py` → `registro_v080.json`: seconda fonte indipendente per le 38 attestazioni tecniche e per le 55 voci di rilevanza 1 con un solo editore o con dettagli non verificati (v0.80). Si applica con `integra.py`, che conserva la nota precedente, aggiunge il riscontro e toglie dall’elenco le fonti rimaste senza voci.

@@ -1,5 +1,15 @@
 # Registro delle versioni
 
+## v0.80 · 22 dicembre 2026
+
+- **Vista Tecnologia verificata**: tutte le 38 attestazioni hanno ora almeno due fonti (prima 32 ne avevano una sola) e una nota con l'esito. Tolta la fonte Wikipedia della bussola, sostituita da tre fonti; data della bussola riportata ad affidabilità media.
+- **Seconda fonte di un altro editore per le 50 voci più importanti che ne avevano uno solo**, dall'Impero ottomano alla Guerra fredda. Ora tutte le 127 voci di rilevanza 1 hanno almeno due editori.
+- **Dettagli non verificati** nelle voci più importanti: da 10 a 3 (commerci abbasidi, inizio degli Inca nel 1200, missioni cristiane dopo il IV secolo).
+- **Correzioni**: la Dichiarazione d'indipendenza americana non «apre» la guerra, iniziata già nel 1775; più prudente il legame tra la stampa di Gutenberg e quella asiatica, che è dibattuto.
+- Dove le fonti danno date diverse (Taj Mahal, Grande depressione, età vichinga, Tal-i Iblis e altre) la nota lo dice.
+- Pulizia: tolte le scritte «prototipo», «laboratorio» e «fonti di partenza», testo a piè di pagina e README aggiornati, tolte 16 fonti che non servivano più a nessuna voce.
+- Registro in `tools/verifica/registro_v080.json`, applicato con il nuovo `integra.py`. Test nuovo T67.
+
 ## Pilu Sports Almanac v0.7 · 27 novembre 2026
 
 - **Albi delle coppe di club** (421 righe in più, 2.958 in tutto), con vincitore, punteggio della finale e finalista:

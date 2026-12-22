@@ -1,6 +1,6 @@
 # Atlante storico del mondo
 
-Atlante storico interattivo: mappa, timeline e schede per esplorare che cosa accadeva nel mondo nello stesso periodo, dalla preistoria a oggi. Progetto personale, in fase di prototipo.
+Atlante storico interattivo: mappa, timeline e schede per esplorare che cosa accadeva nel mondo nello stesso periodo, dalla preistoria a oggi. Progetto personale.
 
 Sito: https://lucapilosu.github.io/atlante/
 
@@ -37,6 +37,8 @@ I test avviano un piccolo server locale (la cartografia di dettaglio si carica c
 Cartografia: Natural Earth (dominio pubblico), via world-atlas di Mike Bostock (licenza ISC).
 
 ## Note sui contenuti
-Coordinate, aree e cronologie sono indicative: le aree storiche sono ricostruzioni approssimative, non confini certi, e diverse voci sono ancora da verificare sulle fonti.
+Coordinate e aree sono indicative: le aree storiche sono ricostruzioni approssimative, non confini. Le cronologie possono variare da una fonte all’altra: ogni voce indica quanto è affidabile la datazione (solida, indicativa, discussa).
 
-Dalla v0.49 l’atlante ha una base di storia mondiale bilanciata (13 aree, 8 periodi, dal Neolitico a oggi) e approfondimenti su Sardegna, Maya e Yucatán, Rapa Nui e Italia. Lo stato di ogni voce è nel campo `editorial_status`: `base-draft` indica una sintesi di livello manuale con un riferimento generale (OpenStax World History, ed eventualmente UNESCO), non verificata riga per riga; `deep-dive-sourced` indica una voce di approfondimento con fonti specifiche. Ogni voce ha anche `layer`, `relevance` (1–3), `world_area` e, se c’è, `focus`.
+L’atlante copre la storia mondiale in 13 aree, dal Neolitico a oggi, con approfondimenti su Sardegna, Maya e Yucatán, Rapa Nui e Italia. Tutte le 580 voci e le 38 attestazioni tecniche hanno almeno una fonte specifica; dalla v0.80 le 127 voci più importanti (`relevance` 1) e tutte le attestazioni tecniche hanno fonti di almeno due editori diversi. In qualche caso la seconda fonte è un comunicato o una scheda sullo stesso studio: la nota lo dice. Il campo `notes` riporta che cosa è stato riscontrato, dove le fonti non concordano e che cosa resta da verificare.
+
+Campi principali: `editorial_status` (`source-checked` o `deep-dive-sourced`), `verified_on`, `layer`, `relevance` (1–3), `world_area` e, se c’è, `focus`. Strumenti e registri delle verifiche: `tools/verifica/`.

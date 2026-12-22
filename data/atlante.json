@@ -11,7 +11,7 @@
   }
  },
  "dataset_version": "1.2",
- "update_date": "2026-11-25",
+ "update_date": "2026-12-22",
  "description": "Atlante storico globale: ampliamento comparativo di civiltà, religioni, reti commerciali, scienza, tecnologia e trasformazioni politiche.",
  "date_convention": "ISO 8601-like signed year: negative = BCE, positive = CE; year 0 is not used in display.",
  "entities": [
@@ -776,10 +776,11 @@
    "source_ids": [
     "src-v-the-metropolitan-museum-of-art-the-achaemenid-pe",
     "src-met-achaemenid",
-    "src-met-iran-1000-1"
+    "src-met-iran-1000-1",
+    "src-v-world-history-encyclopedia-achaemenid-empire"
    ],
    "editorial_status": "source-checked",
-   "notes": "Verificata il 23/11/2026: Confermati 550–330 a.C., Ciro II, il consolidamento sotto Dario I con satrapie e strade, Susa e Persepoli come centri dinastici, la fine con Alessandro Magno; l’impero era il più grande che il mondo antico avesse visto.",
+   "notes": "Verificata il 23/11/2026: Confermati 550–330 a.C., Ciro II, il consolidamento sotto Dario I con satrapie e strade, Susa e Persepoli come centri dinastici, la fine con Alessandro Magno; l’impero era il più grande che il mondo antico avesse visto. Riscontro del 22/12/2026: fondazione di Ciro II intorno al 550 a.C., venti satrapie sotto Dario I, rete stradale con stazioni per i corrieri.",
    "related_entity_labels": [
     "Impero accadico (voce della tranche precedente, da integrare)",
     "Egitto dinastico (voce della tranche precedente, da integrare)"
@@ -808,7 +809,7 @@
      "l": "CC BY-SA 3.0"
     }
    ],
-   "verified_on": "2026-11-23"
+   "verified_on": "2026-12-22"
   },
   {
    "id": "state-italy-kingdom",
@@ -1552,10 +1553,11 @@
     "src-v-penn-museum-expedition-magazine-who-were-the-may",
     "src-smithsonian-maya",
     "src-unesco-tikal",
-    "src-unesco-calakmul"
+    "src-unesco-calakmul",
+    "src-v-smithsonian-national-museum-of-the-american-indi-4"
    ],
    "editorial_status": "source-checked",
-   "notes": "Verificata il 23/11/2026: Confermati il Preclassico antico (circa 2000–1000 a.C., prima dei regni), i primi regni dal 1000 a.C. circa, il Classico (circa 250–900 d.C.) con iscrizioni geroglifiche regali, il Postclassico dal 900 d.C. e la conquista spagnola dal 1524 al 1697, quando caddero gli ultimi stati Maya indipendenti. La fonte parla di regni indipendenti più che di città-stato. Non verificato sulle fonti: calendari e astronomia (non trattati nella fonte consultata).",
+   "notes": "Verificata il 23/11/2026: Confermati il Preclassico antico (circa 2000–1000 a.C., prima dei regni), i primi regni dal 1000 a.C. circa, il Classico (circa 250–900 d.C.) con iscrizioni geroglifiche regali, il Postclassico dal 900 d.C. e la conquista spagnola dal 1524 al 1697, quando caddero gli ultimi stati Maya indipendenti. La fonte parla di regni indipendenti più che di città-stato. Riscontro del 22/12/2026: calendari Haab (365 giorni) e Tzolk’in (260), combinati in un ciclo di 52 anni e basati sull’osservazione del cielo.",
    "map_note": "Punto rappresentativo per orientamento; non indica confini o distribuzione territoriale.",
    "focus": "maya",
    "layer": "civilta",
@@ -1581,7 +1583,7 @@
      "l": "CC BY-SA 3.0"
     }
    ],
-   "verified_on": "2026-11-23"
+   "verified_on": "2026-12-22"
   },
   {
    "id": "site-tikal",
@@ -2002,10 +2004,11 @@
    "key_sites": [],
    "related_entities": [],
    "source_ids": [
-    "src-v-encyclopaedia-britannica-india-the-indus-civiliz"
+    "src-v-encyclopaedia-britannica-india-the-indus-civiliz",
+    "src-v-world-history-encyclopedia-indus-valley-civiliza"
    ],
    "editorial_status": "source-checked",
-   "notes": "Verificata il 23/11/2026: Britannica colloca la fase matura tra il 2600–2500 a.C. e circa il 2000 a.C., con una fase tarda che arriva verso il 1700 a.C.; l’intervallo 2600–1900 a.C. dell’atlante corrisponde alla fase urbana matura più usata nei manuali. Non verificato sulle fonti: sistema di pesi e scrittura non decifrata, non letti nell’estratto della fonte consultato.",
+   "notes": "Verificata il 23/11/2026: Britannica colloca la fase matura tra il 2600–2500 a.C. e circa il 2000 a.C., con una fase tarda che arriva verso il 1700 a.C.; l’intervallo 2600–1900 a.C. dell’atlante corrisponde alla fase urbana matura più usata nei manuali. Riscontro del 22/12/2026: pesi di pietra standardizzati, scrittura non ancora decifrata, città a griglia; questa fonte fa iniziare la fase matura verso il 2800 a.C.",
    "layer": "civilta",
    "relevance": 1,
    "world_area": "AM",
@@ -2029,7 +2032,7 @@
      "l": "CC BY-SA 3.0"
     }
    ],
-   "verified_on": "2026-11-23"
+   "verified_on": "2026-12-22"
   },
   {
    "id": "civilization-shang",
@@ -2105,10 +2108,11 @@
     "civilization-shang"
    ],
    "source_ids": [
-    "src-v-encyclopaedia-britannica-zhou-dynasty"
+    "src-v-encyclopaedia-britannica-zhou-dynasty",
+    "src-v-world-history-encyclopedia-ancient-chinese-philo"
    ],
    "editorial_status": "source-checked",
-   "notes": "Verificata il 23/11/2026: Confermato 1046–256 a.C.: Zhou occidentali fino al 771 a.C., poi Zhou orientali con il periodo delle Primavere e degli Autunni (770–476) e degli Stati Combattenti (475–221), quando maturano le «cento scuole» di pensiero.",
+   "notes": "Verificata il 23/11/2026: Confermato 1046–256 a.C.: Zhou occidentali fino al 771 a.C., poi Zhou orientali con il periodo delle Primavere e degli Autunni (770–476) e degli Stati Combattenti (475–221), quando maturano le «cento scuole» di pensiero. Riscontro del 22/12/2026: 1046–256 a.C., Zhou occidentali fino al 771; le «cento scuole» maturano tra Primavere e Autunni e Stati Combattenti.",
    "layer": "civilta",
    "relevance": 1,
    "world_area": "AE",
@@ -2132,7 +2136,7 @@
      "l": "CC0"
     }
    ],
-   "verified_on": "2026-11-23"
+   "verified_on": "2026-12-22"
   },
   {
    "id": "civilization-maurya",
@@ -2367,10 +2371,11 @@
    "related_entities": [],
    "source_ids": [
     "src-v-encyclopaedia-britannica-abbasid-caliphate",
-    "src-v-smarthistory-the-abbasids-7501258"
+    "src-v-smarthistory-the-abbasids-7501258",
+    "src-v-world-history-encyclopedia-islamic-caliphates"
    ],
    "editorial_status": "source-checked",
-   "notes": "Verificata il 23/11/2026: Confermati 750–1258: gli Abbasidi rovesciano gli Omayyadi nel 750 e governano fino alla presa mongola di Baghdad nel 1258; la capitale passa da Damasco a Kufa e poi a Baghdad, fondata da al-Mansur nel 762. Dopo il 1258 un califfato abbaside solo nominale continua al Cairo fino al 1517. Non verificato sulle fonti: la circolazione di testi e saperi (Casa della Sapienza) non è trattata negli estratti consultati.",
+   "notes": "Verificata il 23/11/2026: Confermati 750–1258: gli Abbasidi rovesciano gli Omayyadi nel 750 e governano fino alla presa mongola di Baghdad nel 1258; la capitale passa da Damasco a Kufa e poi a Baghdad, fondata da al-Mansur nel 762. Dopo il 1258 un califfato abbaside solo nominale continua al Cairo fino al 1517. Riscontro del 22/12/2026: la Casa della Sapienza di Baghdad, dove le opere greche furono tradotte in arabo. Non verificato sulle fonti: le reti commerciali, non trattate negli estratti consultati.",
    "layer": "civilta",
    "relevance": 1,
    "world_area": "AO",
@@ -2394,7 +2399,7 @@
      "l": "Public domain"
     }
    ],
-   "verified_on": "2026-11-23"
+   "verified_on": "2026-12-22"
   },
   {
    "id": "civilization-song",
@@ -2569,10 +2574,11 @@
    "source_ids": [
     "src-v-encyclopaedia-britannica-inca-history",
     "src-v-encyclopaedia-britannica-peru-history",
-    "src-smithsonian-inka-road"
+    "src-smithsonian-inka-road",
+    "src-v-world-history-encyclopedia-inca-civilization"
    ],
    "editorial_status": "source-checked",
-   "notes": "Verificata il 23/11/2026: La prima data sicura della storia dinastica inca è il 1438 (Pachacuti); l’espansione imperiale durò meno di un secolo, fino all’arrivo di Pizarro nel 1532, con la cattura e l’esecuzione di Atahualpa nel 1532–1533. Uno stato inca residuo resistette a Vilcabamba fino al 1572. Tolta la fonte turistica, sostituita da Britannica. Non verificato sulle fonti: l’inizio intorno al 1200 per le origini nella valle di Cusco (le fonti consultate non danno una data precisa prima del 1438).",
+   "notes": "Verificata il 23/11/2026: La prima data sicura della storia dinastica inca è il 1438 (Pachacuti); l’espansione imperiale durò meno di un secolo, fino all’arrivo di Pizarro nel 1532, con la cattura e l’esecuzione di Atahualpa nel 1532–1533. Uno stato inca residuo resistette a Vilcabamba fino al 1572. Tolta la fonte turistica, sostituita da Britannica. Riscontro del 22/12/2026: Cusco diventa un centro importante tra il 1000 e il 1400 circa; vittoria sui Chanca nel 1438, caduta di Cusco nel 1533. Non verificato sulle fonti: il 1200 come inizio: è compatibile con questo intervallo, ma resta una data convenzionale dell’atlante.",
    "map_note": "Ancora geografica rappresentativa: non indica confini o controllo territoriale.",
    "layer": "civilta",
    "relevance": 1,
@@ -2597,7 +2603,7 @@
      "l": "Public domain"
     }
    ],
-   "verified_on": "2026-11-23"
+   "verified_on": "2026-12-22"
   },
   {
    "id": "civilization-ottoman",
@@ -2623,10 +2629,11 @@
    ],
    "source_ids": [
     "src-v-encyclopaedia-britannica-ottoman-empire",
-    "src-v-encyclopaedia-britannica-ottoman-empire-summary"
+    "src-v-encyclopaedia-britannica-ottoman-empire-summary",
+    "src-v-world-history-encyclopedia-ottoman-empire"
    ],
    "editorial_status": "source-checked",
-   "notes": "Verificata il 23/11/2026: Fondato da Osman I intorno al 1300 (1299 la data tradizionale), conquista Costantinopoli nel 1453 e ne fa la capitale; schierato con la Germania nella prima guerra mondiale, viene sciolto dai trattati del dopoguerra: il sultanato è abolito nel 1922. Aggiunto il punto sulla mappa a Istanbul.",
+   "notes": "Verificata il 23/11/2026: Fondato da Osman I intorno al 1300 (1299 la data tradizionale), conquista Costantinopoli nel 1453 e ne fa la capitale; schierato con la Germania nella prima guerra mondiale, viene sciolto dai trattati del dopoguerra: il sultanato è abolito nel 1922. Aggiunto il punto sulla mappa a Istanbul. Riscontro del 22/12/2026: 1299–1922, Costantinopoli conquistata nel 1453 e poi capitale; Anatolia, Balcani, Medio Oriente e Nord Africa.",
    "layer": "civilta",
    "relevance": 1,
    "world_area": "AO",
@@ -2650,7 +2657,7 @@
      "l": "Public domain"
     }
    ],
-   "verified_on": "2026-11-23"
+   "verified_on": "2026-12-22"
   },
   {
    "id": "civilization-ming",
@@ -2729,10 +2736,11 @@
    ],
    "source_ids": [
     "src-v-encyclopaedia-britannica-mughal-dynasty",
-    "src-v-encyclopaedia-britannica-mughal-dynasty-timeline"
+    "src-v-encyclopaedia-britannica-mughal-dynasty-timeline",
+    "src-v-victoria-and-albert-museum-the-arts-of-the-mugha"
    ],
    "editorial_status": "source-checked",
-   "notes": "Verificata il 23/11/2026: Confermati 1526–1857: Babur vince il sultano di Delhi a Panipat nel 1526 e prende Delhi e Agra; l’ultimo imperatore, Bahadur Shah II, viene deposto dopo la rivolta del 1857. Aggiunto il punto sulla mappa ad Agra, prima capitale (poi Fatehpur Sikri, Lahore e Delhi). Non verificato sulle fonti: integrazione amministrativa e fioritura artistica e architettonica (non lette negli estratti consultati).",
+   "notes": "Verificata il 23/11/2026: Confermati 1526–1857: Babur vince il sultano di Delhi a Panipat nel 1526 e prende Delhi e Agra; l’ultimo imperatore, Bahadur Shah II, viene deposto dopo la rivolta del 1857. Aggiunto il punto sulla mappa ad Agra, prima capitale (poi Fatehpur Sikri, Lahore e Delhi). Riscontro del 22/12/2026: fondazione nel 1526; grande stagione artistica circa 1580–1650; persiano lingua dell’amministrazione e ufficio centrale che raccoglie i rapporti dalle province.",
    "layer": "civilta",
    "relevance": 1,
    "world_area": "AM",
@@ -2756,7 +2764,7 @@
      "l": "Public domain"
     }
    ],
-   "verified_on": "2026-11-23"
+   "verified_on": "2026-12-22"
   },
   {
    "id": "civilization-qing",
@@ -2781,10 +2789,11 @@
     "civilization-ming"
    ],
    "source_ids": [
-    "src-v-encyclopaedia-britannica-qing-dynasty"
+    "src-v-encyclopaedia-britannica-qing-dynasty",
+    "src-v-the-metropolitan-museum-of-art-the-qing-dynasty"
    ],
    "editorial_status": "source-checked",
-   "notes": "Verificata il 23/11/2026: Ultima dinastia imperiale cinese (1644–1911/12): proclamata dai Mancesi nel 1636, prende Pechino nel 1644; finisce con la rivoluzione del 1911 e l’abdicazione dell’ultimo imperatore nel 1912. Aggiunto il punto sulla mappa a Pechino.",
+   "notes": "Verificata il 23/11/2026: Ultima dinastia imperiale cinese (1644–1911/12): proclamata dai Mancesi nel 1636, prende Pechino nel 1644; finisce con la rivoluzione del 1911 e l’abdicazione dell’ultimo imperatore nel 1912. Aggiunto il punto sulla mappa a Pechino. Riscontro del 22/12/2026: ultima dinastia imperiale, dal 1644, con espansione verso Asia centrale, Tibet e Siberia. Il museo indica la fine nel 1911 (rivoluzione); l’atlante usa il 1912 (abdicazione).",
    "layer": "civilta",
    "relevance": 1,
    "world_area": "AE",
@@ -2808,7 +2817,7 @@
      "l": "CC BY-SA 3.0"
     }
    ],
-   "verified_on": "2026-11-23"
+   "verified_on": "2026-12-22"
   },
   {
    "id": "movement-silk-road",
@@ -2829,10 +2838,12 @@
     "civilization-byzantine"
    ],
    "source_ids": [
-    "src-v-world-history-encyclopedia-silk-road"
+    "src-v-world-history-encyclopedia-silk-road",
+    "src-v-unesco-about-the-silk-roads",
+    "src-v-unesco-black-death-how-can-we-learn-from-the-spr"
    ],
    "editorial_status": "source-checked",
-   "notes": "Verificata il 23/11/2026: Rete di rotte commerciali aperta ufficialmente dagli Han nel 130 a.C. e usata regolarmente fino al 1453; gli storici preferiscono parlare di «vie» della seta perché non era un percorso unico. Il nome è stato coniato da F. von Richthofen nel 1877. Non verificato sulle fonti: le rotte marittime e la circolazione di patogeni (la fonte tratta soprattutto le vie terrestri e le merci).",
+   "notes": "Verificata il 23/11/2026: Rete di rotte commerciali aperta ufficialmente dagli Han nel 130 a.C. e usata regolarmente fino al 1453; gli storici preferiscono parlare di «vie» della seta perché non era un percorso unico. Il nome è stato coniato da F. von Richthofen nel 1877. Riscontro del 22/12/2026: rotte terrestri e marittime, scambio di merci, conoscenze e religioni; diffusione della peste lungo le vie della seta nel XIV secolo.",
    "layer": "persone-idee",
    "relevance": 1,
    "world_area": "GL",
@@ -2850,7 +2861,7 @@
      "l": "Public domain"
     }
    ],
-   "verified_on": "2026-11-23"
+   "verified_on": "2026-12-22"
   },
   {
    "id": "movement-transsaharan",
@@ -2925,10 +2936,11 @@
    ],
    "source_ids": [
     "src-v-encyclopaedia-britannica-buddhism",
-    "src-v-encyclopaedia-britannica-buddhism-historical-dev"
+    "src-v-encyclopaedia-britannica-buddhism-historical-dev",
+    "src-v-asia-society-the-origins-of-buddhism"
    ],
    "editorial_status": "source-checked",
-   "notes": "Verificata il 23/11/2026: Il Buddhismo nasce nell’India nord-orientale tra la fine del VI e l’inizio del IV secolo a.C.; con il patronato del re maurya Ashoka (III secolo a.C.) e poi lungo le rotte commerciali si diffonde in Sri Lanka, Sud-est asiatico, Asia centrale, Cina, Corea e Giappone. Tolta una fonte fuori tema (mostra sulla strada inca).",
+   "notes": "Verificata il 23/11/2026: Il Buddhismo nasce nell’India nord-orientale tra la fine del VI e l’inizio del IV secolo a.C.; con il patronato del re maurya Ashoka (III secolo a.C.) e poi lungo le rotte commerciali si diffonde in Sri Lanka, Sud-est asiatico, Asia centrale, Cina, Corea e Giappone. Tolta una fonte fuori tema (mostra sulla strada inca). Riscontro del 22/12/2026: nascita alla fine del VI secolo a.C. con Siddhartha Gautama; Ashoka ne favorisce la diffusione nel III secolo a.C.",
    "layer": "persone-idee",
    "relevance": 1,
    "world_area": "AM",
@@ -2952,7 +2964,7 @@
      "l": "CC BY-SA 3.0"
     }
    ],
-   "verified_on": "2026-11-23"
+   "verified_on": "2026-12-22"
   },
   {
    "id": "religion-christianity",
@@ -2973,10 +2985,11 @@
    ],
    "source_ids": [
     "src-v-world-history-encyclopedia-early-christianity",
-    "src-v-world-history-encyclopedia-christianity"
+    "src-v-world-history-encyclopedia-christianity",
+    "src-v-smarthistory-early-christianity-an-introduction"
    ],
    "editorial_status": "source-checked",
-   "notes": "Verificata il 23/11/2026: Nasce nel I secolo come movimento all’interno del giudaismo, dai seguaci di Gesù di Nazareth, crocifisso dai Romani tra il 26 e il 36 d.C. (inizio convenzionale dell’atlante: 30 d.C.); si diffonde nelle città dell’Impero romano e presto anche tra i non ebrei. Non verificato sulle fonti: le fasi successive (istituzioni ecclesiastiche, imperi e missioni) sono una sintesi dell’atlante non confrontata riga per riga.",
+   "notes": "Verificata il 23/11/2026: Nasce nel I secolo come movimento all’interno del giudaismo, dai seguaci di Gesù di Nazareth, crocifisso dai Romani tra il 26 e il 36 d.C. (inizio convenzionale dell’atlante: 30 d.C.); si diffonde nelle città dell’Impero romano e presto anche tra i non ebrei. Riscontro del 22/12/2026: diffusione nelle città greco-romane con Paolo e patronato di Costantino all’inizio del IV secolo. Non verificato sulle fonti: l’espansione missionaria dopo il IV secolo, che resta una sintesi dell’atlante.",
    "layer": "persone-idee",
    "relevance": 1,
    "world_area": "GL",
@@ -3000,7 +3013,7 @@
      "l": "Public domain"
     }
    ],
-   "verified_on": "2026-11-23"
+   "verified_on": "2026-12-22"
   },
   {
    "id": "religion-islam",
@@ -3261,10 +3274,11 @@
    ],
    "source_ids": [
     "src-v-encyclopaedia-britannica-scientific-revolution",
-    "src-v-encyclopaedia-britannica-history-of-science-newt"
+    "src-v-encyclopaedia-britannica-history-of-science-newt",
+    "src-v-world-history-encyclopedia-scientific-revolution"
    ],
    "editorial_status": "source-checked",
-   "notes": "Verificata il 23/11/2026: Trasformazione del pensiero scientifico nei secoli XVI e XVII, cominciata dall’astronomia con Copernico (1543) e culminata nei Principia di Newton (1687); nascono società scientifiche, dall’Italia del primo Seicento alla Royal Society. Date corrette da 1540–1700 a 1543–1687, i due estremi usati di solito.",
+   "notes": "Verificata il 23/11/2026: Trasformazione del pensiero scientifico nei secoli XVI e XVII, cominciata dall’astronomia con Copernico (1543) e culminata nei Principia di Newton (1687); nascono società scientifiche, dall’Italia del primo Seicento alla Royal Society. Date corrette da 1540–1700 a 1543–1687, i due estremi usati di solito. Riscontro del 22/12/2026: da Copernico (1543) a Newton (1687); telescopio, microscopio, barometro; Royal Society e Accademia di Parigi. Questa fonte usa l’intervallo 1500–1700.",
    "layer": "persone-idee",
    "relevance": 1,
    "world_area": "EU",
@@ -3288,7 +3302,7 @@
      "l": "Public domain"
     }
    ],
-   "verified_on": "2026-11-23"
+   "verified_on": "2026-12-22"
   },
   {
    "id": "movement-industrialization",
@@ -3308,10 +3322,11 @@
    ],
    "source_ids": [
     "src-v-encyclopaedia-britannica-industrial-revolution-t",
-    "src-v-encyclopaedia-britannica-industrial-revolution-k"
+    "src-v-encyclopaedia-britannica-industrial-revolution-k",
+    "src-v-world-history-encyclopedia-british-industrial-re"
    ],
    "editorial_status": "source-checked",
-   "notes": "Verificata il 23/11/2026: Tra il 1760 e il 1830 la rivoluzione industriale fu soprattutto britannica; poi si estese a Belgio, Francia, Germania, Stati Uniti e Giappone, mentre l’Europa orientale arrivò nel Novecento e Cina e India solo verso la metà del secolo. La fine nel 1914 è una scelta dell’atlante per chiudere la fase con la prima guerra mondiale.",
+   "notes": "Verificata il 23/11/2026: Tra il 1760 e il 1830 la rivoluzione industriale fu soprattutto britannica; poi si estese a Belgio, Francia, Germania, Stati Uniti e Giappone, mentre l’Europa orientale arrivò nel Novecento e Cina e India solo verso la metà del secolo. La fine nel 1914 è una scelta dell’atlante per chiudere la fase con la prima guerra mondiale. Riscontro del 22/12/2026: inizio in Gran Bretagna intorno al 1760, macchina a vapore e ferrovie, diffusione in Belgio, Francia, Germania e Stati Uniti; uno studio del 2024 propone un inizio nel XVII secolo.",
    "layer": "persone-idee",
    "relevance": 1,
    "world_area": "GL",
@@ -3329,7 +3344,7 @@
      "l": "CC BY-SA 2.5"
     }
    ],
-   "verified_on": "2026-11-23"
+   "verified_on": "2026-12-22"
   },
   {
    "id": "movement-decolonization",
@@ -3361,14 +3376,15 @@
     "src-v-nazioni-unite-decolonization-global-issues",
     "src-v-nazioni-unite-the-united-nations-and-decolonizat",
     "src-v-nazioni-unite-international-trusteeship-system",
-    "src-un-decolonization"
+    "src-un-decolonization",
+    "src-v-office-of-the-historian-u-s-department-of-state"
    ],
    "editorial_status": "source-checked",
-   "notes": "Verificata il 23/11/2026: Nel 1945 circa 750 milioni di persone, quasi un terzo dell’umanità, vivevano in territori dipendenti; da allora oltre 80 ex colonie sono diventate indipendenti, con un’accelerazione dopo la dichiarazione ONU del 1960. Il 1994 è l’indipendenza di Palau, l’ultimo territorio in amministrazione fiduciaria ONU: chiude quel sistema, non la decolonizzazione, perché alcuni territori non autonomi restano tuttora nella lista ONU.",
+   "notes": "Verificata il 23/11/2026: Nel 1945 circa 750 milioni di persone, quasi un terzo dell’umanità, vivevano in territori dipendenti; da allora oltre 80 ex colonie sono diventate indipendenti, con un’accelerazione dopo la dichiarazione ONU del 1960. Il 1994 è l’indipendenza di Palau, l’ultimo territorio in amministrazione fiduciaria ONU: chiude quel sistema, non la decolonizzazione, perché alcuni territori non autonomi restano tuttora nella lista ONU. Riscontro del 22/12/2026: circa tre dozzine di nuovi Stati tra 1945 e 1960, con percorsi pacifici oppure dopo rivoluzioni prolungate.",
    "layer": "persone-idee",
    "relevance": 1,
    "world_area": "GL",
-   "verified_on": "2026-11-23",
+   "verified_on": "2026-12-22",
    "images": [
     {
      "f": "Black Star Monument, Accra, Ghana.JPG",
@@ -3408,10 +3424,11 @@
    ],
    "source_ids": [
     "src-v-encyclopaedia-britannica-roman-republic",
-    "src-v-encyclopaedia-britannica-ancient-rome-at-a-glanc"
+    "src-v-encyclopaedia-britannica-ancient-rome-at-a-glanc",
+    "src-v-world-history-encyclopedia-roman-empire"
    ],
    "editorial_status": "source-checked",
-   "notes": "Verificata il 23/11/2026: Confermati Repubblica 509–27 a.C., Impero dal 27 a.C. e fine dell’Impero d’Occidente nel 476 d.C.; l’Impero d’Oriente prosegue come Impero bizantino.",
+   "notes": "Verificata il 23/11/2026: Confermati Repubblica 509–27 a.C., Impero dal 27 a.C. e fine dell’Impero d’Occidente nel 476 d.C.; l’Impero d’Oriente prosegue come Impero bizantino. Riscontro del 22/12/2026: fine in Occidente nel 476 con Romolo Augustolo (alcuni storici usano il 480), Impero d’Oriente fino al 1453.",
    "layer": "civilta",
    "relevance": 1,
    "world_area": "EU",
@@ -3435,7 +3452,7 @@
      "l": "Public domain"
     }
    ],
-   "verified_on": "2026-11-23"
+   "verified_on": "2026-12-22"
   },
   {
    "id": "civilization-aksum",
@@ -6421,7 +6438,8 @@
     "precision": "representative_anchor"
    },
    "source_ids": [
-    "src-v-unesco-world-heritage-centre-the-great-wall"
+    "src-v-unesco-world-heritage-centre-the-great-wall",
+    "src-v-world-history-encyclopedia-great-wall-of-china"
    ],
    "editorial_status": "source-checked",
    "layer": "luoghi",
@@ -6431,8 +6449,8 @@
    "related_entities": [],
    "key_sites": [],
    "map_note": "Punto rappresentativo per orientamento; non indica confini o distribuzione territoriale.",
-   "notes": "Verificata il 19/11/2026: Intorno al 220 a.C. Qin Shi Huang collega le fortificazioni precedenti; costruzione proseguita fino ai Ming (1368–1644).",
-   "verified_on": "2026-11-19",
+   "notes": "Verificata il 19/11/2026: Intorno al 220 a.C. Qin Shi Huang collega le fortificazioni precedenti; costruzione proseguita fino ai Ming (1368–1644). Riscontro del 22/12/2026: avviata dai Qin contro i nomadi Xiongnu; la muraglia attuale è in gran parte Ming (1368–1644).",
+   "verified_on": "2026-12-22",
    "images": [
     {
      "f": "The Great Wall of China at Jinshanling-edit.jpg",
@@ -7070,7 +7088,9 @@
    },
    "source_ids": [
     "src-v-the-metropolitan-museum-of-art-al-andalus-the-ar",
-    "src-v-the-metropolitan-museum-of-art-spain-10001200-ar"
+    "src-v-the-metropolitan-museum-of-art-spain-10001200-ar",
+    "src-v-world-history-encyclopedia-islamic-caliphates",
+    "src-v-world-history-encyclopedia-taifa"
    ],
    "editorial_status": "source-checked",
    "layer": "civilta",
@@ -7082,8 +7102,8 @@
    ],
    "key_sites": [],
    "map_note": "Punto rappresentativo per orientamento; non indica confini o distribuzione territoriale.",
-   "notes": "Verificata il 19/11/2026: Dal 711 al 1492; califfato di Córdoba dal 929 (Abd al-Rahman III), frammentato nei regni di taifa all’inizio dell’XI secolo; ultimo Granada (nasridi, 1238–1492).",
-   "verified_on": "2026-11-19",
+   "notes": "Verificata il 19/11/2026: Dal 711 al 1492; califfato di Córdoba dal 929 (Abd al-Rahman III), frammentato nei regni di taifa all’inizio dell’XI secolo; ultimo Granada (nasridi, 1238–1492). Riscontro del 22/12/2026: stato omayyade di Cordova dal 756, regni di taifa dal 1031, fine nel 1492. L’inizio nel 711 resta coperto dalla fonte del Metropolitan Museum.",
+   "verified_on": "2026-12-22",
    "images": [
     {
      "f": "Spain Andalusia Cordoba BW 2015-10-27 13-54-14.jpg",
@@ -7169,7 +7189,8 @@
     "precision": "representative_anchor"
    },
    "source_ids": [
-    "src-v-encyclopaedia-britannica-umayyad-dynasty-summary"
+    "src-v-encyclopaedia-britannica-umayyad-dynasty-summary",
+    "src-v-world-history-encyclopedia-umayyad-dynasty"
    ],
    "editorial_status": "source-checked",
    "layer": "civilta",
@@ -7182,8 +7203,8 @@
    ],
    "key_sites": [],
    "map_note": "Punto rappresentativo per orientamento; non indica confini o distribuzione territoriale.",
-   "notes": "Verificata il 19/11/2026: Prima grande dinastia musulmana (661–750), capitale Damasco; sotto Abd al-Malik l’impero va dalla Spagna all’Asia centrale e all’India.",
-   "verified_on": "2026-11-19",
+   "notes": "Verificata il 19/11/2026: Prima grande dinastia musulmana (661–750), capitale Damasco; sotto Abd al-Malik l’impero va dalla Spagna all’Asia centrale e all’India. Riscontro del 22/12/2026: 661–750, capitale Damasco, dal Nord Africa e dalla Spagna fino alla Transoxiana.",
+   "verified_on": "2026-12-22",
    "images": [
     {
      "f": "First Umayyad gold dinar, Caliph Abd al-Malik, 695 CE.jpg",
@@ -8344,7 +8365,8 @@
    "source_ids": [
     "src-v-encyclopaedia-britannica-kongo-historical-kingdo",
     "src-v-the-metropolitan-museum-of-art-central-africa-14",
-    "src-unesco-world-heritage-list"
+    "src-unesco-world-heritage-list",
+    "src-v-the-history-files-kingdoms-of-central-africa"
    ],
    "editorial_status": "source-checked",
    "layer": "civilta",
@@ -8354,8 +8376,8 @@
    "related_entities": [],
    "key_sites": [],
    "map_note": "Punto rappresentativo per orientamento; non indica confini o distribuzione territoriale.",
-   "notes": "Verificata il 19/11/2026: Fondato intorno al 1390 (Lukeni lua Nimi); battesimo del re nel 1491; rapporti con il Portogallo e crescita della tratta; declino nel XVII secolo. Non verificato sulle fonti: La fine formale nel 1914 non è confermata dalle fonti consultate (World History Encyclopedia indica XIV–XIX secolo).",
-   "verified_on": "2026-11-19",
+   "notes": "Verificata il 19/11/2026: Fondato intorno al 1390 (Lukeni lua Nimi); battesimo del re nel 1491; rapporti con il Portogallo e crescita della tratta; declino nel XVII secolo. Riscontro del 22/12/2026: nel 1914 il Portogallo abolisce la carica di manikongo dopo la rivolta di Álvaro Buta e assorbe il territorio nell’Angola; Manuel III resta re di nome fino al 1915.",
+   "verified_on": "2026-12-22",
    "images": [
     {
      "f": "Kongo audience.jpg",
@@ -8396,7 +8418,8 @@
    },
    "source_ids": [
     "src-v-encyclopaedia-britannica-delhi-sultanate",
-    "src-v-encyclopaedia-britannica-slave-mamluk-dynasty"
+    "src-v-encyclopaedia-britannica-slave-mamluk-dynasty",
+    "src-v-smarthistory-the-qutb-complex-and-early-sultanat"
    ],
    "editorial_status": "source-checked",
    "layer": "civilta",
@@ -8406,8 +8429,8 @@
    "related_entities": [],
    "key_sites": [],
    "map_note": "Punto rappresentativo per orientamento; non indica confini o distribuzione territoriale.",
-   "notes": "Verificata il 19/11/2026: Dal 1206 (dinastia mamelucca di origine turca) alla vittoria di Babur a Panipat nel 1526 (ultima dinastia Lodi, afghana); respinte più invasioni mongole.",
-   "verified_on": "2026-11-19",
+   "notes": "Verificata il 19/11/2026: Dal 1206 (dinastia mamelucca di origine turca) alla vittoria di Babur a Panipat nel 1526 (ultima dinastia Lodi, afghana); respinte più invasioni mongole. Riscontro del 22/12/2026: cinque dinastie tra il 1206 e il 1526, dai Mamelucchi ai Lodi. La resistenza ai Mongoli non è trattata in questa fonte.",
+   "verified_on": "2026-12-22",
    "images": [
     {
      "f": "Forced token currency coin of Muhammad bin Tughlak.jpg",
@@ -9492,7 +9515,8 @@
     "precision": "representative_anchor"
    },
    "source_ids": [
-    "src-unesco-taj-mahal"
+    "src-unesco-taj-mahal",
+    "src-v-smithsonian-magazine-eight-secrets-of-the-taj-ma"
    ],
    "editorial_status": "source-checked",
    "layer": "luoghi",
@@ -9504,8 +9528,8 @@
    ],
    "key_sites": [],
    "map_note": "Punto rappresentativo per orientamento; non indica confini o distribuzione territoriale.",
-   "notes": "Verificata il 19/11/2026: Mausoleo costruito tra 1631/1632 e 1648 per Mumtaz Mahal; moschea, foresteria e porta completate nel 1653.",
-   "verified_on": "2026-11-19",
+   "notes": "Verificata il 19/11/2026: Mausoleo costruito tra 1631/1632 e 1648 per Mumtaz Mahal; moschea, foresteria e porta completate nel 1653. Riscontro del 22/12/2026: voluto da Shah Jahan per Mumtaz Mahal; la rivista indica 1632–1647, l’atlante segue l’UNESCO, che comprende il completamento del complesso (1653).",
+   "verified_on": "2026-12-22",
    "images": [
     {
      "f": "Taj Mahal (Edited).jpeg",
@@ -10012,7 +10036,8 @@
    },
    "source_ids": [
     "src-v-encyclopaedia-britannica-suez-canal",
-    "src-v-encyclopaedia-britannica-when-did-the-suez-canal"
+    "src-v-encyclopaedia-britannica-when-did-the-suez-canal",
+    "src-v-world-history-encyclopedia-britain-and-the-suez"
    ],
    "editorial_status": "source-checked",
    "layer": "tecnologie",
@@ -10022,8 +10047,8 @@
    "related_entities": [],
    "key_sites": [],
    "map_note": "Punto rappresentativo per orientamento; non indica confini o distribuzione territoriale.",
-   "notes": "Verificata il 19/11/2026: Lavori 1859–1869, apertura ufficiale il 17 novembre 1869; rotta marittima più breve tra Europa e Asia.",
-   "verified_on": "2026-11-19",
+   "notes": "Verificata il 19/11/2026: Lavori 1859–1869, apertura ufficiale il 17 novembre 1869; rotta marittima più breve tra Europa e Asia. Riscontro del 22/12/2026: inaugurato il 17 novembre 1869; circa 3.000 miglia marine in meno tra Londra e Bombay, legame strategico con l’India.",
+   "verified_on": "2026-12-22",
    "images": [
     {
      "f": "Suez Canal, Egypt (31596166706).jpg",
@@ -10156,7 +10181,8 @@
    },
    "source_ids": [
     "src-v-encyclopaedia-britannica-india-government-of-ind",
-    "src-v-encyclopaedia-britannica-partition-of-india"
+    "src-v-encyclopaedia-britannica-partition-of-india",
+    "src-v-uk-parliament-government-of-the-raj-18581914"
    ],
    "editorial_status": "source-checked",
    "layer": "civilta",
@@ -10166,8 +10192,8 @@
    "related_entities": [],
    "key_sites": [],
    "map_note": "Punto rappresentativo per orientamento; non indica confini o distribuzione territoriale.",
-   "notes": "Verificata il 19/11/2026: Dal Government of India Act del 2 agosto 1858 al 15 agosto 1947; carestie ripetute tra 1865 e 1900; rete ferroviaria; Congresso nazionale indiano dal 1885.",
-   "verified_on": "2026-11-19",
+   "notes": "Verificata il 19/11/2026: Dal Government of India Act del 2 agosto 1858 al 15 agosto 1947; carestie ripetute tra 1865 e 1900; rete ferroviaria; Congresso nazionale indiano dal 1885. Riscontro del 22/12/2026: passaggio alla Corona nel 1858 e nascita del Congresso nazionale indiano nel 1885. Ferrovie e carestie non sono trattate in questa fonte.",
+   "verified_on": "2026-12-22",
    "images": [
     {
      "f": "Image victoria proclamation1858c.JPG",
@@ -10303,7 +10329,8 @@
    },
    "source_ids": [
     "src-v-encyclopaedia-britannica-new-imperialism",
-    "src-v-encyclopaedia-britannica-berlin-west-africa-conf"
+    "src-v-encyclopaedia-britannica-berlin-west-africa-conf",
+    "src-v-world-history-encyclopedia-berlin-conference-188"
    ],
    "editorial_status": "source-checked",
    "layer": "eventi",
@@ -10315,8 +10342,8 @@
    ],
    "key_sites": [],
    "map_note": "Punto rappresentativo per orientamento; non indica confini o distribuzione territoriale.",
-   "notes": "Verificata il 19/11/2026: Dalla seconda metà dell’Ottocento al 1914, Africa e Asia; Conferenza di Berlino 15 novembre 1884 – 26 febbraio 1885, quadro per l’«occupazione effettiva».",
-   "verified_on": "2026-11-19",
+   "notes": "Verificata il 19/11/2026: Dalla seconda metà dell’Ottocento al 1914, Africa e Asia; Conferenza di Berlino 15 novembre 1884 – 26 febbraio 1885, quadro per l’«occupazione effettiva». Riscontro del 22/12/2026: dal 15 novembre 1884 al 26 febbraio 1885, regola del controllo effettivo; nel 1914 restavano indipendenti solo Liberia e Abissinia.",
+   "verified_on": "2026-12-22",
    "images": [
     {
      "f": "China imperialism cartoon.jpg",
@@ -12437,7 +12464,8 @@
    "source_ids": [
     "src-v-encyclopaedia-britannica-wheel",
     "src-v-encyclopaedia-britannica-spoked-wheel",
-    "src-v-encyclopaedia-britannica-chariot"
+    "src-v-encyclopaedia-britannica-chariot",
+    "src-v-smithsonian-magazine-a-salute-to-the-wheel"
    ],
    "editorial_status": "source-checked",
    "layer": "tecnologie",
@@ -12450,8 +12478,8 @@
    ],
    "key_sites": [],
    "map_note": "Punto rappresentativo per orientamento; non indica confini o distribuzione territoriale.",
-   "notes": "Verificata il 23/11/2026: Voce nuova. Britannica: un pittogramma sumerico di Erech (Uruk) del 3500 a.C. circa mostra una slitta con ruote; le ruote più antiche note erano dischi di legno fatti di tre assi tenute da traverse; anche il tornio da vasaio esisteva in Mesopotamia entro il 3500 a.C. I primi carri mesopotamici, verso il 3000 a.C., erano pesanti, con ruote piene, trainati da buoi (Britannica, voce Chariot). Le ruote a raggi compaiono verso il 2000 a.C. sui carri dell’Asia Minore (Britannica, voce Spoked wheel). La fine al 2000 a.C. segna l’arrivo della ruota a raggi, non la fine dell’uso della ruota. Il punto su Uruk è indicativo.",
-   "verified_on": "2026-11-23",
+   "notes": "Verificata il 23/11/2026: Voce nuova. Britannica: un pittogramma sumerico di Erech (Uruk) del 3500 a.C. circa mostra una slitta con ruote; le ruote più antiche note erano dischi di legno fatti di tre assi tenute da traverse; anche il tornio da vasaio esisteva in Mesopotamia entro il 3500 a.C. I primi carri mesopotamici, verso il 3000 a.C., erano pesanti, con ruote piene, trainati da buoi (Britannica, voce Chariot). Le ruote a raggi compaiono verso il 2000 a.C. sui carri dell’Asia Minore (Britannica, voce Spoked wheel). La fine al 2000 a.C. segna l’arrivo della ruota a raggi, non la fine dell’uso della ruota. Il punto su Uruk è indicativo. Riscontro del 22/12/2026: tornio del vasaio in Mesopotamia intorno al 3500 a.C.; secondo questa fonte i carri arrivano circa 300 anni dopo, quindi la contemporaneità di tornio e veicoli è discussa.",
+   "verified_on": "2026-12-22",
    "images": [
     {
      "f": "Denis Bourez - British Museum, London (8747049029) (2).jpg",
@@ -12494,7 +12522,8 @@
     "src-v-encyclopaedia-britannica-alphabet-theories-of-th",
     "src-v-encyclopaedia-britannica-phoenician-alphabet",
     "src-v-encyclopaedia-britannica-north-semitic-alphabet",
-    "src-v-encyclopaedia-britannica-alphabet-development-an"
+    "src-v-encyclopaedia-britannica-alphabet-development-an",
+    "src-v-the-metropolitan-museum-of-art-alphabet-origins"
    ],
    "editorial_status": "source-checked",
    "layer": "tecnologie",
@@ -12508,8 +12537,8 @@
    ],
    "key_sites": [],
    "map_note": "Punto rappresentativo per orientamento; non indica confini o distribuzione territoriale.",
-   "notes": "Verificata il 23/11/2026: Voce nuova. Britannica: il primo passo fu compiuto da un gruppo di lingua semitica, forse i Fenici, sulla costa orientale del Mediterraneo tra il 1700 e il 1500 a.C.: una scrittura consonantica detta semitica settentrionale, con 22 lettere, solo consonanti, scritta da destra a sinistra, usata in Siria già nell’XI secolo a.C. e imparentata con le iscrizioni cananee e sinaitiche. Da essa derivano gli alfabeti fenicio e aramaico, e da questi gli alfabeti europei, semitici e indiani. La più antica iscrizione fenicia giunta fino a noi è l’epitaffio di Ahiram a Biblo (XI secolo a.C.); l’alfabeto fenicio, diffuso dai mercanti, è il probabile antenato di quello greco. La fine al 1000 a.C. indica l’alfabeto fenicio ormai formato; l’origine esatta è ancora studiata.",
-   "verified_on": "2026-11-23",
+   "notes": "Verificata il 23/11/2026: Voce nuova. Britannica: il primo passo fu compiuto da un gruppo di lingua semitica, forse i Fenici, sulla costa orientale del Mediterraneo tra il 1700 e il 1500 a.C.: una scrittura consonantica detta semitica settentrionale, con 22 lettere, solo consonanti, scritta da destra a sinistra, usata in Siria già nell’XI secolo a.C. e imparentata con le iscrizioni cananee e sinaitiche. Da essa derivano gli alfabeti fenicio e aramaico, e da questi gli alfabeti europei, semitici e indiani. La più antica iscrizione fenicia giunta fino a noi è l’epitaffio di Ahiram a Biblo (XI secolo a.C.); l’alfabeto fenicio, diffuso dai mercanti, è il probabile antenato di quello greco. La fine al 1000 a.C. indica l’alfabeto fenicio ormai formato; l’origine esatta è ancora studiata. Riscontro del 22/12/2026: alfabeto nato all’inizio del II millennio a.C. da segni semitici ispirati all’egizio, poi fenicio, adottato e adattato da Greci ed Etruschi: l’origine può essere più antica del 1700 a.C.",
+   "verified_on": "2026-12-22",
    "images": [
     {
      "f": "Ahiram sarcophag from Biblos XIII-XBC.jpg",
@@ -13049,7 +13078,8 @@
     "src-v-encyclopaedia-britannica-greek-philosophy-the-se",
     "src-v-encyclopaedia-britannica-academy",
     "src-v-encyclopaedia-britannica-aristotle-the-lyceum",
-    "src-v-encyclopaedia-britannica-socrates"
+    "src-v-encyclopaedia-britannica-socrates",
+    "src-v-internet-encyclopedia-of-philosophy-ancient-gree"
    ],
    "editorial_status": "source-checked",
    "layer": "persone-idee",
@@ -13062,8 +13092,8 @@
    ],
    "key_sites": [],
    "map_note": "Punto rappresentativo per orientamento; non indica confini o distribuzione territoriale.",
-   "notes": "Verificata il 23/11/2026: Voce nuova. Britannica: Socrate (470 circa – 399 a.C., Atene); Platone (428/427 – 348/347 a.C.), allievo di Socrate, acquista verso il 387 a.C. un terreno nei sobborghi nord-occidentali di Atene e vi insegna: l’Accademia, che durò fino al 529 d.C. ed è considerata da molti la prima università occidentale; Aristotele (384–322 a.C.) resta circa vent’anni nell’Accademia, poi fonda il Liceo, con lezioni spesso aperte al pubblico e gratuite, e inventa la logica formale. La filosofia greca influenzò la cultura romana e, attraverso di essa, l’Europa e il pensiero cristiano.",
-   "verified_on": "2026-11-23",
+   "notes": "Verificata il 23/11/2026: Voce nuova. Britannica: Socrate (470 circa – 399 a.C., Atene); Platone (428/427 – 348/347 a.C.), allievo di Socrate, acquista verso il 387 a.C. un terreno nei sobborghi nord-occidentali di Atene e vi insegna: l’Accademia, che durò fino al 529 d.C. ed è considerata da molti la prima università occidentale; Aristotele (384–322 a.C.) resta circa vent’anni nell’Accademia, poi fonda il Liceo, con lezioni spesso aperte al pubblico e gratuite, e inventa la logica formale. La filosofia greca influenzò la cultura romana e, attraverso di essa, l’Europa e il pensiero cristiano. Riscontro del 22/12/2026: Socrate (469–399 a.C.), Platone e l’Accademia, Aristotele (384–322 a.C.) e il Liceo.",
+   "verified_on": "2026-12-22",
    "images": [
     {
      "f": "Socrates.png",
@@ -13723,14 +13753,15 @@
    },
    "summary": "La crescita di Uruk segna una delle prime grandi esperienze urbane, con amministrazione, templi e scrittura proto-cuneiforme.",
    "source_ids": [
-    "src-v-the-metropolitan-museum-of-art-uruk-the-first-ci"
+    "src-v-the-metropolitan-museum-of-art-uruk-the-first-ci",
+    "src-v-world-history-encyclopedia-uruk-the-first-great"
    ],
    "editorial_status": "source-checked",
-   "notes": "Verificata il 19/11/2026: Fase urbana di Uruk circa 3500–3100 a.C.; templi e scrittura amministrativa.",
+   "notes": "Verificata il 19/11/2026: Fase urbana di Uruk circa 3500–3100 a.C.; templi e scrittura amministrativa. Riscontro del 22/12/2026: periodo di Uruk 4000–3100 a.C., quartieri sacri di Anu ed Eanna, scrittura nata in città; l’atlante parte dal 3500 a.C., la fase di crescita più forte.",
    "layer": "eventi",
    "relevance": 1,
    "world_area": "AO",
-   "verified_on": "2026-11-19",
+   "verified_on": "2026-12-22",
    "images": [
     {
      "f": "UrukPlate3000BCE.jpg",
@@ -13965,14 +13996,15 @@
    },
    "summary": "Qin Shi Huang unifica gli Stati combattenti e avvia un sistema imperiale centralizzato.",
    "source_ids": [
-    "src-v-encyclopaedia-britannica-qin-dynasty"
+    "src-v-encyclopaedia-britannica-qin-dynasty",
+    "src-v-world-history-encyclopedia-great-wall-of-china"
    ],
    "editorial_status": "source-checked",
-   "notes": "Verificata il 19/11/2026: Dinastia Qin 221–207 a.C. secondo Britannica (prima: fine 206).",
+   "notes": "Verificata il 19/11/2026: Dinastia Qin 221–207 a.C. secondo Britannica (prima: fine 206). Riscontro del 22/12/2026: dinastia Qin 221–206 a.C. sotto Shi Huangdi, consolidamento dell’impero (l’atlante chiude al 207 a.C.).",
    "layer": "eventi",
    "relevance": 1,
    "world_area": "AE",
-   "verified_on": "2026-11-19",
+   "verified_on": "2026-12-22",
    "images": [
     {
      "f": "CMOC Treasures of Ancient China exhibit - stone slab with twelve small seal characters.jpg",
@@ -14045,14 +14077,15 @@
    "summary": "Le conquiste mongole creano il più vasto impero terrestre contiguo della storia, intensificando scambi e circolazione lungo l’Eurasia.",
    "source_ids": [
     "src-v-encyclopaedia-britannica-mongol-empire",
-    "src-v-encyclopaedia-britannica-pax-mongolica"
+    "src-v-encyclopaedia-britannica-pax-mongolica",
+    "src-v-world-history-encyclopedia-mongol-empire"
    ],
    "editorial_status": "source-checked",
-   "notes": "Verificata il 19/11/2026: Fondato da Gengis Khan nel 1206; il più grande impero terrestre contiguo della storia; scambi favoriti dalla Pax Mongolica; fine della dinastia Yuan in Cina nel 1368.",
+   "notes": "Verificata il 19/11/2026: Fondato da Gengis Khan nel 1206; il più grande impero terrestre contiguo della storia; scambi favoriti dalla Pax Mongolica; fine della dinastia Yuan in Cina nel 1368. Riscontro del 22/12/2026: 1206–1368, il più vasto impero terrestre contiguo fino ad allora, con scambi tra Oriente e Occidente.",
    "layer": "eventi",
    "relevance": 1,
    "world_area": "AC",
-   "verified_on": "2026-11-19",
+   "verified_on": "2026-12-22",
    "images": [
     {
      "f": "YuanEmperorAlbumGenghisPortrait.jpg",
@@ -14093,14 +14126,15 @@
    },
    "summary": "La conquista ottomana di Costantinopoli pone fine all’Impero bizantino e segna una svolta negli equilibri regionali.",
    "source_ids": [
-    "src-v-encyclopaedia-britannica-fall-of-constantinople"
+    "src-v-encyclopaedia-britannica-fall-of-constantinople",
+    "src-v-world-history-encyclopedia-ottoman-empire"
    ],
    "editorial_status": "source-checked",
-   "notes": "Verificata il 19/11/2026: 29 maggio 1453, dopo 55 giorni di assedio, Mehmed II conquista la città; fine dell’Impero bizantino ed espansione ottomana nell’Europa orientale.",
+   "notes": "Verificata il 19/11/2026: 29 maggio 1453, dopo 55 giorni di assedio, Mehmed II conquista la città; fine dell’Impero bizantino ed espansione ottomana nell’Europa orientale. Riscontro del 22/12/2026: nel 1453 Mehmed II conquista la città, ultimo bastione bizantino.",
    "layer": "eventi",
    "relevance": 1,
    "world_area": "EU",
-   "verified_on": "2026-11-19",
+   "verified_on": "2026-12-22",
    "images": [
     {
      "f": "Le siège de Constantinople (1453) by Jean Le Tavernier after 1455.jpg",
@@ -14141,14 +14175,16 @@
    },
    "summary": "La Riforma avviata nel 1517 contribuisce a trasformare le istituzioni religiose e gli equilibri politici europei.",
    "source_ids": [
-    "src-v-world-history-encyclopedia-protestant-reformatio"
+    "src-v-world-history-encyclopedia-protestant-reformatio",
+    "src-v-national-geographic-society-the-protestant-refor",
+    "src-v-world-history-encyclopedia-thirty-years-war"
    ],
    "editorial_status": "source-checked",
-   "notes": "Verificata il 19/11/2026: Inizio nel 1517 con le 95 tesi di Lutero; la periodizzazione 1517–1648 è la più accettata, ma non l’unica.",
+   "notes": "Verificata il 19/11/2026: Inizio nel 1517 con le 95 tesi di Lutero; la periodizzazione 1517–1648 è la più accettata, ma non l’unica. Riscontro del 22/12/2026: 95 tesi il 31 ottobre 1517, conseguenze politiche come lo scisma inglese; la pace di Vestfalia del 1648 è considerata la fine del periodo.",
    "layer": "persone-idee",
    "relevance": 1,
    "world_area": "EU",
-   "verified_on": "2026-11-19",
+   "verified_on": "2026-12-22",
    "images": [
     {
      "f": "Carlos V en Mühlberg, by Titian, from Prado in Google Earth.jpg",
@@ -14236,17 +14272,18 @@
     "label": "America settentrionale · punto di orientamento",
     "precision": "representative_anchor"
    },
-   "summary": "Le tredici colonie britanniche dichiarano l’indipendenza, aprendo la guerra che porterà alla nascita degli Stati Uniti.",
+   "summary": "Il 4 luglio 1776 le tredici colonie britanniche, in guerra con la madrepatria dal 1775, dichiarano l’indipendenza: è l’atto di nascita degli Stati Uniti.",
    "source_ids": [
     "src-v-encyclopaedia-britannica-declaration-of-independ",
-    "src-v-encyclopaedia-britannica-american-revolution-the"
+    "src-v-encyclopaedia-britannica-american-revolution-the",
+    "src-v-office-of-the-historian-u-s-department-of-state-2"
    ],
    "editorial_status": "source-checked",
-   "notes": "Verificata il 19/11/2026: Approvata dal Congresso continentale il 4 luglio 1776 per le 13 colonie; guerra conclusa dalla pace di Parigi del 3 settembre 1783.",
+   "notes": "Verificata il 19/11/2026: Approvata dal Congresso continentale il 4 luglio 1776 per le 13 colonie; guerra conclusa dalla pace di Parigi del 3 settembre 1783. Riscontro del 22/12/2026: adottata il 4 luglio 1776. Corretta la sintesi: la guerra era già iniziata nel 1775, non fu aperta dalla Dichiarazione.",
    "layer": "eventi",
    "relevance": 1,
    "world_area": "NA",
-   "verified_on": "2026-11-19",
+   "verified_on": "2026-12-22",
    "images": [
     {
      "f": "Declaration of Independence (1819), by John Trumbull.jpg",
@@ -14336,14 +14373,16 @@
    },
    "summary": "Una serie di rivoluzioni e guerre mette fine al dominio spagnolo e portoghese in gran parte dell’America Latina.",
    "source_ids": [
-    "src-v-encyclopaedia-britannica-history-of-latin-americ"
+    "src-v-encyclopaedia-britannica-history-of-latin-americ",
+    "src-v-world-history-encyclopedia-monroe-doctrine",
+    "src-v-brown-university-library-pedro-i-and-pedro-ii"
    ],
    "editorial_status": "source-checked",
-   "notes": "Verificata il 19/11/2026: Tra 1808 e 1826 tutta l’America Latina tranne Cuba e Porto Rico si stacca da Spagna e Portogallo; Brasile indipendente il 7 settembre 1822. L’intervallo 1810–1825 indica la fase delle guerre.",
+   "notes": "Verificata il 19/11/2026: Tra 1808 e 1826 tutta l’America Latina tranne Cuba e Porto Rico si stacca da Spagna e Portogallo; Brasile indipendente il 7 settembre 1822. L’intervallo 1810–1825 indica la fase delle guerre. Riscontro del 22/12/2026: Bolívar e San Martín pongono fine al dominio spagnolo; il Brasile si separa dal Portogallo nel settembre 1822.",
    "layer": "eventi",
    "relevance": 1,
    "world_area": "SA",
-   "verified_on": "2026-11-19",
+   "verified_on": "2026-12-22",
    "images": [
     {
      "f": "Batalla de Ayacucho by Martín Tovar y Tovar (1827 - 1902).jpg",
@@ -14482,14 +14521,15 @@
    },
    "summary": "Le rivoluzioni del 1917 rovesciano il regime zarista e portano i bolscevichi al potere.",
    "source_ids": [
-    "src-v-encyclopaedia-britannica-russian-revolution"
+    "src-v-encyclopaedia-britannica-russian-revolution",
+    "src-v-united-states-holocaust-memorial-museum-the-russ"
    ],
    "editorial_status": "source-checked",
-   "notes": "Verificata il 19/11/2026: Due rivoluzioni nel 1917: a febbraio (marzo nel calendario gregoriano) abdica Nicola II; a ottobre (novembre) i bolscevichi di Lenin prendono il potere.",
+   "notes": "Verificata il 19/11/2026: Due rivoluzioni nel 1917: a febbraio (marzo nel calendario gregoriano) abdica Nicola II; a ottobre (novembre) i bolscevichi di Lenin prendono il potere. Riscontro del 22/12/2026: abdicazione dello zar in febbraio, presa del potere bolscevica il 24–25 ottobre (calendario giuliano).",
    "layer": "eventi",
    "relevance": 1,
    "world_area": "EU",
-   "verified_on": "2026-11-19",
+   "verified_on": "2026-12-22",
    "images": [
     {
      "f": "Soldiers demonstration.February 1917.jpg",
@@ -14723,7 +14763,8 @@
    ],
    "summary": "Gli insegnamenti attribuiti a Confucio influenzano profondamente etica, educazione e governo in Asia orientale.",
    "source_ids": [
-    "src-v-encyclopaedia-britannica-confucius"
+    "src-v-encyclopaedia-britannica-confucius",
+    "src-v-world-history-encyclopedia-ancient-chinese-philo"
    ],
    "editorial_status": "source-checked",
    "layer": "persone-idee",
@@ -14756,8 +14797,8 @@
     "label": "Qufu, Shandong · città natale",
     "precision": "representative_anchor"
    },
-   "notes": "Verificata il 23/11/2026: Confermati 551–479 a.C. (anno di nascita tradizionale) e l’origine a Qufu, nello stato di Lu (oggi Shandong). Aggiunto il punto sulla mappa a Qufu.",
-   "verified_on": "2026-11-23"
+   "notes": "Verificata il 23/11/2026: Confermati 551–479 a.C. (anno di nascita tradizionale) e l’origine a Qufu, nello stato di Lu (oggi Shandong). Aggiunto il punto sulla mappa a Qufu. Riscontro del 22/12/2026: 551–479 a.C.; il confucianesimo diventa filosofia di Stato sotto l’imperatore Han Wu.",
+   "verified_on": "2026-12-22"
   },
   {
    "id": "event-persian-wars",
@@ -14827,7 +14868,8 @@
    ],
    "summary": "La conquista dell’Impero achemenide crea un vasto spazio politico e culturale ellenistico.",
    "source_ids": [
-    "src-v-encyclopaedia-britannica-alexander-the-great"
+    "src-v-encyclopaedia-britannica-alexander-the-great",
+    "src-v-world-history-encyclopedia-alexander-the-great"
    ],
    "editorial_status": "source-checked",
    "subregion": "Macedonia, Egitto e Asia",
@@ -14861,8 +14903,8 @@
      "l": "Public domain"
     }
    ],
-   "notes": "Verificata il 23/11/2026: Confermati il passaggio dei Dardanelli nella primavera del 334 a.C., la conquista dell’impero persiano e la morte a Babilonia il 13 giugno 323 a.C. Punto sulla mappa spostato da un centro generico a Babilonia.",
-   "verified_on": "2026-11-23"
+   "notes": "Verificata il 23/11/2026: Confermati il passaggio dei Dardanelli nella primavera del 334 a.C., la conquista dell’impero persiano e la morte a Babilonia il 13 giugno 323 a.C. Punto sulla mappa spostato da un centro generico a Babilonia. Riscontro del 22/12/2026: Granico 334, Isso 333, Gaugamela 331 a.C.; inizio del periodo ellenistico alla sua morte nel 323 a.C.",
+   "verified_on": "2026-12-22"
   },
   {
    "id": "event-ashoka-edicts",
@@ -15478,10 +15520,11 @@
    "related_entity_ids": [
     "movement-scientific-revolution"
    ],
-   "summary": "La stampa tipografica europea accelera la riproduzione e circolazione dei testi, innestandosi su precedenti tecnologie asiatiche.",
+   "summary": "La stampa tipografica europea accelera la riproduzione e la circolazione dei testi. In Asia orientale i caratteri mobili esistevano già: se abbiano influenzato Gutenberg è dibattuto.",
    "source_ids": [
     "src-v-encyclopaedia-britannica-publishing-the-age-of-e",
-    "src-v-encyclopaedia-britannica-johannes-gutenberg-summ"
+    "src-v-encyclopaedia-britannica-johannes-gutenberg-summ",
+    "src-v-world-history-encyclopedia-the-printing-revoluti"
    ],
    "editorial_status": "source-checked",
    "layer": "tecnologie",
@@ -15514,8 +15557,8 @@
     "label": "Magonza · bottega di Gutenberg",
     "precision": "representative_anchor"
    },
-   "notes": "Verificata il 23/11/2026: Gutenberg sperimentava la stampa a Magonza dal 1438; la Bibbia a 42 linee fu completata entro il 1455. I libri stampati fino al 1500 sono gli incunaboli: in 50 anni in Europa si superarono i 9 milioni di copie. Aggiunto il punto sulla mappa a Magonza. Non verificato sulle fonti: il legame con le precedenti tecniche asiatiche (caratteri mobili in Cina dall’XI secolo, verificato nella voce sui Song, non in queste fonti).",
-   "verified_on": "2026-11-23"
+   "notes": "Verificata il 23/11/2026: Gutenberg sperimentava la stampa a Magonza dal 1438; la Bibbia a 42 linee fu completata entro il 1455. I libri stampati fino al 1500 sono gli incunaboli: in 50 anni in Europa si superarono i 9 milioni di copie. Aggiunto il punto sulla mappa a Magonza. Riscontro del 22/12/2026: caratteri mobili metallici in Corea nel 1234 e caratteri mobili in Cina prima di Gutenberg; se l’idea sia arrivata in Europa attraverso i mercanti è dibattuto. Sintesi resa più prudente su questo punto.",
+   "verified_on": "2026-12-22"
   },
   {
    "id": "event-1492",
@@ -16897,7 +16940,9 @@
     "precision": "representative_anchor"
    },
    "source_ids": [
-    "src-v-ebsco-research-starters-fertile-crescent"
+    "src-v-ebsco-research-starters-fertile-crescent",
+    "src-v-world-history-encyclopedia-agriculture-in-the-fe",
+    "src-v-pnas-regional-diversity-on-the-timing-for-the-in"
    ],
    "editorial_status": "source-checked",
    "layer": "tecnologie",
@@ -16906,8 +16951,8 @@
    "event_type": "process",
    "place_name": "Levante, Anatolia e alta Mesopotamia",
    "related_entity_ids": [],
-   "notes": "Verificata il 19/11/2026: Confermati colture fondatrici (farro, monococco, orzo, lenticchie) e primi animali domestici (pecore, capre, bovini, maiali).",
-   "verified_on": "2026-11-19",
+   "notes": "Verificata il 19/11/2026: Confermati colture fondatrici (farro, monococco, orzo, lenticchie) e primi animali domestici (pecore, capre, bovini, maiali). Riscontro del 22/12/2026: grano e capre entro il 9000 a.C., bovini intorno all’8500 a.C., piselli e lenticchie intorno all’8000 a.C.; tempi diversi da zona a zona.",
+   "verified_on": "2026-12-22",
    "images": [
     {
      "f": "Tigris River, Diyarbakır (Turkey) - The beginning of the \"Fertile Crescent\".JPG",
@@ -17498,7 +17543,8 @@
    },
    "source_ids": [
     "src-v-encyclopaedia-britannica-lindisfarne-raid",
-    "src-v-encyclopaedia-britannica-vinland-summary"
+    "src-v-encyclopaedia-britannica-vinland-summary",
+    "src-v-nationalmuseet-danimarca-the-viking-age"
    ],
    "editorial_status": "source-checked",
    "layer": "eventi",
@@ -17507,8 +17553,8 @@
    "event_type": "process",
    "place_name": "Scandinavia, isole britanniche, Atlantico settentrionale, Russia",
    "related_entity_ids": [],
-   "notes": "Verificata il 19/11/2026: Incursione di Lindisfarne (8 giugno 793) come inizio dell’età vichinga; rotte dall’Islanda all’Europa orientale; insediamento di L’Anse aux Meadows intorno al 1000.",
-   "verified_on": "2026-11-19",
+   "notes": "Verificata il 19/11/2026: Incursione di Lindisfarne (8 giugno 793) come inizio dell’età vichinga; rotte dall’Islanda all’Europa orientale; insediamento di L’Anse aux Meadows intorno al 1000. Riscontro del 22/12/2026: spedizioni per commercio, bottino e conquista; il museo danese usa l’intervallo 800–1050, l’atlante quello convenzionale 793–1066.",
+   "verified_on": "2026-12-22",
    "images": [
     {
      "f": "Viking attack on Guérande, from a Saint-Aubin MS.jpg",
@@ -19332,7 +19378,9 @@
    },
    "source_ids": [
     "src-v-encyclopaedia-britannica-sugar-revolution",
-    "src-v-encyclopaedia-britannica-slavery-slavery-in-the"
+    "src-v-encyclopaedia-britannica-slavery-slavery-in-the",
+    "src-v-world-history-encyclopedia-sugar-the-rise-of-the",
+    "src-v-the-national-archives-when-did-plantation-worker"
    ],
    "editorial_status": "source-checked",
    "layer": "eventi",
@@ -19343,8 +19391,8 @@
    "related_entity_ids": [
     "event-tratta-atlantica-degli-schiavi"
    ],
-   "notes": "Verificata il 19/11/2026: Rivoluzione dello zucchero a Barbados dagli anni Quaranta del Seicento; circa due terzi degli schiavi deportati finirono nelle colonie dello zucchero; abolizione nelle colonie britanniche nel 1834.",
-   "verified_on": "2026-11-19",
+   "notes": "Verificata il 19/11/2026: Rivoluzione dello zucchero a Barbados dagli anni Quaranta del Seicento; circa due terzi degli schiavi deportati finirono nelle colonie dello zucchero; abolizione nelle colonie britanniche nel 1834. Riscontro del 22/12/2026: Barbados diventa una grande fabbrica di zucchero negli anni 1640; schiavitù abolita nel 1834, apprendistato fino al 1838.",
+   "verified_on": "2026-12-22",
    "images": [
     {
      "f": "The Mill Yard - Ten Views in the Island of Antigua (1823), plate V - BL.jpg",
@@ -19885,7 +19933,8 @@
    },
    "source_ids": [
     "src-v-encyclopaedia-britannica-risorgimento",
-    "src-v-encyclopaedia-britannica-italy-garibaldi-and-the"
+    "src-v-encyclopaedia-britannica-italy-garibaldi-and-the",
+    "src-v-treccani-risorgimento"
    ],
    "editorial_status": "source-checked",
    "layer": "eventi",
@@ -19897,8 +19946,8 @@
    "related_entity_ids": [
     "state-italy-kingdom"
    ],
-   "notes": "Verificata il 19/11/2026: Movimento dal 1815 circa; Regno d’Italia proclamato il 17 marzo 1861; Veneto nel 1866, Roma nel 1870, capitale dal 1871.",
-   "verified_on": "2026-11-19",
+   "notes": "Verificata il 19/11/2026: Movimento dal 1815 circa; Regno d’Italia proclamato il 17 marzo 1861; Veneto nel 1866, Roma nel 1870, capitale dal 1871. Riscontro del 22/12/2026: guerre del 1848–49 e 1859, Mille nel maggio 1860, Regno d’Italia nel 1861, Veneto nel 1866 e Roma nel 1870. Il trasferimento della capitale (1871) non è trattato in questa fonte.",
+   "verified_on": "2026-12-22",
    "images": [
     {
      "f": "Episodio delle cinque giornate (Baldassare Verazzi).jpg",
@@ -20537,7 +20586,8 @@
    },
    "source_ids": [
     "src-v-encyclopaedia-britannica-chinese-revolution-1911",
-    "src-v-encyclopaedia-britannica-sun-yat-sen-the-revolut"
+    "src-v-encyclopaedia-britannica-sun-yat-sen-the-revolut",
+    "src-v-office-of-the-historian-u-s-department-of-state-3"
    ],
    "editorial_status": "source-checked",
    "layer": "eventi",
@@ -20548,8 +20598,8 @@
    "related_entity_ids": [
     "civilization-qing"
    ],
-   "notes": "Verificata il 19/11/2026: Precisato che Sun Yat-sen fu presidente provvisorio e lasciò il posto a Yuan Shikai nel febbraio 1912.",
-   "verified_on": "2026-11-19",
+   "notes": "Verificata il 19/11/2026: Precisato che Sun Yat-sen fu presidente provvisorio e lasciò il posto a Yuan Shikai nel febbraio 1912. Riscontro del 22/12/2026: rivolta di Wuchang nell’autunno 1911, Sun Yat-sen presidente provvisorio, abdicazione nel febbraio 1912, poi Yuan Shikai.",
+   "verified_on": "2026-12-22",
    "images": [
     {
      "f": "Xinhai Revolution in Shanghai.jpg",
@@ -20779,7 +20829,8 @@
    },
    "source_ids": [
     "src-v-u-s-national-archives-jacksons-message-to-congre",
-    "src-v-u-s-national-park-service-american-expansion-tur"
+    "src-v-u-s-national-park-service-american-expansion-tur",
+    "src-v-library-of-congress-disaster-at-wounded-knee"
    ],
    "editorial_status": "source-checked",
    "layer": "eventi",
@@ -20788,8 +20839,8 @@
    "event_type": "process",
    "place_name": "Stati Uniti occidentali e Oklahoma",
    "related_entity_ids": [],
-   "notes": "Verificata il 19/11/2026: Indian Removal Act del 28 maggio 1830; deportazioni degli anni Trenta verso il Territorio indiano (circa 100.000 persone secondo NPS); politica estesa verso ovest fino al Pacifico. Non verificato sulle fonti: La data di fine (1890) non è coperta dalle fonti citate.",
-   "verified_on": "2026-11-19",
+   "notes": "Verificata il 19/11/2026: Indian Removal Act del 28 maggio 1830; deportazioni degli anni Trenta verso il Territorio indiano (circa 100.000 persone secondo NPS); politica estesa verso ovest fino al Pacifico. Riscontro del 22/12/2026: il massacro di Wounded Knee (29 dicembre 1890), uno degli ultimi scontri militari con i nativi delle Pianure, motiva la data di fine.",
+   "verified_on": "2026-12-22",
    "images": [
     {
      "f": "TrailofTearsMemorial-3.jpg",
@@ -21412,7 +21463,9 @@
    },
    "source_ids": [
     "src-v-encyclopaedia-britannica-transatlantic-slave-tra",
-    "src-v-encyclopaedia-britannica-slavery-ways-of-ending"
+    "src-v-encyclopaedia-britannica-slavery-ways-of-ending",
+    "src-v-nazioni-unite-international-day-of-remembrance-o",
+    "src-v-world-history-encyclopedia-timeline-slavery"
    ],
    "editorial_status": "source-checked",
    "layer": "eventi",
@@ -21424,8 +21477,8 @@
     "event-tratta-atlantica-degli-schiavi",
     "event-rivoluzione-haitiana"
    ],
-   "notes": "Verificata il 19/11/2026: Abolizione britannica della tratta nel 1807; schiavitù abolita nelle colonie britanniche nel 1834, negli Stati Uniti nel 1865, a Cuba nel 1886; il Brasile ultimo nell’emisfero occidentale il 13 maggio 1888.",
-   "verified_on": "2026-11-19",
+   "notes": "Verificata il 19/11/2026: Abolizione britannica della tratta nel 1807; schiavitù abolita nelle colonie britanniche nel 1834, negli Stati Uniti nel 1865, a Cuba nel 1886; il Brasile ultimo nell’emisfero occidentale il 13 maggio 1888. Riscontro del 22/12/2026: legge britannica contro la tratta del 25 marzo 1807, rivolte e indipendenza di Haiti, legge brasiliana del Ventre libero nel 1871. Il 1888 per il Brasile resta coperto da Britannica.",
+   "verified_on": "2026-12-22",
    "images": [
     {
      "f": "Biard Abolition de l'esclavage 1849.jpg",
@@ -21570,7 +21623,8 @@
    },
    "source_ids": [
     "src-v-united-states-holocaust-memorial-museum-the-holo",
-    "src-v-united-states-holocaust-memorial-museum-world-wa"
+    "src-v-united-states-holocaust-memorial-museum-world-wa",
+    "src-v-the-national-wwii-museum-how-did-adolf-hitler-ha"
    ],
    "editorial_status": "source-checked",
    "layer": "eventi",
@@ -21581,8 +21635,8 @@
    "related_entity_ids": [
     "event-world-war-two"
    ],
-   "notes": "Verificata il 19/11/2026: Hitler cancelliere il 30 gennaio 1933; regime nazista fino al 1945; ideologia razzista e progetto di espansione a est.",
-   "verified_on": "2026-11-19",
+   "notes": "Verificata il 19/11/2026: Hitler cancelliere il 30 gennaio 1933; regime nazista fino al 1945; ideologia razzista e progetto di espansione a est. Riscontro del 22/12/2026: cancelliere nel 1933, dittatura dopo l’incendio del Reichstag, invasione della Polonia nel settembre 1939, fine nel 1945.",
+   "verified_on": "2026-12-22",
    "images": [
     {
      "f": "A menorah defies the Nazi flag 1931.jpg",
@@ -21768,7 +21822,9 @@
     "precision": "representative_anchor"
    },
    "source_ids": [
-    "src-v-encyclopaedia-britannica-collapse-of-the-soviet"
+    "src-v-encyclopaedia-britannica-collapse-of-the-soviet",
+    "src-v-office-of-the-historian-u-s-department-of-state-4",
+    "src-v-imperial-war-museums-how-did-the-cold-war-end"
    ],
    "editorial_status": "source-checked",
    "layer": "eventi",
@@ -21779,8 +21835,8 @@
    "related_entity_ids": [
     "event-berlin-wall"
    ],
-   "notes": "Verificata il 19/11/2026: Scioglimento formale il 31 dicembre 1991; 15 repubbliche diventano stati indipendenti; fine della Guerra fredda.",
-   "verified_on": "2026-11-19",
+   "notes": "Verificata il 19/11/2026: Scioglimento formale il 31 dicembre 1991; 15 repubbliche diventano stati indipendenti; fine della Guerra fredda. Riscontro del 22/12/2026: dimissioni di Gorbaciov il 25 dicembre 1991 e scioglimento formale il 26 dicembre.",
+   "verified_on": "2026-12-22",
    "images": [
     {
      "f": "Mitingas Vingio parke Vilniuje 1988 m. (2).jpg",
@@ -22583,7 +22639,8 @@
    },
    "source_ids": [
     "src-v-encyclopaedia-britannica-special-economic-zone-s",
-    "src-v-encyclopaedia-britannica-deng-xiaoping"
+    "src-v-encyclopaedia-britannica-deng-xiaoping",
+    "src-v-world-bank-blogs-reflections-on-forty-years-of-c"
    ],
    "editorial_status": "source-checked",
    "layer": "eventi",
@@ -22592,8 +22649,8 @@
    "event_type": "political",
    "place_name": "Cina · Shenzhen",
    "related_entity_ids": [],
-   "notes": "Verificata il 19/11/2026: Riforme dal 1978 (decollettivizzazione, mercato, investimenti esteri); prime quattro zone economiche speciali nel 1980; nel 1992 politiche estese a una ventina di grandi città interne.",
-   "verified_on": "2026-11-19",
+   "notes": "Verificata il 19/11/2026: Riforme dal 1978 (decollettivizzazione, mercato, investimenti esteri); prime quattro zone economiche speciali nel 1980; nel 1992 politiche estese a una ventina di grandi città interne. Riscontro del 22/12/2026: svolta del 1978, prime quattro zone economiche speciali nel 1980, viaggio nel Sud del 1992.",
+   "verified_on": "2026-12-22",
    "images": [
     {
      "f": "2011 深圳 莲花山顶－邓小平头像 - panoramio.jpg",
@@ -22824,7 +22881,8 @@
    },
    "source_ids": [
     "src-v-encyclopaedia-britannica-history-of-vietnam",
-    "src-v-encyclopaedia-britannica-fall-of-saigon-1975"
+    "src-v-encyclopaedia-britannica-fall-of-saigon-1975",
+    "src-v-office-of-the-historian-u-s-department-of-state-5"
    ],
    "editorial_status": "source-checked",
    "layer": "eventi",
@@ -22833,8 +22891,8 @@
    "event_type": "war",
    "place_name": "Vietnam",
    "related_entity_ids": [],
-   "notes": "Verificata il 19/11/2026: Britannica data la guerra 1954–1975 (inizio portato dal 1955 al 1954); caduta di Saigon il 30 aprile 1975; unificazione formale il 2 luglio 1976.",
-   "verified_on": "2026-11-19",
+   "notes": "Verificata il 19/11/2026: Britannica data la guerra 1954–1975 (inizio portato dal 1955 al 1954); caduta di Saigon il 30 aprile 1975; unificazione formale il 2 luglio 1976. Riscontro del 22/12/2026: accordi del 1973 e presa di Saigon il 30 aprile 1975. La riunificazione non è trattata in questa fonte.",
+   "verified_on": "2026-12-22",
    "images": [
     {
      "f": "VietnamMural.jpg",
@@ -22976,7 +23034,8 @@
     "precision": "representative_anchor"
    },
    "source_ids": [
-    "src-v-encyclopaedia-britannica-great-depression"
+    "src-v-encyclopaedia-britannica-great-depression",
+    "src-v-federal-reserve-history-the-great-depression"
    ],
    "editorial_status": "source-checked",
    "layer": "eventi",
@@ -22985,8 +23044,8 @@
    "event_type": "economic",
    "place_name": "New York",
    "related_entity_ids": [],
-   "notes": "Verificata il 19/11/2026: Dal 1929 al 1939 circa, quasi ogni paese colpito; negli Stati Uniti disoccupazione oltre il 20%; il New Deal crea circa 8,5 milioni di posti di lavoro.",
-   "verified_on": "2026-11-19",
+   "notes": "Verificata il 19/11/2026: Dal 1929 al 1939 circa, quasi ogni paese colpito; negli Stati Uniti disoccupazione oltre il 20%; il New Deal crea circa 8,5 milioni di posti di lavoro. Riscontro del 22/12/2026: contrazione iniziata negli Stati Uniti nel 1929 e diffusa nel mondo attraverso il gold standard. Questa fonte ne indica la fine nel 1941, l’atlante il 1939.",
+   "verified_on": "2026-12-22",
    "images": [
     {
      "f": "Lange-MigrantMother02.jpg",
@@ -23110,7 +23169,8 @@
     "precision": "representative_anchor"
    },
    "source_ids": [
-    "src-v-encyclopaedia-britannica-cuban-revolution"
+    "src-v-encyclopaedia-britannica-cuban-revolution",
+    "src-v-library-of-congress-a-historical-perspective-on"
    ],
    "editorial_status": "source-checked",
    "layer": "eventi",
@@ -23119,8 +23179,8 @@
    "event_type": "revolution",
    "place_name": "Cuba · L’Avana",
    "related_entity_ids": [],
-   "notes": "Verificata il 19/11/2026: Dall’assalto alla caserma Moncada (26 luglio 1953) alla caduta di Batista (1° gennaio 1959); Fidel e Raúl Castro, Che Guevara; poi stato a partito unico allineato all’URSS.",
-   "verified_on": "2026-11-19",
+   "notes": "Verificata il 19/11/2026: Dall’assalto alla caserma Moncada (26 luglio 1953) alla caduta di Batista (1° gennaio 1959); Fidel e Raúl Castro, Che Guevara; poi stato a partito unico allineato all’URSS. Riscontro del 22/12/2026: presa del potere nel 1959 e avvicinamento all’Unione Sovietica. Gli inizi nel 1953 non sono trattati in questa fonte.",
+   "verified_on": "2026-12-22",
    "images": [
     {
      "f": "Museum of Revolution Cuba.jpg",
@@ -23601,7 +23661,9 @@
    },
    "source_ids": [
     "src-v-nazioni-unite-history-of-the-united-nations",
-    "src-v-nazioni-unite-universal-declaration-of-human-rig"
+    "src-v-nazioni-unite-universal-declaration-of-human-rig",
+    "src-v-library-of-congress-today-in-history-october-24",
+    "src-v-fdr-presidential-library-museum-universal-declar"
    ],
    "editorial_status": "source-checked",
    "layer": "eventi",
@@ -23610,8 +23672,8 @@
    "event_type": "political",
    "place_name": "San Francisco, New York, Parigi",
    "related_entity_ids": [],
-   "notes": "Verificata il 19/11/2026: Carta firmata il 26 giugno 1945, ONU in vigore dal 24 ottobre 1945; Dichiarazione universale proclamata a Parigi il 10 dicembre 1948.",
-   "verified_on": "2026-11-19",
+   "notes": "Verificata il 19/11/2026: Carta firmata il 26 giugno 1945, ONU in vigore dal 24 ottobre 1945; Dichiarazione universale proclamata a Parigi il 10 dicembre 1948. Riscontro del 22/12/2026: Carta in vigore dal 24 ottobre 1945, Dichiarazione universale adottata dall’Assemblea generale il 10 dicembre 1948.",
+   "verified_on": "2026-12-22",
    "images": [
     {
      "f": "United Nations Headquarters in New York City, view from Roosevelt Island.jpg",
@@ -23651,7 +23713,9 @@
     "precision": "representative_anchor"
    },
    "source_ids": [
-    "src-v-encyclopaedia-britannica-cold-war"
+    "src-v-encyclopaedia-britannica-cold-war",
+    "src-v-john-f-kennedy-presidential-library-and-museum-t",
+    "src-v-imperial-war-museums-how-did-the-cold-war-end"
    ],
    "editorial_status": "source-checked",
    "layer": "eventi",
@@ -23663,8 +23727,8 @@
     "event-berlin-wall",
     "event-ussr-dissolution"
    ],
-   "notes": "Verificata il 19/11/2026: 1947–1991; rivalità politica, economica e propagandistica tra Stati Uniti e URSS con i rispettivi alleati; corsa agli armamenti, guerre per procura, corsa allo spazio; fine con lo scioglimento dell’URSS.",
-   "verified_on": "2026-11-19",
+   "notes": "Verificata il 19/11/2026: 1947–1991; rivalità politica, economica e propagandistica tra Stati Uniti e URSS con i rispettivi alleati; corsa agli armamenti, guerre per procura, corsa allo spazio; fine con lo scioglimento dell’URSS. Riscontro del 22/12/2026: NATO 1949 e Patto di Varsavia 1955, crisi di Cuba, Corea e Vietnam, fine tra il 1989 e il 1991.",
+   "verified_on": "2026-12-22",
    "images": [
     {
      "f": "C-47s at Tempelhof Airport Berlin 1948.jpg",
@@ -23732,7 +23796,8 @@
    },
    "source_ids": [
     "src-v-organizzazione-mondiale-della-sanita-coronavirus",
-    "src-v-organizzazione-mondiale-della-sanita-coronavirus-2"
+    "src-v-organizzazione-mondiale-della-sanita-coronavirus-2",
+    "src-v-the-lancet-respiratory-medicine-who-ends-the-cov"
    ],
    "editorial_status": "source-checked",
    "layer": "eventi",
@@ -23741,8 +23806,8 @@
    "event_type": "epidemic",
    "place_name": "Mondo",
    "related_entity_ids": [],
-   "notes": "Verificata il 19/11/2026: Emergenza internazionale dal 30 gennaio 2020, pandemia dall’11 marzo 2020, fine dell’emergenza il 5 maggio 2023; oltre 7 milioni di morti segnalati (stima reale almeno 20 milioni); oltre 13,6 miliardi di dosi di vaccino entro il 2024.",
-   "verified_on": "2026-11-19",
+   "notes": "Verificata il 19/11/2026: Emergenza internazionale dal 30 gennaio 2020, pandemia dall’11 marzo 2020, fine dell’emergenza il 5 maggio 2023; oltre 7 milioni di morti segnalati (stima reale almeno 20 milioni); oltre 13,6 miliardi di dosi di vaccino entro il 2024. Riscontro del 22/12/2026: emergenza internazionale dichiarata nel gennaio 2020 e chiusa il 5 maggio 2023; stimati almeno 20 milioni di morti. L’intervallo dell’atlante è quello dell’emergenza.",
+   "verified_on": "2026-12-22",
    "images": [
     {
      "f": "SARS-CoV-2 without background.png",
@@ -29591,7 +29656,8 @@
    "url": "https://www.ucl.ac.uk/museums-static/digitalegypt/chronology/index.html",
    "source_type": "university_research_resource",
    "supports": [
-    "state-ancient-egypt"
+    "state-ancient-egypt",
+    "tech-arch-great-pyramid"
    ],
    "notes": "Cronologia articolata di periodi culturali e dinastici; segnala l'incertezza delle date più antiche."
   },
@@ -29777,17 +29843,6 @@
    "notes": "Fonte istituzionale di orientamento; scheda da approfondire nella successiva verifica editoriale."
   },
   {
-   "id": "src-senato-unita-italia",
-   "institution": "Senato della Repubblica",
-   "title": "L’Unità d’Italia",
-   "url": "https://www.senato.it/",
-   "source_type": "institutional_starting_point",
-   "supports": [
-    "state-italy-kingdom"
-   ],
-   "notes": "Fonte istituzionale di orientamento; scheda da approfondire nella successiva verifica editoriale."
-  },
-  {
    "id": "src-iwm-ww1",
    "institution": "Imperial War Museums",
    "title": "First World War",
@@ -29806,17 +29861,6 @@
    "source_type": "institutional_starting_point",
    "supports": [
     "event-world-war-two"
-   ],
-   "notes": "Fonte istituzionale di orientamento; scheda da approfondire nella successiva verifica editoriale."
-  },
-  {
-   "id": "src-quirinale-repubblica",
-   "institution": "Presidenza della Repubblica",
-   "title": "La nascita della Repubblica",
-   "url": "https://www.quirinale.it/",
-   "source_type": "institutional_starting_point",
-   "supports": [
-    "event-italian-republic-referendum"
    ],
    "notes": "Fonte istituzionale di orientamento; scheda da approfondire nella successiva verifica editoriale."
   },
@@ -29849,7 +29893,8 @@
    "url": "https://whc.unesco.org/en/list/1269/",
    "source_type": "world_heritage_record",
    "supports": [
-    "culture-caral"
+    "culture-caral",
+    "tech-arch-caral"
    ],
    "notes": "Cronologia radiocarbonica dello sviluppo tra circa 3000 e 1800 a.C.; architettura monumentale, piattaforme e piazze circolari infossate."
   },
@@ -29889,18 +29934,6 @@
     "event-1533-inca"
    ],
    "notes": "Inquadra Chavín, Tiwanaku, Wari, Chimú e Inka come tradizioni e poteri precedenti che contribuirono al contesto dell'espansione inca; date sintetiche da leggere come orientative."
-  },
-  {
-   "id": "src-peru-travel-history",
-   "institution": "PROMPERÚ · Peru Travel",
-   "title": "History of Peru",
-   "url": "https://www.peru.travel/about-peru/history",
-   "source_type": "national_tourism_history_overview",
-   "supports": [
-    "culture-paracas",
-    "culture-chimu"
-   ],
-   "notes": "Quadro introduttivo delle sequenze culturali peruviane; fonte istituzionale di sintesi, da integrare con archeologia specialistica per cronologie locali."
   },
   {
    "id": "src-inah-olmec",
@@ -30058,24 +30091,6 @@
    "notes": "Quadro di eventi globali e reti commerciali, inclusa la Via della Seta e i contatti intercontinentali."
   },
   {
-   "id": "src-met-andean-timeline",
-   "institution": "The Metropolitan Museum of Art",
-   "title": "Central and Southern Andes, 1–500 A.D.",
-   "url": "https://www.metmuseum.org/toah/ht/05/sac.html",
-   "source_type": "museum_research_timeline",
-   "supports": [],
-   "notes": "Cronologie comparate delle culture andine Paracas, Nazca, Moche e Wari."
-  },
-  {
-   "id": "src-smithsonian-science",
-   "institution": "Smithsonian Libraries and Archives",
-   "title": "History of Science and Technology Research Guide",
-   "url": "https://library.si.edu/research/history-science-technology",
-   "source_type": "museum_research_guide",
-   "supports": [],
-   "notes": "Risorsa bibliografica istituzionale per la storia della scienza e della tecnologia."
-  },
-  {
    "id": "src-asist-chronology",
    "institution": "Association for Information Science and Technology",
    "title": "Chronology of Information Science and Technology",
@@ -30129,7 +30144,8 @@
     "event-rapanui-agricultural-landscape",
     "event-rapanui-birdman-cult",
     "event-rapanui-slave-raids",
-    "event-rapanui-unesco-listing"
+    "event-rapanui-unesco-listing",
+    "tech-arch-moai"
    ],
    "notes": "Scheda UNESCO del Patrimonio mondiale: circa 900 moai, oltre 300 piattaforme ahu, cave, arte rupestre, villaggio cerimoniale di Orongo e paesaggio produttivo. Riporta la periodizzazione tradizionale e la narrazione della crisi ecologica, da affiancare alla ricerca archeologica più recente."
   },
@@ -30183,7 +30199,8 @@
    "source_type": "peer_reviewed_research_article",
    "supports": [
     "culture-rapanui",
-    "event-rapanui-rongorongo-dating-2024"
+    "event-rapanui-rongorongo-dating-2024",
+    "tech-scr-rongorongo"
    ],
    "notes": "Ferrara, Tassoni, Kromer et al., 2024. Nuove datazioni radiocarboniche su tavolette roŋoroŋo; i risultati riaprono la discussione sulla cronologia del sistema di segni, senza consentire una decifrazione condivisa."
   },
@@ -30196,81 +30213,10 @@
    "supports": [
     "culture-rapanui",
     "event-rapanui-moai-tradition",
-    "event-rapanui-agricultural-landscape"
+    "event-rapanui-agricultural-landscape",
+    "tech-arch-moai"
    ],
    "notes": "Terry L. Hunt e Carl P. Lipo, 2017. Sintesi archeologica su insediamento, agricoltura, organizzazione sociale, produzione e trasporto dei moai; invita a superare la narrazione semplicistica dell’ecocidio."
-  },
-  {
-   "id": "src-british-museum-collection",
-   "institution": "The British Museum",
-   "title": "Collection online",
-   "url": "https://www.britishmuseum.org/collection",
-   "source_type": "museum_collection_catalogue",
-   "supports": [],
-   "notes": "Catalogo digitale di oggetti, iscrizioni, opere e reperti provenienti da numerose aree e periodi. Fonte di consultazione per confrontare manufatti e provenienze; le singole schede vanno citate caso per caso."
-  },
-  {
-   "id": "src-smithsonian-collections",
-   "institution": "Smithsonian Institution",
-   "title": "Smithsonian Collections Search",
-   "url": "https://www.si.edu/collections",
-   "source_type": "museum_collection_catalogue",
-   "supports": [],
-   "notes": "Portale di ricerca delle collezioni museali, archivistiche e scientifiche Smithsonian. Utile per la cultura materiale, la storia della scienza e le culture del mondo."
-  },
-  {
-   "id": "src-met-timeline-art-history",
-   "institution": "The Metropolitan Museum of Art",
-   "title": "Heilbrunn Timeline of Art History",
-   "url": "https://www.metmuseum.org/toah/",
-   "source_type": "museum_research_timeline",
-   "supports": [],
-   "notes": "Saggi e cronologie storico-artistiche redatti da curatori e studiosi del museo, organizzati per periodo, area geografica e tema."
-  },
-  {
-   "id": "src-perseus-digital-library",
-   "institution": "Tufts University",
-   "title": "Perseus Digital Library",
-   "url": "https://www.perseus.tufts.edu/hopper/",
-   "source_type": "university_primary_source_repository",
-   "supports": [],
-   "notes": "Biblioteca digitale di testi, traduzioni, strumenti linguistici e materiali per lo studio del mondo greco-romano e dell'antichità."
-  },
-  {
-   "id": "src-silk-road-seattle",
-   "institution": "University of Washington",
-   "title": "Silk Road Seattle",
-   "url": "https://depts.washington.edu/silkroad/",
-   "source_type": "university_research_project",
-   "supports": [],
-   "notes": "Progetto didattico e di ricerca con testi, immagini, mappe e oggetti sulle reti eurasiatiche e gli scambi lungo la Via della Seta."
-  },
-  {
-   "id": "src-mapping-past-societies",
-   "institution": "Harvard University",
-   "title": "Mapping Past Societies",
-   "url": "https://mappingpastsocieties.org/",
-   "source_type": "historical_gis_project",
-   "supports": [],
-   "notes": "Atlante storico-spaziale per l'analisi GIS delle società antiche e medievali, con particolare attenzione al mondo romano e all'Eurasia occidentale."
-  },
-  {
-   "id": "src-library-congress-world-digital",
-   "institution": "Library of Congress",
-   "title": "World Digital Library collections",
-   "url": "https://www.loc.gov/collections/world-digital-library/",
-   "source_type": "digital_primary_source_collection",
-   "supports": [],
-   "notes": "Collezione digitale internazionale di manoscritti, mappe, libri, fotografie e altri documenti storici provenienti da istituzioni partner."
-  },
-  {
-   "id": "src-fordham-sourcebooks",
-   "institution": "Fordham University",
-   "title": "Internet History Sourcebooks Project",
-   "url": "https://sourcebooks.fordham.edu/",
-   "source_type": "university_primary_source_repository",
-   "supports": [],
-   "notes": "Repertorio universitario di fonti testuali in traduzione per storia antica, medievale e moderna, con sezioni regionali e tematiche."
   },
   {
    "id": "src-met-oceania-lapita",
@@ -30279,7 +30225,8 @@
    "url": "https://www.metmuseum.org/toah/ht/03/oc.html",
    "source_type": "museum_chronology",
    "supports": [
-    "culture-lapita"
+    "culture-lapita",
+    "tech-nav-lapita"
    ],
    "notes": "Sintesi museale sulla diffusione della cultura Lapita nel Pacifico occidentale e sulle cronologie di insediamento; le date sono approssimative."
   },
@@ -30301,7 +30248,8 @@
    "url": "https://whc.unesco.org/en/list/1572",
    "source_type": "world_heritage_record",
    "supports": [
-    "site-gobekli-tepe"
+    "site-gobekli-tepe",
+    "tech-arch-gobekli-tepe"
    ],
    "notes": "Cronologia dei recinti megalitici (circa 9600–8200 a.C.) e loro significato come prime architetture monumentali."
   },
@@ -30356,7 +30304,8 @@
    "url": "https://whc.unesco.org/en/list/1503",
    "source_type": "world_heritage_record",
    "supports": [
-    "site-nan-madol"
+    "site-nan-madol",
+    "tech-arch-nan-madol"
    ],
    "notes": "Isolotti artificiali con strutture megalitiche in basalto costruite tra il 1200 e il 1500 circa."
   },
@@ -30570,17 +30519,6 @@
    "notes": "Taglio del legno a L’Anse aux Meadows datato al 1021."
   },
   {
-   "id": "src-wiki-compass",
-   "institution": "Wikipedia",
-   "title": "History of the compass",
-   "url": "https://en.wikipedia.org/wiki/History_of_the_compass",
-   "source_type": "encyclopedia",
-   "supports": [
-    "tech-nav-compass"
-   ],
-   "notes": "Sintesi enciclopedica (Shen Kuo 1088; Zhu Yu 1111–1117): punto di partenza da verificare su fonti specialistiche."
-  },
-  {
    "id": "src-ca-founder-crops",
    "institution": "Current Anthropology (Weiss, Zohary, 2011)",
    "title": "The Neolithic Southwest Asian Founder Crops: Their Biology and Archaeobotany",
@@ -30620,7 +30558,8 @@
    "url": "https://whc.unesco.org/en/list/887",
    "source_type": "world_heritage_record",
    "supports": [
-    "site-kuk-swamp"
+    "site-kuk-swamp",
+    "tech-agr-kuk"
    ],
    "notes": "Coltivazione da almeno 7000 anni, forse 10.000; passaggio all’agricoltura intorno a 6500 anni fa."
   },
@@ -30711,50 +30650,6 @@
     "tech-idr-dujiangyan"
    ],
    "notes": "Sistema di irrigazione costruito intorno al 256 a.C., ancora in uso."
-  },
-  {
-   "id": "src-openstax-world-history-1",
-   "institution": "OpenStax · Rice University",
-   "title": "World History, Volume 1: to 1500 (Kordas, Lynch, Nelson, Tatlock, 2022)",
-   "url": "https://open.umn.edu/opentextbooks/textbooks/world-history-volume-1-to-1500",
-   "source_type": "open_textbook",
-   "notes": "Manuale universitario introduttivo ad accesso aperto (CC BY), impianto di storia mondiale. Riferimento generale di livello manuale: non ogni dettaglio delle voci collegate è stato confrontato riga per riga con il testo.",
-   "supports": [
-    "site-jericho-neolithic",
-    "site-nabta-playa",
-    "invention-ounjougou-pottery",
-    "culture-botai",
-    "site-ban-chiang",
-    "state-numidia",
-    "invention-ulugh-beg-observatory",
-    "state-purepecha"
-   ]
-  },
-  {
-   "id": "src-openstax-world-history-2",
-   "institution": "OpenStax · Rice University",
-   "title": "World History, Volume 2: from 1400 (Kordas, Lynch, Nelson, Tatlock, 2022)",
-   "url": "https://open.umn.edu/opentextbooks/textbooks/world-history-volume-2-from-1400-volume-2",
-   "source_type": "open_textbook",
-   "notes": "Manuale universitario introduttivo ad accesso aperto (CC BY), impianto di storia mondiale. Riferimento generale di livello manuale: non ogni dettaglio delle voci collegate è stato confrontato riga per riga con il testo.",
-   "supports": [
-    "state-barbary-regencies",
-    "state-bukhara-khanate",
-    "movement-jesuits-global",
-    "event-isfahan-shah-abbas",
-    "event-st-augustine",
-    "event-new-amsterdam",
-    "event-young-turks",
-    "event-indian-national-congress",
-    "event-first-sino-japanese-war",
-    "event-california-gold-rush",
-    "event-canadian-confederation",
-    "event-opec",
-    "event-suez-crisis",
-    "event-african-union",
-    "event-bangladesh-independence",
-    "event-asean"
-   ]
   },
   {
    "id": "src-unesco-world-heritage-list",
@@ -32378,6 +32273,7 @@
    "url": "https://www.worldhistory.org/Berlin_Conference_1884-5/",
    "source_type": "encyclopedia",
    "supports": [
+    "movement-new-imperialism",
     "event-espansione-coloniale-europea-in-africa"
    ],
    "notes": "Fonte specifica usata nella verifica del 19 novembre 2026."
@@ -34703,6 +34599,8 @@
    "url": "https://www.worldhistory.org/Ottoman_Empire/",
    "source_type": "encyclopedia",
    "supports": [
+    "civilization-ottoman",
+    "event-caduta-di-costantinopoli",
     "event-suleiman"
    ],
    "notes": "Fonte specifica usata nella verifica del 19/11/2026."
@@ -38305,6 +38203,7 @@
    "url": "https://www.worldhistory.org/British_Industrial_Revolution/",
    "source_type": "encyclopedia",
    "supports": [
+    "movement-industrialization",
     "event-industrial-revolution"
    ],
    "notes": "Fonte specifica usata nella verifica del 23/11/2026."
@@ -40736,7 +40635,8 @@
    "source_type": "encyclopedia",
    "supports": [
     "culture-west-polynesia",
-    "event-east-polynesia-settlement"
+    "event-east-polynesia-settlement",
+    "tech-nav-lapita"
    ],
    "notes": "Fonte specifica usata nella verifica del 23/11/2026."
   },
@@ -46002,6 +45902,1056 @@
     "event-mabo-decision"
    ],
    "notes": "Fonte specifica usata nella verifica del 25/11/2026."
+  },
+  {
+   "id": "src-v-smithsonian-magazine-gobekli-tepe-the-worlds-fir",
+   "institution": "Smithsonian Magazine",
+   "title": "Gobekli Tepe: The World’s First Temple?",
+   "url": "https://www.smithsonianmag.com/history/gobekli-tepe-the-worlds-first-temple-83613665/",
+   "source_type": "institutional_document",
+   "supports": [
+    "tech-arch-gobekli-tepe"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-smithsonian-magazine-first-city-in-the-new-world",
+   "institution": "Smithsonian Magazine",
+   "title": "First City in the New World?",
+   "url": "https://www.smithsonianmag.com/history/first-city-in-the-new-world-66643778/",
+   "source_type": "institutional_document",
+   "supports": [
+    "tech-arch-caral"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-world-history-encyclopedia-stonehenge",
+   "institution": "World History Encyclopedia",
+   "title": "Stonehenge",
+   "url": "https://www.worldhistory.org/stonehenge/",
+   "source_type": "encyclopedia",
+   "supports": [
+    "tech-arch-stonehenge"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-world-history-encyclopedia-great-pyramid-of-giza",
+   "institution": "World History Encyclopedia",
+   "title": "Great Pyramid of Giza",
+   "url": "https://www.worldhistory.org/Great_Pyramid_of_Giza/",
+   "source_type": "encyclopedia",
+   "supports": [
+    "tech-arch-great-pyramid"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-world-history-encyclopedia-chartres-cathedral",
+   "institution": "World History Encyclopedia",
+   "title": "Chartres Cathedral",
+   "url": "https://www.worldhistory.org/Chartres_Cathedral/",
+   "source_type": "encyclopedia",
+   "supports": [
+    "tech-arch-chartres"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-the-metropolitan-museum-of-art-great-zimbabwe",
+   "institution": "The Metropolitan Museum of Art",
+   "title": "Great Zimbabwe",
+   "url": "https://www.metmuseum.org/essays/great-zimbabwe",
+   "source_type": "museum_or_educational",
+   "supports": [
+    "tech-arch-great-zimbabwe"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-smarthistory-moai-easter-island",
+   "institution": "Smarthistory",
+   "title": "Moai (Easter Island)",
+   "url": "https://smarthistory.org/easter-island-moai/",
+   "source_type": "museum_or_educational",
+   "supports": [
+    "tech-arch-moai"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-smarthistory-nan-madol",
+   "institution": "Smarthistory",
+   "title": "Nan Madol",
+   "url": "https://smarthistory.org/nan-madol/",
+   "source_type": "museum_or_educational",
+   "supports": [
+    "tech-arch-nan-madol"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-university-college-london-the-rise-of-metallurgy",
+   "institution": "University College London",
+   "title": "The Rise of Metallurgy in Eurasia",
+   "url": "https://www.ucl.ac.uk/social-historical-sciences/archaeology/research/research-directory/material-worlds/rise-metallurgy-eurasia",
+   "source_type": "institutional_document",
+   "supports": [
+    "tech-met-belovode"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-massachusetts-institute-of-technology-investigat",
+   "institution": "Massachusetts Institute of Technology",
+   "title": "Investigations at Tal-i Iblis: evidence for copper smelting during the Chalcolithic period",
+   "url": "https://dspace.mit.edu/handle/1721.1/33759",
+   "source_type": "institutional_document",
+   "supports": [
+    "tech-met-tal-i-iblis"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-smithsonian-museum-conservation-institute-four-t",
+   "institution": "Smithsonian Museum Conservation Institute",
+   "title": "Four-thousand-year-old gold artifacts from the Lake Titicaca basin, southern Peru",
+   "url": "https://mci.si.edu/node/1294468",
+   "source_type": "museum_or_educational",
+   "supports": [
+    "tech-met-andes-gold"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-the-metropolitan-museum-of-art-china-20001000-b",
+   "institution": "The Metropolitan Museum of Art",
+   "title": "China, 2000–1000 B.C.",
+   "url": "https://www.metmuseum.org/toah/ht/03/eac",
+   "source_type": "museum_or_educational",
+   "supports": [
+    "tech-met-erlitou"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-burkina-faso-dossier-di-candidatura-unesco-sites",
+   "institution": "Burkina Faso, dossier di candidatura UNESCO",
+   "title": "Sites de métallurgie ancienne du fer",
+   "url": "https://whc.unesco.org/document/168474",
+   "source_type": "institutional_document",
+   "supports": [
+    "tech-met-douroula"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-the-metropolitan-museum-of-art-the-origins-of-wr",
+   "institution": "The Metropolitan Museum of Art",
+   "title": "The Origins of Writing",
+   "url": "https://www.metmuseum.org/essays/the-origins-of-writing",
+   "source_type": "museum_or_educational",
+   "supports": [
+    "tech-scr-uruk"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-archaeology-magazine-earliest-egyptian-glyphs",
+   "institution": "Archaeology Magazine",
+   "title": "Earliest Egyptian Glyphs",
+   "url": "https://archive.archaeology.org/9903/newsbriefs/egypt.html",
+   "source_type": "institutional_document",
+   "supports": [
+    "tech-scr-abydos"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-world-history-encyclopedia-linear-a-script",
+   "institution": "World History Encyclopedia",
+   "title": "Linear A Script",
+   "url": "https://www.worldhistory.org/Linear_A_Script/",
+   "source_type": "encyclopedia",
+   "supports": [
+    "tech-scr-linear-a"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-smarthistory-oracle-bone-shang-dynasty",
+   "institution": "Smarthistory",
+   "title": "Oracle bone, Shang dynasty",
+   "url": "https://smarthistory.org/oracle-bone/",
+   "source_type": "museum_or_educational",
+   "supports": [
+    "tech-scr-oracle-bones"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-science-news-getting-a-read-on-early-maya-writin",
+   "institution": "Science News",
+   "title": "Getting a read on early Maya writing",
+   "url": "https://www.sciencenews.org/article/getting-read-early-maya-writing",
+   "source_type": "academic_article",
+   "supports": [
+    "tech-scr-san-bartolo"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-asian-art-museum-san-francisco-the-invention-of",
+   "institution": "Asian Art Museum, San Francisco",
+   "title": "The Invention of Woodblock Printing in the Tang and Song Dynasties",
+   "url": "https://education.asianart.org/resources/the-invention-of-woodblock-printing-in-the-tang-and-song-dynasties",
+   "source_type": "museum_or_educational",
+   "supports": [
+    "tech-scr-bi-sheng"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-library-of-congress-the-gutenberg-bible",
+   "institution": "Library of Congress",
+   "title": "The Gutenberg Bible",
+   "url": "https://www.loc.gov/exhibits/bibles/interactives/gutenberg/index.html",
+   "source_type": "institutional_document",
+   "supports": [
+    "tech-scr-gutenberg"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-universita-di-bologna-did-writing-in-rapa-nui-ea",
+   "institution": "Università di Bologna",
+   "title": "Did writing in Rapa Nui (Easter Island) appear before the Europeans?",
+   "url": "https://magazine.unibo.it/en/articles/did-writing-in-rapa-nui-easter-island-appear-before-the-europeans",
+   "source_type": "institutional_document",
+   "supports": [
+    "tech-scr-rongorongo"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-smithsonian-magazine-the-worlds-oldest-papyrus-a",
+   "institution": "Smithsonian Magazine",
+   "title": "The World’s Oldest Papyrus and What It Can Tell Us About the Great Pyramids",
+   "url": "https://www.smithsonianmag.com/history/ancient-egypt-shipping-mining-farming-economy-pyramids-180956619/",
+   "source_type": "institutional_document",
+   "supports": [
+    "tech-nav-wadi-al-jarf"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-university-of-hawaii-east-polynesia-colonized-fa",
+   "institution": "University of Hawaiʻi",
+   "title": "East Polynesia colonized faster and more recently than previously thought",
+   "url": "https://www.hawaii.edu/news/article.php?aId=4097",
+   "source_type": "institutional_document",
+   "supports": [
+    "tech-nav-east-polynesia"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-rijksuniversiteit-groningen-europeans-in-the-ame",
+   "institution": "Rijksuniversiteit Groningen",
+   "title": "Europeans in the Americas 1000 years ago",
+   "url": "https://www.rug.nl/news/2021/10/europeans-in-the-americas-1000-years-ago",
+   "source_type": "institutional_document",
+   "supports": [
+    "tech-nav-vinland"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-encyclopedia-com-shen-kua",
+   "institution": "Encyclopedia.com (Dictionary of Scientific Biography)",
+   "title": "Shen Kua",
+   "url": "https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/shen-kua",
+   "source_type": "encyclopedia",
+   "supports": [
+    "tech-nav-compass"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-encyclopedia-com-the-sciences",
+   "institution": "Encyclopedia.com (World Eras)",
+   "title": "The Sciences",
+   "url": "https://encyclopedia.com/history/news-wires-white-papers-and-books/sciences",
+   "source_type": "encyclopedia",
+   "supports": [
+    "tech-nav-compass"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-maritime-asia-chinese-ship-compass",
+   "institution": "Maritime Asia",
+   "title": "Chinese ship: compass",
+   "url": "https://maritimeasia.ws/topic/compass.html",
+   "source_type": "institutional_document",
+   "supports": [
+    "tech-nav-compass"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-pnas-regional-diversity-on-the-timing-for-the-in",
+   "institution": "PNAS",
+   "title": "Regional diversity on the timing for the initial appearance of cereal cultivation and domestication in southwest Asia",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5150421/",
+   "source_type": "academic_article",
+   "supports": [
+    "event-neolithic-fertile-crescent",
+    "tech-agr-fertile-crescent"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-plos-one-high-resolution-isotope-dietary-analysi",
+   "institution": "PLOS ONE",
+   "title": "High-resolution isotope dietary analysis of Mesolithic and Neolithic humans from Franchthi Cave, Greece",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11741403/",
+   "source_type": "academic_article",
+   "supports": [
+    "tech-agr-greece"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-eurekalert-wild-grass-became-maize-crop-more-tha",
+   "institution": "EurekAlert! (National Science Foundation)",
+   "title": "Wild grass became maize crop more than 8,700 years ago",
+   "url": "https://www.eurekalert.org/news-releases/717396",
+   "source_type": "academic_article",
+   "supports": [
+    "tech-agr-maize"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-australian-national-university-origins-of-agricu",
+   "institution": "Australian National University",
+   "title": "Origins of Agriculture at Kuk Swamp in the Highlands of New Guinea",
+   "url": "https://openresearch-repository.anu.edu.au/items/d601182a-a8b6-4509-9f84-99f2b3974a51",
+   "source_type": "institutional_document",
+   "supports": [
+    "tech-agr-kuk"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-the-metropolitan-museum-of-art-telling-time-in-a",
+   "institution": "The Metropolitan Museum of Art",
+   "title": "Telling Time in Ancient Egypt",
+   "url": "https://www.metmuseum.org/en/essays/telling-time-in-ancient-egypt",
+   "source_type": "museum_or_educational",
+   "supports": [
+    "tech-ast-egypt-calendar"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-agenzia-spaziale-europea-the-nebra-sky-disc",
+   "institution": "Agenzia Spaziale Europea (ESA)",
+   "title": "The Nebra Sky Disc",
+   "url": "https://www.esa.int/ESA_Multimedia/Images/2022/03/The_Nebra_Sky_Disc",
+   "source_type": "institutional_document",
+   "supports": [
+    "tech-ast-nebra"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-arxiv-earliest-datable-records-of-aurora-like-ph",
+   "institution": "arXiv (Hayakawa e altri)",
+   "title": "Earliest Datable Records of Aurora-like Phenomena in the Astronomical Diaries from Babylonia",
+   "url": "https://arxiv.org/pdf/1611.05197",
+   "source_type": "academic_article",
+   "supports": [
+    "tech-ast-babylon-diaries"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-world-history-encyclopedia-antikythera-mechanism",
+   "institution": "World History Encyclopedia",
+   "title": "Antikythera Mechanism",
+   "url": "https://www.worldhistory.org/Antikythera_Mechanism/",
+   "source_type": "encyclopedia",
+   "supports": [
+    "tech-ast-antikythera"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-inah-tres-zapotes",
+   "institution": "INAH",
+   "title": "Tres Zapotes",
+   "url": "https://lugares.inah.gob.mx/en/zonas-arqueologicas/1878-tres-zapotes.html",
+   "source_type": "institutional_document",
+   "supports": [
+    "tech-ast-long-count"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-harappa-com-mohenjo-daro-street-with-drains",
+   "institution": "Harappa.com",
+   "title": "Mohenjo-daro Street with Drains",
+   "url": "https://www.harappa.com/blog/mohenjo-daro-street-drains",
+   "source_type": "institutional_document",
+   "supports": [
+    "tech-idr-mohenjo-daro"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-ebsco-research-starters-first-roman-aqueduct-is",
+   "institution": "EBSCO Research Starters",
+   "title": "First Roman Aqueduct Is Built",
+   "url": "https://ebsco.com/research-starters/anthropology/first-roman-aqueduct-built",
+   "source_type": "encyclopedia",
+   "supports": [
+    "tech-idr-aqua-appia"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-asian-development-bank-applying-ancient-wisdom-t",
+   "institution": "Asian Development Bank (Development Asia)",
+   "title": "Applying Ancient Wisdom to Disaster Risk Mitigation",
+   "url": "https://development.asia/explainer/applying-ancient-wisdom-disaster-risk-mitigation",
+   "source_type": "institutional_document",
+   "supports": [
+    "tech-idr-dujiangyan"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-world-history-encyclopedia-achaemenid-empire",
+   "institution": "World History Encyclopedia",
+   "title": "Achaemenid Empire",
+   "url": "https://www.worldhistory.org/Achaemenid_Empire/",
+   "source_type": "encyclopedia",
+   "supports": [
+    "state-achaemenid"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-smithsonian-national-museum-of-the-american-indi-4",
+   "institution": "Smithsonian National Museum of the American Indian",
+   "title": "The Calendar System",
+   "url": "https://maya.nmai.si.edu/calendar/calendar-system",
+   "source_type": "museum_or_educational",
+   "supports": [
+    "culture-maya"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-world-history-encyclopedia-indus-valley-civiliza",
+   "institution": "World History Encyclopedia",
+   "title": "Indus Valley Civilization",
+   "url": "https://www.worldhistory.org/Indus_Valley_Civilization/",
+   "source_type": "encyclopedia",
+   "supports": [
+    "civilization-indus"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-world-history-encyclopedia-ancient-chinese-philo",
+   "institution": "World History Encyclopedia",
+   "title": "Ancient Chinese Philosophy",
+   "url": "https://www.worldhistory.org/Chinese_Philosophy/",
+   "source_type": "encyclopedia",
+   "supports": [
+    "civilization-zhou",
+    "event-confucius"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-world-history-encyclopedia-islamic-caliphates",
+   "institution": "World History Encyclopedia",
+   "title": "Islamic Caliphates",
+   "url": "https://www.worldhistory.org/Islamic_Caliphates/",
+   "source_type": "encyclopedia",
+   "supports": [
+    "civilization-abbasid",
+    "state-al-andalus"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-world-history-encyclopedia-inca-civilization",
+   "institution": "World History Encyclopedia",
+   "title": "Inca Civilization",
+   "url": "https://www.worldhistory.org/Inca_Civilization/",
+   "source_type": "encyclopedia",
+   "supports": [
+    "civilization-inca"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-victoria-and-albert-museum-the-arts-of-the-mugha",
+   "institution": "Victoria and Albert Museum",
+   "title": "The arts of the Mughal Empire",
+   "url": "https://www.vam.ac.uk/articles/the-arts-of-the-mughal-empire",
+   "source_type": "museum_or_educational",
+   "supports": [
+    "civilization-mughal"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-the-metropolitan-museum-of-art-the-qing-dynasty",
+   "institution": "The Metropolitan Museum of Art",
+   "title": "The Qing Dynasty (1644–1911): Painting",
+   "url": "https://www.metmuseum.org/essays/the-qing-dynasty-1644-1911-painting",
+   "source_type": "museum_or_educational",
+   "supports": [
+    "civilization-qing"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-unesco-about-the-silk-roads",
+   "institution": "UNESCO",
+   "title": "About the Silk Roads",
+   "url": "https://www.unesco.org/en/silk-roads/about-silk-roads",
+   "source_type": "institutional_document",
+   "supports": [
+    "movement-silk-road"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-unesco-black-death-how-can-we-learn-from-the-spr",
+   "institution": "UNESCO",
+   "title": "Black Death: how can we learn from the spread of disease along the Silk Roads",
+   "url": "https://www.unesco.org/en/articles/black-death-how-can-we-learn-spread-disease-along-silk-roads",
+   "source_type": "institutional_document",
+   "supports": [
+    "movement-silk-road"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-asia-society-the-origins-of-buddhism",
+   "institution": "Asia Society",
+   "title": "The Origins of Buddhism",
+   "url": "https://asiasociety.org/education/origins-buddhism",
+   "source_type": "institutional_document",
+   "supports": [
+    "religion-buddhism"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-smarthistory-early-christianity-an-introduction",
+   "institution": "Smarthistory",
+   "title": "Early Christianity, an introduction",
+   "url": "https://smarthistory.org/early-christianity-an-introduction/",
+   "source_type": "museum_or_educational",
+   "supports": [
+    "religion-christianity"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-world-history-encyclopedia-scientific-revolution",
+   "institution": "World History Encyclopedia",
+   "title": "Scientific Revolution",
+   "url": "https://www.worldhistory.org/Scientific_Revolution/",
+   "source_type": "encyclopedia",
+   "supports": [
+    "movement-scientific-revolution"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-office-of-the-historian-u-s-department-of-state",
+   "institution": "Office of the Historian, U.S. Department of State",
+   "title": "Decolonization of Asia and Africa, 1945–1960",
+   "url": "https://history.state.gov/milestones/1945-1952/asia-and-africa",
+   "source_type": "institutional_document",
+   "supports": [
+    "movement-decolonization"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-world-history-encyclopedia-roman-empire",
+   "institution": "World History Encyclopedia",
+   "title": "Roman Empire",
+   "url": "https://www.worldhistory.org/Roman_Empire/",
+   "source_type": "encyclopedia",
+   "supports": [
+    "civilization-rome"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-world-history-encyclopedia-great-wall-of-china",
+   "institution": "World History Encyclopedia",
+   "title": "Great Wall of China",
+   "url": "https://www.worldhistory.org/Great_Wall_of_China/",
+   "source_type": "encyclopedia",
+   "supports": [
+    "site-great-wall",
+    "event-unificazione-della-cina-sotto-qin"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-world-history-encyclopedia-taifa",
+   "institution": "World History Encyclopedia",
+   "title": "Taifa",
+   "url": "https://www.worldhistory.org/Taifa/",
+   "source_type": "encyclopedia",
+   "supports": [
+    "state-al-andalus"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-world-history-encyclopedia-umayyad-dynasty",
+   "institution": "World History Encyclopedia",
+   "title": "Umayyad Dynasty",
+   "url": "https://www.worldhistory.org/Umayyad_Dynasty/",
+   "source_type": "encyclopedia",
+   "supports": [
+    "state-umayyad-caliphate"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-the-history-files-kingdoms-of-central-africa",
+   "institution": "The History Files",
+   "title": "Kingdoms of Central Africa",
+   "url": "https://www.historyfiles.co.uk/KingListsAfrica/AfricaKongoColonial.htm",
+   "source_type": "institutional_document",
+   "supports": [
+    "state-kongo-kingdom"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-smarthistory-the-qutb-complex-and-early-sultanat",
+   "institution": "Smarthistory",
+   "title": "The Qutb complex and early Sultanate architecture",
+   "url": "https://smarthistory.org/qutb-delhi-sultanate",
+   "source_type": "museum_or_educational",
+   "supports": [
+    "state-delhi-sultanate"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-smithsonian-magazine-eight-secrets-of-the-taj-ma",
+   "institution": "Smithsonian Magazine",
+   "title": "Eight Secrets of the Taj Mahal",
+   "url": "https://www.smithsonianmag.com/travel/eight-secrets-taj-mahal-180962168/",
+   "source_type": "institutional_document",
+   "supports": [
+    "site-taj-mahal"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-world-history-encyclopedia-britain-and-the-suez",
+   "institution": "World History Encyclopedia",
+   "title": "Britain and the Suez Canal",
+   "url": "https://www.worldhistory.org/article/2925/britain-and-the-suez-canal/",
+   "source_type": "encyclopedia",
+   "supports": [
+    "invention-suez-canal"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-uk-parliament-government-of-the-raj-18581914",
+   "institution": "UK Parliament",
+   "title": "Government of the Raj 1858–1914",
+   "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/parliament-and-empire/parliament-and-the-american-colonies-before-1765/government-of-the-raj-1858-1914/",
+   "source_type": "institutional_document",
+   "supports": [
+    "state-british-raj"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-smithsonian-magazine-a-salute-to-the-wheel",
+   "institution": "Smithsonian Magazine",
+   "title": "A Salute to the Wheel",
+   "url": "https://www.smithsonianmag.com/science-nature/a-salute-to-the-wheel-31805121/",
+   "source_type": "institutional_document",
+   "supports": [
+    "invention-wheel"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-the-metropolitan-museum-of-art-alphabet-origins",
+   "institution": "The Metropolitan Museum of Art",
+   "title": "Alphabet Origins: From Kipling to Sinai",
+   "url": "https://www.metmuseum.org/exhibitions/listings/2014/assyria-to-iberia/blog/posts/alphabet",
+   "source_type": "museum_or_educational",
+   "supports": [
+    "invention-alphabet"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-internet-encyclopedia-of-philosophy-ancient-gree",
+   "institution": "Internet Encyclopedia of Philosophy",
+   "title": "Ancient Greek Philosophy",
+   "url": "https://iep.utm.edu/ancient-greek-philosophy/",
+   "source_type": "encyclopedia",
+   "supports": [
+    "movement-greek-philosophy"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-world-history-encyclopedia-uruk-the-first-great",
+   "institution": "World History Encyclopedia",
+   "title": "Uruk: The First Great City",
+   "url": "https://www.worldhistory.org/uruk/",
+   "source_type": "encyclopedia",
+   "supports": [
+    "event-urbanizzazione-di-uruk"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-world-history-encyclopedia-mongol-empire",
+   "institution": "World History Encyclopedia",
+   "title": "Mongol Empire",
+   "url": "https://www.worldhistory.org/Mongol_Empire/",
+   "source_type": "encyclopedia",
+   "supports": [
+    "event-impero-mongolo"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-national-geographic-society-the-protestant-refor",
+   "institution": "National Geographic Society",
+   "title": "The Protestant Reformation",
+   "url": "https://education.nationalgeographic.org/resource/protestant-reformation/11th-grade/",
+   "source_type": "institutional_document",
+   "supports": [
+    "event-riforma-protestante-e-guerre-di-religione"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-world-history-encyclopedia-thirty-years-war",
+   "institution": "World History Encyclopedia",
+   "title": "Thirty Years’ War",
+   "url": "https://www.worldhistory.org/Thirty_Years'_War/",
+   "source_type": "encyclopedia",
+   "supports": [
+    "event-riforma-protestante-e-guerre-di-religione"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-office-of-the-historian-u-s-department-of-state-2",
+   "institution": "Office of the Historian, U.S. Department of State",
+   "title": "The Declaration of Independence, 1776",
+   "url": "https://history.state.gov/milestones/1776-1783/declaration",
+   "source_type": "institutional_document",
+   "supports": [
+    "event-dichiarazione-dindipendenza-degli-stati-uniti"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-world-history-encyclopedia-monroe-doctrine",
+   "institution": "World History Encyclopedia",
+   "title": "Monroe Doctrine",
+   "url": "https://www.worldhistory.org/Monroe_Doctrine/",
+   "source_type": "encyclopedia",
+   "supports": [
+    "event-indipendenze-dellamerica-latina"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-brown-university-library-pedro-i-and-pedro-ii",
+   "institution": "Brown University Library",
+   "title": "Pedro I and Pedro II",
+   "url": "https://library.brown.edu/create/fivecenturiesofchange/chapters/chapter-3/pedro-i-and-pedro-ii/",
+   "source_type": "institutional_document",
+   "supports": [
+    "event-indipendenze-dellamerica-latina"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-united-states-holocaust-memorial-museum-the-russ",
+   "institution": "United States Holocaust Memorial Museum",
+   "title": "The Russian Revolution, 1917",
+   "url": "https://encyclopedia.ushmm.org/content/en/article/the-russian-revolution-1917",
+   "source_type": "museum_or_educational",
+   "supports": [
+    "event-rivoluzione-russa"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-world-history-encyclopedia-alexander-the-great",
+   "institution": "World History Encyclopedia",
+   "title": "Alexander the Great",
+   "url": "https://www.worldhistory.org/Alexander_the_Great/",
+   "source_type": "encyclopedia",
+   "supports": [
+    "event-alexander-campaigns"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-world-history-encyclopedia-the-printing-revoluti",
+   "institution": "World History Encyclopedia",
+   "title": "The Printing Revolution in Renaissance Europe",
+   "url": "https://www.worldhistory.org/article/1632/the-printing-revolution-in-renaissance-europe/",
+   "source_type": "encyclopedia",
+   "supports": [
+    "event-gutenberg"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-world-history-encyclopedia-agriculture-in-the-fe",
+   "institution": "World History Encyclopedia",
+   "title": "Agriculture in the Fertile Crescent & Mesopotamia",
+   "url": "https://www.worldhistory.org/article/9/agriculture-in-the-fertile-crescent--mesopotamia/",
+   "source_type": "encyclopedia",
+   "supports": [
+    "event-neolithic-fertile-crescent"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-nationalmuseet-danimarca-the-viking-age",
+   "institution": "Nationalmuseet, Danimarca",
+   "title": "The Viking Age",
+   "url": "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/",
+   "source_type": "institutional_document",
+   "supports": [
+    "event-vikings"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-world-history-encyclopedia-sugar-the-rise-of-the",
+   "institution": "World History Encyclopedia",
+   "title": "Sugar & the Rise of the Plantation System",
+   "url": "https://www.worldhistory.org/article/1784/sugar--the-rise-of-the-plantation-system/",
+   "source_type": "encyclopedia",
+   "supports": [
+    "event-caribbean-sugar"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-the-national-archives-when-did-plantation-worker",
+   "institution": "The National Archives (UK)",
+   "title": "When did plantation workers in Barbados truly become free?",
+   "url": "https://cdn.nationalarchives.gov.uk/documents/education/lick-n-lock-contextual-essay.pdf",
+   "source_type": "institutional_document",
+   "supports": [
+    "event-caribbean-sugar"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-treccani-risorgimento",
+   "institution": "Treccani",
+   "title": "Risorgimento",
+   "url": "https://www.treccani.it/enciclopedia/risorgimento_(Enciclopedia-dei-ragazzi)/",
+   "source_type": "encyclopedia",
+   "supports": [
+    "event-risorgimento"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-office-of-the-historian-u-s-department-of-state-3",
+   "institution": "Office of the Historian, U.S. Department of State",
+   "title": "The Chinese Revolution of 1911",
+   "url": "https://history.state.gov/milestones/1899-1913/chinese-rev",
+   "source_type": "institutional_document",
+   "supports": [
+    "event-xinhai-revolution"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-library-of-congress-disaster-at-wounded-knee",
+   "institution": "Library of Congress",
+   "title": "Disaster at Wounded Knee",
+   "url": "https://www.loc.gov/classroom-materials/immigration/native-american/disaster-at-wounded-knee/",
+   "source_type": "institutional_document",
+   "supports": [
+    "event-trail-of-tears"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-nazioni-unite-international-day-of-remembrance-o",
+   "institution": "Nazioni Unite",
+   "title": "International Day of Remembrance of the Victims of Slavery and the Transatlantic Slave Trade",
+   "url": "https://www.un.org/en/observances/transatlantic-slave-trade",
+   "source_type": "institutional_document",
+   "supports": [
+    "event-abolition-slavery"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-world-history-encyclopedia-timeline-slavery",
+   "institution": "World History Encyclopedia",
+   "title": "Timeline: Slavery",
+   "url": "https://www.worldhistory.org/timeline/slavery/",
+   "source_type": "encyclopedia",
+   "supports": [
+    "event-abolition-slavery"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-the-national-wwii-museum-how-did-adolf-hitler-ha",
+   "institution": "The National WWII Museum",
+   "title": "How Did Adolf Hitler Happen?",
+   "url": "https://www.nationalww2museum.org/war/articles/how-did-adolf-hitler-happen",
+   "source_type": "museum_or_educational",
+   "supports": [
+    "event-nazi-germany"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-office-of-the-historian-u-s-department-of-state-4",
+   "institution": "Office of the Historian, U.S. Department of State",
+   "title": "The Collapse of the Soviet Union",
+   "url": "https://history.state.gov/milestones/1989-1992/collapse-soviet-union",
+   "source_type": "institutional_document",
+   "supports": [
+    "event-ussr-dissolution"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-imperial-war-museums-how-did-the-cold-war-end",
+   "institution": "Imperial War Museums",
+   "title": "How did the Cold War end?",
+   "url": "https://www.iwm.org.uk/history/cold-war/how-did-the-cold-war-end",
+   "source_type": "museum_or_educational",
+   "supports": [
+    "event-ussr-dissolution",
+    "event-cold-war"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-world-bank-blogs-reflections-on-forty-years-of-c",
+   "institution": "World Bank Blogs",
+   "title": "Reflections on forty years of China’s reforms",
+   "url": "https://blogs.worldbank.org/en/eastasiapacific/reflections-on-forty-years-of-china-reforms",
+   "source_type": "institutional_document",
+   "supports": [
+    "event-deng-reforms"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-office-of-the-historian-u-s-department-of-state-5",
+   "institution": "Office of the Historian, U.S. Department of State",
+   "title": "Ending the Vietnam War, 1969–1973",
+   "url": "https://history.state.gov/milestones/1969-1976/ending-vietnam",
+   "source_type": "institutional_document",
+   "supports": [
+    "event-vietnam-war"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-federal-reserve-history-the-great-depression",
+   "institution": "Federal Reserve History",
+   "title": "The Great Depression",
+   "url": "https://www.federalreservehistory.org/essays/great-depression",
+   "source_type": "institutional_document",
+   "supports": [
+    "event-great-depression"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-library-of-congress-a-historical-perspective-on",
+   "institution": "Library of Congress",
+   "title": "A Historical Perspective on the Cuba–U.S. Relationship",
+   "url": "https://blogs.loc.gov/kluge/2014/12/historical-perspectivecuba-u-s-relationship/",
+   "source_type": "institutional_document",
+   "supports": [
+    "event-cuban-revolution"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-library-of-congress-today-in-history-october-24",
+   "institution": "Library of Congress",
+   "title": "Today in History: October 24",
+   "url": "https://www.loc.gov/item/today-in-history/october-24/",
+   "source_type": "institutional_document",
+   "supports": [
+    "event-united-nations"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-fdr-presidential-library-museum-universal-declar",
+   "institution": "FDR Presidential Library & Museum",
+   "title": "Universal Declaration of Human Rights",
+   "url": "https://www.fdrlibrary.org/human-rights",
+   "source_type": "museum_or_educational",
+   "supports": [
+    "event-united-nations"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-john-f-kennedy-presidential-library-and-museum-t",
+   "institution": "John F. Kennedy Presidential Library and Museum",
+   "title": "The Cold War",
+   "url": "https://www.jfklibrary.org/learn/about-jfk/jfk-in-history/the-cold-war",
+   "source_type": "museum_or_educational",
+   "supports": [
+    "event-cold-war"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-the-lancet-respiratory-medicine-who-ends-the-cov",
+   "institution": "The Lancet Respiratory Medicine",
+   "title": "WHO ends the COVID-19 public health emergency",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10219632/",
+   "source_type": "institutional_document",
+   "supports": [
+    "event-covid19"
+   ],
+   "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
   }
  ],
  "editorial_notes": [
@@ -46024,7 +46974,8 @@
   "v0.70 approfondimenti: Sardegna, Maya e Yucatán, Rapa Nui, Europa e Italia (27 voci)",
   "Voce nuova della v0.71 (tecnologie e idee), con fonti specifiche.",
   "v0.74 storia contemporanea: 31 voci dal 1901 al 2026 in tutte le aree del mondo",
-  "v0.75 storia contemporanea (secondo blocco): voce nuova con fonti verificate il 25/11/2026"
+  "v0.75 storia contemporanea (secondo blocco): voce nuova con fonti verificate il 25/11/2026",
+  "v0.80: attestazioni tecniche verificate e seconda fonte indipendente per le voci principali"
  ],
  "technology_domains": [
   {
@@ -46079,9 +47030,12 @@
     "site-gobekli-tepe"
    ],
    "source_ids": [
-    "src-unesco-gobekli-tepe"
+    "src-unesco-gobekli-tepe",
+    "src-v-smithsonian-magazine-gobekli-tepe-the-worlds-fir"
    ],
-   "editorial_status": "research-seed"
+   "editorial_status": "source-checked",
+   "notes": "Verificata il 22/12/2026: circa 11.000 anni di età, recinti circolari con due grandi pilastri a T al centro; che sia il primo luogo sacro costruito è la tesi dello scavatore Klaus Schmidt.",
+   "verified_on": "2026-12-22"
   },
   {
    "id": "tech-arch-caral",
@@ -46098,9 +47052,12 @@
     "culture-caral"
    ],
    "source_ids": [
-    "src-unesco-caral"
+    "src-unesco-caral",
+    "src-v-smithsonian-magazine-first-city-in-the-new-world"
    ],
-   "editorial_status": "research-seed"
+   "editorial_status": "source-checked",
+   "notes": "Verificata il 22/12/2026: radiocarbonio intorno a 4.600 anni fa per Caral, piramidi e piazza circolare incassata; l’articolo colloca il declino verso il 1600 a.C., l’atlante segue l’intervallo UNESCO.",
+   "verified_on": "2026-12-22"
   },
   {
    "id": "tech-arch-stonehenge",
@@ -46117,9 +47074,12 @@
     "site-stonehenge"
    ],
    "source_ids": [
-    "src-eh-stonehenge"
+    "src-eh-stonehenge",
+    "src-v-world-history-encyclopedia-stonehenge"
    ],
-   "editorial_status": "research-seed"
+   "editorial_status": "source-checked",
+   "notes": "Verificata il 22/12/2026: recinto circolare intorno al 3100–3000 a.C., grandi pietre (sarsen) tra il 2640 e il 2480 a.C. I picconi di corno sono documentati solo da English Heritage.",
+   "verified_on": "2026-12-22"
   },
   {
    "id": "tech-arch-great-pyramid",
@@ -46137,10 +47097,12 @@
    ],
    "source_ids": [
     "src-rosicrucian-giza",
-    "src-ucl-egypt-chronology"
+    "src-ucl-egypt-chronology",
+    "src-v-world-history-encyclopedia-great-pyramid-of-giza"
    ],
-   "editorial_status": "research-seed",
-   "notes": "Le date dei regni dell’Antico Regno variano di alcuni decenni tra le cronologie: per Cheope si trovano, per esempio, 2589–2566 oppure 2551–2528 a.C."
+   "editorial_status": "source-checked",
+   "notes": "Le date dei regni dell’Antico Regno variano di alcuni decenni tra le cronologie: per Cheope si trovano, per esempio, 2589–2566 oppure 2551–2528 a.C. Verificata il 22/12/2026: costruita in circa vent’anni sotto Cheope, rivestimento in calcare e granito nella Camera del Re.",
+   "verified_on": "2026-12-22"
   },
   {
    "id": "tech-arch-chartres",
@@ -46155,9 +47117,12 @@
    "summary": "Ricostruita in circa 26 anni dopo l’incendio del 1194, con navata ad archi ogivali, portali scolpiti e grandi vetrate: è considerata il culmine del gotico francese.",
    "related_ids": [],
    "source_ids": [
-    "src-unesco-chartres"
+    "src-unesco-chartres",
+    "src-v-world-history-encyclopedia-chartres-cathedral"
    ],
-   "editorial_status": "research-seed"
+   "editorial_status": "source-checked",
+   "notes": "Verificata il 22/12/2026: incendio nel giugno 1194 e lavori principali conclusi entro il 1220; la dedicazione è del 1260.",
+   "verified_on": "2026-12-22"
   },
   {
    "id": "tech-arch-great-zimbabwe",
@@ -46174,9 +47139,12 @@
     "civilization-great-zimbabwe"
    ],
    "source_ids": [
-    "src-unesco-great-zimbabwe"
+    "src-unesco-great-zimbabwe",
+    "src-v-the-metropolitan-museum-of-art-great-zimbabwe"
    ],
-   "editorial_status": "research-seed"
+   "editorial_status": "source-checked",
+   "notes": "Verificata il 22/12/2026: muri a secco in blocchi di granito; sito abitato tra XI e XVII secolo, con il massimo sviluppo tra XII e XV.",
+   "verified_on": "2026-12-22"
   },
   {
    "id": "tech-arch-moai",
@@ -46195,10 +47163,12 @@
    ],
    "source_ids": [
     "src-unesco-rapanui",
-    "src-oxford-rapanui-archaeology"
+    "src-oxford-rapanui-archaeology",
+    "src-v-smarthistory-moai-easter-island"
    ],
-   "editorial_status": "research-seed",
-   "notes": "UNESCO indica i secoli X–XVI; le ricerche più recenti collocano l’insediamento dell’isola nel XII–XIII secolo. Qui si usa l’intervallo della voce collegata."
+   "editorial_status": "source-checked",
+   "notes": "UNESCO indica i secoli X–XVI; le ricerche più recenti collocano l’insediamento dell’isola nel XII–XIII secolo. Qui si usa l’intervallo della voce collegata. Verificata il 22/12/2026: statue quasi tutte in tufo vulcanico, innalzate su piattaforme ahu, da circa il 1000 alla seconda metà del XVII secolo, con il massimo intorno al 1500.",
+   "verified_on": "2026-12-22"
   },
   {
    "id": "tech-arch-nan-madol",
@@ -46215,9 +47185,12 @@
     "site-nan-madol"
    ],
    "source_ids": [
-    "src-unesco-nan-madol"
+    "src-unesco-nan-madol",
+    "src-v-smarthistory-nan-madol"
    ],
-   "editorial_status": "research-seed"
+   "editorial_status": "source-checked",
+   "notes": "Verificata il 22/12/2026: quasi cento isolotti artificiali con colonne di basalto, dinastia Saudeleur; Smarthistory estende la costruzione al XIII–XVII secolo, l’atlante segue l’intervallo UNESCO.",
+   "verified_on": "2026-12-22"
   },
   {
    "id": "tech-met-belovode",
@@ -46232,9 +47205,12 @@
    "summary": "Scorie, minerali e gocce di rame in un villaggio della cultura di Vinča documentano l’estrazione del rame dai minerali intorno al 5000 a.C.: una delle prove dirette più antiche al mondo.",
    "related_ids": [],
    "source_ids": [
-    "src-jas-belovode"
+    "src-jas-belovode",
+    "src-v-university-college-london-the-rise-of-metallurgy"
    ],
-   "editorial_status": "research-seed"
+   "editorial_status": "source-checked",
+   "notes": "Verificata il 22/12/2026: la più antica prova nota di fusione del rame, intorno al 5000 a.C. (la pagina è del gruppo di ricerca che ha scavato il sito, quindi non del tutto indipendente).",
+   "verified_on": "2026-12-22"
   },
   {
    "id": "tech-met-tal-i-iblis",
@@ -46249,10 +47225,12 @@
    "summary": "Centinaia di frammenti di crogioli mostrano una produzione di rame, anche arsenicale, sull’altopiano iranico tra la fine del VI e l’inizio del V millennio a.C.",
    "related_ids": [],
    "source_ids": [
-    "src-arizona-iblis"
+    "src-arizona-iblis",
+    "src-v-massachusetts-institute-of-technology-investigat"
    ],
-   "editorial_status": "research-seed",
-   "notes": "Nel Vicino Oriente il rame nativo era lavorato a freddo già millenni prima; qui si registra la più antica produzione con crogioli documentata nella fonte."
+   "editorial_status": "source-checked",
+   "notes": "Nel Vicino Oriente il rame nativo era lavorato a freddo già millenni prima; qui si registra la più antica produzione con crogioli documentata nella fonte. Verificata il 22/12/2026: la fusione del rame è confermata; questa ricerca la fa risalire già alla metà del VI millennio a.C., quindi l’inizio nell’atlante è prudente.",
+   "verified_on": "2026-12-22"
   },
   {
    "id": "tech-met-andes-gold",
@@ -46267,9 +47245,12 @@
    "summary": "Perle d’oro martellato trovate in una sepoltura: il più antico oro lavorato finora noto nelle Americhe.",
    "related_ids": [],
    "source_ids": [
-    "src-pnas-andes-gold"
+    "src-pnas-andes-gold",
+    "src-v-smithsonian-museum-conservation-institute-four-t"
    ],
-   "editorial_status": "research-seed"
+   "editorial_status": "source-checked",
+   "notes": "Verificata il 22/12/2026: oro nativo martellato a freddo da una sepoltura datata 2155–1936 a.C., il più antico delle Americhe (è la scheda dello stesso studio pubblicato su PNAS).",
+   "verified_on": "2026-12-22"
   },
   {
    "id": "tech-met-erlitou",
@@ -46284,10 +47265,12 @@
    "summary": "Le fonderie di Erlitou producono i primi vasi cinesi in bronzo con stampi a sezioni in terracotta, tecnica che resterà tipica della Cina.",
    "related_ids": [],
    "source_ids": [
-    "src-si-chinese-bronzes"
+    "src-si-chinese-bronzes",
+    "src-v-the-metropolitan-museum-of-art-china-20001000-b"
    ],
-   "editorial_status": "research-seed",
-   "notes": "Secondo lo Smithsonian la Cina arriva al bronzo oltre mille anni dopo Egitto, Mesopotamia e valle dell’Indo."
+   "editorial_status": "source-checked",
+   "notes": "Secondo lo Smithsonian la Cina arriva al bronzo oltre mille anni dopo Egitto, Mesopotamia e valle dell’Indo. Verificata il 22/12/2026: Erlitou datata circa 1700–1500 a.C.; vasi rituali fusi con stampi ceramici multipli, tecnica senza paralleli altrove nel mondo antico.",
+   "verified_on": "2026-12-22"
   },
   {
    "id": "tech-met-douroula",
@@ -46302,9 +47285,12 @@
    "summary": "Resti di una fornace semi-interrata dell’VIII secolo a.C.: la più antica prova di produzione del ferro finora individuata in Burkina Faso.",
    "related_ids": [],
    "source_ids": [
-    "src-unesco-burkina-iron"
+    "src-unesco-burkina-iron",
+    "src-v-burkina-faso-dossier-di-candidatura-unesco-sites"
    ],
-   "editorial_status": "research-seed"
+   "editorial_status": "source-checked",
+   "notes": "Verificata il 22/12/2026: VIII secolo a.C.; resta solo la base della fornace. Il dossier la indica come la datazione più antica dell’Africa occidentale a ovest del fiume Niger.",
+   "verified_on": "2026-12-22"
   },
   {
    "id": "tech-scr-uruk",
@@ -46321,10 +47307,12 @@
     "event-urbanizzazione-di-uruk"
    ],
    "source_ids": [
-    "src-bm-uruk-tablet"
+    "src-bm-uruk-tablet",
+    "src-v-the-metropolitan-museum-of-art-the-origins-of-wr"
    ],
-   "editorial_status": "research-seed",
-   "notes": "Le date proposte per le tavolette più antiche oscillano tra circa 3350 e 3000 a.C."
+   "editorial_status": "source-checked",
+   "notes": "Le date proposte per le tavolette più antiche oscillano tra circa 3350 e 3000 a.C. Verificata il 22/12/2026: tavolette nate per la contabilità dei grandi templi; il museo data gli esemplari proto-cuneiformi illustrati a circa 3100–2900 a.C.",
+   "verified_on": "2026-12-22"
   },
   {
    "id": "tech-scr-abydos",
@@ -46342,10 +47330,12 @@
    ],
    "source_ids": [
     "src-worldhistory-hieroglyphs",
-    "src-natgeo-hieroglyphs"
+    "src-natgeo-hieroglyphs",
+    "src-v-archaeology-magazine-earliest-egyptian-glyphs"
    ],
-   "editorial_status": "research-seed",
-   "notes": "La datazione oscilla tra circa 3300 e 3100 a.C. a seconda dei metodi e delle fonti."
+   "editorial_status": "source-checked",
+   "notes": "La datazione oscilla tra circa 3300 e 3100 a.C. a seconda dei metodi e delle fonti. Verificata il 22/12/2026: etichette in osso e avorio con 1–4 segni, legate a merci come grano e tessuti; iscrizioni di Abido datate 3400–3200 a.C., etichette intorno al 3200 a.C.",
+   "verified_on": "2026-12-22"
   },
   {
    "id": "tech-scr-linear-a",
@@ -46362,9 +47352,12 @@
     "culture-minoan-palatial"
    ],
    "source_ids": [
-    "src-cambridge-linear-a"
+    "src-cambridge-linear-a",
+    "src-v-world-history-encyclopedia-linear-a-script"
    ],
-   "editorial_status": "research-seed"
+   "editorial_status": "source-checked",
+   "notes": "Verificata il 22/12/2026: in uso a Creta da circa il 1850 al 1450 a.C., non decifrata; circa il 70% dei segni della Lineare B ne deriva.",
+   "verified_on": "2026-12-22"
   },
   {
    "id": "tech-scr-oracle-bones",
@@ -46382,10 +47375,12 @@
    ],
    "source_ids": [
     "src-worldhistory-oracle-bones",
-    "src-livescience-oracle-bones"
+    "src-livescience-oracle-bones",
+    "src-v-smarthistory-oracle-bone-shang-dynasty"
    ],
-   "editorial_status": "research-seed",
-   "notes": "È probabile che in Cina si scrivesse già prima, su supporti deperibili come il bambù."
+   "editorial_status": "source-checked",
+   "notes": "È probabile che in Cina si scrivesse già prima, su supporti deperibili come il bambù. Verificata il 22/12/2026: scapole bovine e gusci di tartaruga con le prime iscrizioni storiche cinesi; l’esemplare descritto è del 1191–1181 a.C. circa.",
+   "verified_on": "2026-12-22"
   },
   {
    "id": "tech-scr-san-bartolo",
@@ -46402,9 +47397,12 @@
     "culture-maya"
    ],
    "source_ids": [
-    "src-livescience-san-bartolo"
+    "src-livescience-san-bartolo",
+    "src-v-science-news-getting-a-read-on-early-maya-writin"
    ],
-   "editorial_status": "research-seed"
+   "editorial_status": "source-checked",
+   "notes": "Verificata il 22/12/2026: glifi prodotti tra il 300 e il 200 a.C., datati al radiocarbonio, i più antichi maya noti. Il confronto con le iscrizioni zapoteche non è trattato in questa fonte.",
+   "verified_on": "2026-12-22"
   },
   {
    "id": "tech-scr-bi-sheng",
@@ -46422,9 +47420,12 @@
     "civilization-song"
    ],
    "source_ids": [
-    "src-hoi-bi-sheng"
+    "src-hoi-bi-sheng",
+    "src-v-asian-art-museum-san-francisco-the-invention-of"
    ],
-   "editorial_status": "research-seed"
+   "editorial_status": "source-checked",
+   "notes": "Verificata il 22/12/2026: invenzione tra il 1041 e il 1048, un carattere in argilla cotta per segno, descritta da Shen Kuo.",
+   "verified_on": "2026-12-22"
   },
   {
    "id": "tech-scr-gutenberg",
@@ -46441,9 +47442,12 @@
     "event-gutenberg"
    ],
    "source_ids": [
-    "src-princeton-gutenberg"
+    "src-princeton-gutenberg",
+    "src-v-library-of-congress-the-gutenberg-bible"
    ],
-   "editorial_status": "research-seed"
+   "editorial_status": "source-checked",
+   "notes": "Verificata il 22/12/2026: circa 1455 a Magonza, primo libro stampato con caratteri mobili in metallo nell’Europa occidentale, circa 180 copie; in Corea il metodo era già in uso.",
+   "verified_on": "2026-12-22"
   },
   {
    "id": "tech-scr-rongorongo",
@@ -46460,10 +47464,12 @@
     "culture-rapanui"
    ],
    "source_ids": [
-    "src-scirep-rongorongo-2024"
+    "src-scirep-rongorongo-2024",
+    "src-v-universita-di-bologna-did-writing-in-rapa-nui-ea"
    ],
-   "editorial_status": "research-seed",
-   "notes": "La data è quella del legno: resta discusso se l’incisione sia coeva e se la scrittura sia nata prima del contatto europeo. Gli europei la documentano nel 1864."
+   "editorial_status": "source-checked",
+   "notes": "La data è quella del legno: resta discusso se l’incisione sia coeva e se la scrittura sia nata prima del contatto europeo. Gli europei la documentano nel 1864. Verificata il 22/12/2026: una sola delle quattro tavolette datate precede l’arrivo degli europei; gli autori avvertono che la data del legno non è necessariamente quella dell’incisione.",
+   "verified_on": "2026-12-22"
   },
   {
    "id": "tech-nav-wadi-al-jarf",
@@ -46481,10 +47487,12 @@
    ],
    "source_ids": [
     "src-jarce-wadi-al-jarf",
-    "src-archaeology-wadi-al-jarf"
+    "src-archaeology-wadi-al-jarf",
+    "src-v-smithsonian-magazine-the-worlds-oldest-papyrus-a"
    ],
-   "editorial_status": "research-seed",
-   "notes": "Vi sono stati trovati anche i papiri più antichi d’Egitto, tra cui il diario di Merer sul trasporto dei blocchi per la Grande Piramide."
+   "editorial_status": "source-checked",
+   "notes": "Vi sono stati trovati anche i papiri più antichi d’Egitto, tra cui il diario di Merer sul trasporto dei blocchi per la Grande Piramide. Verificata il 22/12/2026: molo a L di oltre 180 metri, circa 130 ancore, papiri del 27º anno di Cheope e diario di Merer; base per le miniere del Sinai.",
+   "verified_on": "2026-12-22"
   },
   {
    "id": "tech-nav-lapita",
@@ -46502,9 +47510,12 @@
    ],
    "source_ids": [
     "src-nature-skoglund-2016",
-    "src-met-oceania-lapita"
+    "src-met-oceania-lapita",
+    "src-v-te-ara-encyclopedia-of-new-zealand-pacific-migra"
    ],
-   "editorial_status": "research-seed"
+   "editorial_status": "source-checked",
+   "notes": "Verificata il 22/12/2026: diffusione verso Figi, Tonga e Samoa tra il 1100 e l’800 a.C. con canoe evolute.",
+   "verified_on": "2026-12-22"
   },
   {
    "id": "tech-nav-east-polynesia",
@@ -46521,9 +47532,12 @@
     "culture-rapanui"
    ],
    "source_ids": [
-    "src-pnas-east-polynesia"
+    "src-pnas-east-polynesia",
+    "src-v-university-of-hawaii-east-polynesia-colonized-fa"
    ],
-   "editorial_status": "research-seed"
+   "editorial_status": "source-checked",
+   "notes": "Verificata il 22/12/2026: due fasi, 1025–1120 per le isole della Società e 1190–1290 per tutte le altre (è il comunicato di una delle università autrici dello studio).",
+   "verified_on": "2026-12-22"
   },
   {
    "id": "tech-nav-vinland",
@@ -46540,10 +47554,12 @@
     "event-vikings"
    ],
    "source_ids": [
-    "src-nature-vinland"
+    "src-nature-vinland",
+    "src-v-rijksuniversiteit-groningen-europeans-in-the-ame"
    ],
-   "editorial_status": "research-seed",
-   "notes": "La voce è assegnata all’Europa perché riguarda i navigatori norreni, anche se il sito si trova in America."
+   "editorial_status": "source-checked",
+   "notes": "La voce è assegnata all’Europa perché riguarda i navigatori norreni, anche se il sito si trova in America. Verificata il 22/12/2026: tre pezzi di legno tagliati con lame di ferro nel 1021, datati contando gli anelli dal picco del 993 (è il comunicato dell’università che ha guidato lo studio).",
+   "verified_on": "2026-12-22"
   },
   {
    "id": "tech-nav-compass",
@@ -46554,17 +47570,20 @@
    "start_year": 1088,
    "end_year": 1117,
    "date_precision": "range",
-   "date_confidence": "high",
-   "summary": "Shen Kuo descrive l’ago magnetizzato nel 1088; Zhu Yu, in un testo scritto tra il 1111 e il 1117, ne registra l’uso sulle navi quando il cielo è coperto.",
+   "date_confidence": "medium",
+   "summary": "Alla fine dell’XI secolo Shen Kuo descrive l’ago magnetizzato e la sua deviazione dal sud; nel 1117 Zhu Yu ne registra l’uso sulle navi quando il cielo è coperto.",
    "related_ids": [
     "invention-compass",
     "civilization-song"
    ],
    "source_ids": [
-    "src-wiki-compass"
+    "src-v-encyclopedia-com-shen-kua",
+    "src-v-encyclopedia-com-the-sciences",
+    "src-v-maritime-asia-chinese-ship-compass"
    ],
-   "editorial_status": "research-seed",
-   "notes": "Fonte enciclopedica di partenza: da sostituire con un riferimento specialistico (per esempio Needham, Science and Civilisation in China)."
+   "editorial_status": "source-checked",
+   "notes": "Verificata il 22/12/2026: Shen Kuo descrive gli aghi magnetizzati e la loro deviazione verso est; Zhu Yu, nel 1117, scrive che con il tempo coperto i piloti guardano l’ago che indica il sud. Tolta la fonte Wikipedia. L’anno 1088 è quello in cui Shen Kuo si ritira a scrivere: la data esatta dell’opera non è nelle fonti lette.",
+   "verified_on": "2026-12-22"
   },
   {
    "id": "tech-agr-fertile-crescent",
@@ -46581,9 +47600,12 @@
     "event-neolithic-fertile-crescent"
    ],
    "source_ids": [
-    "src-ca-founder-crops"
+    "src-ca-founder-crops",
+    "src-v-pnas-regional-diversity-on-the-timing-for-the-in"
    ],
-   "editorial_status": "research-seed"
+   "editorial_status": "source-checked",
+   "notes": "Verificata il 22/12/2026: coltivazione di cereali selvatici già tra 11.700 e 10.700 anni fa, primi cereali domestici da circa 10.500 anni fa, con tempi diversi da zona a zona.",
+   "verified_on": "2026-12-22"
   },
   {
    "id": "tech-agr-greece",
@@ -46600,10 +47622,12 @@
     "event-neolithic-europe"
    ],
    "source_ids": [
-    "src-encyclopedia-first-farmers"
+    "src-encyclopedia-first-farmers",
+    "src-v-plos-one-high-resolution-isotope-dietary-analysi"
    ],
-   "editorial_status": "research-seed",
-   "notes": "La data esatta è discussa: prima o seconda metà del VII millennio a.C."
+   "editorial_status": "source-checked",
+   "notes": "La data esatta è discussa: prima o seconda metà del VII millennio a.C. Verificata il 22/12/2026: la Grecia è la prima area d’Europa in cui inizia il Neolitico; a Franchthi il Neolitico iniziale è datato circa 6700–6500 a.C., con pecore, capre, bovini e maiali.",
+   "verified_on": "2026-12-22"
   },
   {
    "id": "tech-agr-maize",
@@ -46620,9 +47644,12 @@
     "invention-maize-domestication"
    ],
    "source_ids": [
-    "src-pnas-balsas-maize"
+    "src-pnas-balsas-maize",
+    "src-v-eurekalert-wild-grass-became-maize-crop-more-tha"
    ],
-   "editorial_status": "research-seed"
+   "editorial_status": "source-checked",
+   "notes": "Verificata il 22/12/2026: domesticazione dal teosinte nella valle del Balsas almeno 8.700 anni fa, prove dal riparo di Xihuatoxtla (comunicato sullo stesso studio).",
+   "verified_on": "2026-12-22"
   },
   {
    "id": "tech-agr-kuk",
@@ -46639,10 +47666,12 @@
     "site-kuk-swamp"
    ],
    "source_ids": [
-    "src-unesco-kuk"
+    "src-unesco-kuk",
+    "src-v-australian-national-university-origins-of-agricu"
    ],
-   "editorial_status": "research-seed",
-   "notes": "Tracce di coltivazione forse già 10.000 anni fa; il passaggio all’agricoltura vera e propria è collocato intorno a 7000–6400 anni fa."
+   "editorial_status": "source-checked",
+   "notes": "Tracce di coltivazione forse già 10.000 anni fa; il passaggio all’agricoltura vera e propria è collocato intorno a 7000–6400 anni fa. Verificata il 22/12/2026: agricoltura nata in modo indipendente almeno tra 6.950 e 6.440 anni fa (circa 5000–4490 a.C.).",
+   "verified_on": "2026-12-22"
   },
   {
    "id": "tech-ast-egypt-calendar",
@@ -46659,10 +47688,12 @@
     "state-ancient-egypt"
    ],
    "source_ids": [
-    "src-asp-egypt-calendar"
+    "src-asp-egypt-calendar",
+    "src-v-the-metropolitan-museum-of-art-telling-time-in-a"
    ],
-   "editorial_status": "research-seed",
-   "notes": "L’introduzione è collocata nella prima metà del III millennio a.C.; la data precisa è discussa."
+   "editorial_status": "source-checked",
+   "notes": "L’introduzione è collocata nella prima metà del III millennio a.C.; la data precisa è discussa. Verificata il 22/12/2026: dodici mesi di trenta giorni più cinque; attestato con certezza almeno da circa il 2450 a.C., forse più antico di diversi secoli.",
+   "verified_on": "2026-12-22"
   },
   {
    "id": "tech-ast-nebra",
@@ -46677,10 +47708,12 @@
    "summary": "Disco di bronzo con applicazioni d’oro (Sole o Luna piena, falce lunare, stelle): la più antica rappresentazione concreta di fenomeni celesti conosciuta.",
    "related_ids": [],
    "source_ids": [
-    "src-lda-nebra"
+    "src-lda-nebra",
+    "src-v-agenzia-spaziale-europea-the-nebra-sky-disc"
    ],
-   "editorial_status": "research-seed",
-   "notes": "Fu sepolto intorno al 1600 a.C.; il disco era probabilmente più antico di alcune generazioni."
+   "editorial_status": "source-checked",
+   "notes": "Fu sepolto intorno al 1600 a.C.; il disco era probabilmente più antico di alcune generazioni. Verificata il 22/12/2026: circa 3.600 anni fa, la più antica rappresentazione concreta di fenomeni astronomici conosciuta; nel registro UNESCO «Memoria del mondo» dal 2013.",
+   "verified_on": "2026-12-22"
   },
   {
    "id": "tech-ast-babylon-diaries",
@@ -46695,9 +47728,12 @@
    "summary": "Osservazioni quotidiane di Luna, pianeti ed eclissi, insieme a meteo e prezzi, registrate per circa sei secoli: la tavoletta più antica giunta fino a noi è del 652 a.C.",
    "related_ids": [],
    "source_ids": [
-    "src-livius-diaries"
+    "src-livius-diaries",
+    "src-v-arxiv-earliest-datable-records-of-aurora-like-ph"
    ],
-   "editorial_status": "research-seed"
+   "editorial_status": "source-checked",
+   "notes": "Verificata il 22/12/2026: tavoletta più antica del 652 a.C. e più recente del 61 a.C.; osservazioni del cielo, prezzi e livello dell’Eufrate. Si conserva solo il 5–10% della serie.",
+   "verified_on": "2026-12-22"
   },
   {
    "id": "tech-ast-antikythera",
@@ -46712,9 +47748,12 @@
    "summary": "Calcolatore a ingranaggi in bronzo che riproduceva i moti di Sole e Luna e prevedeva le eclissi: nulla di altrettanto complesso è noto per oltre mille anni.",
    "related_ids": [],
    "source_ids": [
-    "src-nature-antikythera"
+    "src-nature-antikythera",
+    "src-v-world-history-encyclopedia-antikythera-mechanism"
    ],
-   "editorial_status": "research-seed"
+   "editorial_status": "source-checked",
+   "notes": "Verificata il 22/12/2026: posizioni di Sole e Luna, eclissi e ciclo olimpico; le datazioni proposte vanno da circa il 205 al 60 a.C., l’atlante usa l’intervallo centrale.",
+   "verified_on": "2026-12-22"
   },
   {
    "id": "tech-ast-long-count",
@@ -46731,10 +47770,12 @@
     "culture-maya"
    ],
    "source_ids": [
-    "src-laq-long-count"
+    "src-laq-long-count",
+    "src-v-inah-tres-zapotes"
    ],
-   "editorial_status": "research-seed",
-   "notes": "La data di 36 a.C. della stele 2 di Chiapa de Corzo non è del tutto certa; la stele C di Tres Zapotes riporta il 32 a.C."
+   "editorial_status": "source-checked",
+   "notes": "La data di 36 a.C. della stele 2 di Chiapa de Corzo non è del tutto certa; la stele C di Tres Zapotes riporta il 32 a.C. Verificata il 22/12/2026: la stele di Tres Zapotes porta la seconda data più antica della Mesoamerica, 3 settembre 32 a.C. Il ruolo dello zero non è trattato in questa fonte.",
+   "verified_on": "2026-12-22"
   },
   {
    "id": "tech-idr-mohenjo-daro",
@@ -46751,9 +47792,12 @@
     "civilization-indus"
    ],
    "source_ids": [
-    "src-unesco-moenjodaro"
+    "src-unesco-moenjodaro",
+    "src-v-harappa-com-mohenjo-daro-street-with-drains"
    ],
-   "editorial_status": "research-seed"
+   "editorial_status": "source-checked",
+   "notes": "Verificata il 22/12/2026: canali in mattoni cotti, in gran parte coperti, collegati ai pavimenti dei bagni e a tubi verticali nelle case.",
+   "verified_on": "2026-12-22"
   },
   {
    "id": "tech-idr-aqua-appia",
@@ -46770,9 +47814,12 @@
     "civilization-rome"
    ],
    "source_ids": [
-    "src-natgeo-aqueducts"
+    "src-natgeo-aqueducts",
+    "src-v-ebsco-research-starters-first-roman-aqueduct-is"
    ],
-   "editorial_status": "research-seed"
+   "editorial_status": "source-checked",
+   "notes": "Verificata il 22/12/2026: 312 a.C., primo acquedotto di Roma, circa 16 km quasi tutti sotterranei.",
+   "verified_on": "2026-12-22"
   },
   {
    "id": "tech-idr-dujiangyan",
@@ -46789,9 +47836,12 @@
     "event-warring-states"
    ],
    "source_ids": [
-    "src-unesco-dujiangyan"
+    "src-unesco-dujiangyan",
+    "src-v-asian-development-bank-applying-ancient-wisdom-t"
    ],
-   "editorial_status": "research-seed"
+   "editorial_status": "source-checked",
+   "notes": "Verificata il 22/12/2026: costruito nel 256 a.C. da Li Bing, devia il fiume Min senza dighe ed è ancora in funzione.",
+   "verified_on": "2026-12-22"
   }
  ],
  "world_areas": [

@@ -594,6 +594,16 @@ async def run_device(pw, name, ctx_kwargs, mobile):
         goToView('esplora');await w(300);return {f1:f1.length,slide,again,noFrom:!/tav-from/.test(css)}}""")
     ok66 = t66["f1"] > 0 and t66["slide"] == 0 and t66["again"] == 0 and t66["noFrom"]
     R.check("T66", "Mosaico: le tessere nuove sfumano al loro posto senza scivolare dall'angolo, e solo la prima volta (andando avanti e indietro restano ferme)", ok66, f"{t66}")
+    # T67 v0.80: attestazioni tecniche tutte verificate con almeno due fonti, voci di rilevanza 1 con almeno due editori, nessuna fonte orfana, nessuna scritta «prototipo»
+    t67 = await p.evaluate("""()=>{const ed=id=>{const h=new URL(SRC_BY_ID[id].url).hostname.toLowerCase().replace(/^www\\./,'');return h.includes('britannica')?'britannica':h};
+        const usate=new Set([...ALL,...TECH].flatMap(x=>x.source_ids||[]));
+        return {tech:TECH.filter(t=>t.editorial_status!=='source-checked'||new Set(t.source_ids).size<2).map(t=>t.id),
+          rel1:ALL.filter(x=>x.relevance===1&&new Set(x.source_ids.map(ed)).size<2).map(x=>x.id),
+          orfane:Object.keys(SRC_BY_ID).filter(i=>!usate.has(i)),wiki:Object.values(SRC_BY_ID).filter(s=>/wikipedia/i.test(s.url)).length,
+          footer:/prototipo/i.test(document.querySelector('.footer').textContent)}}""")
+    R.check("T67", "Fonti per il rilascio: attestazioni tecniche verificate con due fonti, voci di rilevanza 1 con due editori, nessuna fonte orfana o da Wikipedia, niente «prototipo» a piè di pagina",
+            not t67["tech"] and not t67["rel1"] and not t67["orfane"] and not t67["wiki"] and not t67["footer"], f"{t67}")
+
     # T63 v0.62: icone PNG per i browser che non usano la favicon SVG (Chrome e Safari su iPhone e iPad), SVG ancora presente; voci di rilevanza 1 tutte verificate con fonti
     t63 = await p.evaluate("""async()=>{const out={};for(const l of document.querySelectorAll('link[rel="icon"][type="image/png"],link[rel="apple-touch-icon"]')){const im=new Image();im.src=l.href;try{await im.decode();out[l.getAttribute('href')]=im.naturalWidth+'x'+im.naturalHeight}catch(e){out[l.getAttribute('href')]='errore'}}
         out.svg=!!document.querySelector('link[rel="icon"][type="image/svg+xml"]');out.rel1=DB.entities.concat(DB.events).filter(x=>!['source-checked','deep-dive-sourced'].includes(x.editorial_status)).map(x=>x.id);return out}""")
