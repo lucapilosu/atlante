@@ -86,7 +86,7 @@ async def run_device(pw, name, ctx_kwargs, mobile):
     p.on("console", lambda m: errors.append(f"console {m.type}: {m.text}") if m.type == "error" else None)
     # v0.52: le foto delle schede arrivano da Wikimedia Commons (scelta di Luca); ogni altra risorsa esterna resta un errore
     p.on("request", lambda r: external.add(r.url) if not r.url.startswith(("file:", "data:", "blob:", "http://127.0.0.1", "https://upload.wikimedia.org/wikipedia/commons/")) else None)
-    await p.goto(URL, wait_until="load")
+    await p.goto(URL + "#esplora", wait_until="load")
     await p.wait_for_timeout(1200)
 
     # T02 versione coerente
@@ -594,6 +594,24 @@ async def run_device(pw, name, ctx_kwargs, mobile):
         goToView('esplora');await w(300);return {f1:f1.length,slide,again,noFrom:!/tav-from/.test(css)}}""")
     ok66 = t66["f1"] > 0 and t66["slide"] == 0 and t66["again"] == 0 and t66["noFrom"]
     R.check("T66", "Mosaico: le tessere nuove sfumano al loro posto senza scivolare dall'angolo, e solo la prima volta (andando avanti e indietro restano ferme)", ok66, f"{t66}")
+    # T68 v0.81: pagina iniziale con tre ingressi, «Sorprendimi», livelli di lettura con fonti, «Fonti e verifica» chiuso, pulsanti dopo il testo, barra del tempo che non copre la scheda
+    await p.evaluate("()=>{closeDetail({instant:true});location.hash='#inizio'}"); await p.wait_for_timeout(400)
+    t68 = await p.evaluate("""async()=>{const vis=e=>!!e&&e.getClientRects().length>0,w=ms=>new Promise(r=>setTimeout(r,ms)),o={};
+        o.start=vis(document.getElementById('search'))&&document.querySelectorAll('#startWays button').length===3&&vis(document.getElementById('startWays'))&&!vis(document.getElementById('mappa'))&&!vis(document.getElementById('timeDock'));
+        document.querySelector('[data-start=sorpresa]').click();await w(900);
+        o.surprise=!!selected&&detailOpen&&vis(document.getElementById('mappa'))&&!vis(document.getElementById('startWays'));
+        selectItem('culture-maya');await w(900);const D=document.getElementById('detail'),q=x=>D.querySelector(x);
+        o.closed=!q('[data-lv=story]').open&&!q('[data-lv=deep]').open&&!q('[data-lv=fonti]').open;
+        o.order=!!(q('p').compareDocumentPosition(q('.detail-compare-action'))&4)&&!!(q('[data-lv=story]').compareDocumentPosition(q('.detail-compare-action'))&4);
+        q('[data-lv=story]').open=true;await w(80);selectItem('civilization-rome');await w(300);o.keep=q('[data-lv=story]').open;q('[data-lv=story]').open=false;await w(80);
+        const c=document.getElementById('scheda').getBoundingClientRect(),d=document.getElementById('timeDock').getBoundingClientRect();
+        o.dock=d.right<=c.left+1||d.top>=c.bottom-1;
+        o.story=ALL.filter(x=>x.story).length;o.noSrc=ALL.filter(x=>(x.story&&!(x.story_sources||[]).length)||(x.deep&&!(x.deep_sources||[]).length)).length;
+        o.search=filtered({query:'Giustiniano',useFilters:false}).some(x=>x.id==='civilization-byzantine');
+        o.wide=document.documentElement.scrollWidth-document.documentElement.clientWidth;closeDetail({instant:true});return o}""")
+    R.check("T68", "Pagina iniziale con ricerca e tre ingressi, «Sorprendimi», livelli di lettura con fonti che restano aperti, pulsanti dopo il testo, barra del tempo che non copre la scheda",
+            all(t68[k] for k in ("start","surprise","closed","order","keep","dock","search")) and t68["story"] >= 40 and not t68["noSrc"] and t68["wide"] <= 1, f"{t68}")
+
     # T67 v0.80: attestazioni tecniche tutte verificate con almeno due fonti, voci di rilevanza 1 con almeno due editori, nessuna fonte orfana, nessuna scritta «prototipo»
     t67 = await p.evaluate("""()=>{const ed=id=>{const h=new URL(SRC_BY_ID[id].url).hostname.toLowerCase().replace(/^www\\./,'');return h.includes('britannica')?'britannica':h};
         const usate=new Set([...ALL,...TECH].flatMap(x=>x.source_ids||[]));
@@ -1292,7 +1310,7 @@ async def run_tablet(pw):
     p = await ctx.new_page()
     errors = []
     p.on("pageerror", lambda e: errors.append("pageerror: " + str(e)))
-    await p.goto(URL, wait_until="load"); await p.wait_for_timeout(1000)
+    await p.goto(URL + "#esplora", wait_until="load"); await p.wait_for_timeout(1000)
     g = await p.evaluate("""()=>{const nav=document.querySelector('.mobile-nav'),tabs=document.querySelector('.view-tabs'),dock=document.getElementById('timeDock');
         const n=nav.getBoundingClientRect(),d=dock.getBoundingClientRect();
         return {touchUi:document.documentElement.classList.contains('touch-ui'),nav:getComputedStyle(nav).display!=='none'&&n.height>0,tabs:getComputedStyle(tabs).display!=='none',

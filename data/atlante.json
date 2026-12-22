@@ -219,7 +219,8 @@
     "src-v-encyclopaedia-britannica-list-of-dynasties-of-an",
     "src-v-ministero-del-turismo-e-delle-antichita-degitto",
     "src-memphis-egypt-timeline",
-    "src-ucl-egypt-chronology"
+    "src-ucl-egypt-chronology",
+    "src-v-world-history-encyclopedia-ancient-egypt"
    ],
    "editorial_status": "source-checked",
    "notes": "Verificata il 23/11/2026: Il periodo dinastico comincia con l’unificazione dell’Egitto intorno al 3100 a.C. (Ministero delle Antichità egiziano) e finisce con la dinastia tolemaica (305–30 a.C.), quando l’Egitto diventa provincia romana (Britannica). Inizio corretto da 3000 a 3100 a.C.; la sequenza va letta per fasi (Antico, Medio e Nuovo Regno, periodi intermedi, periodo tardo, età tolemaica).",
@@ -247,7 +248,15 @@
      "l": "Copyrighted free use"
     }
    ],
-   "verified_on": "2026-11-23"
+   "verified_on": "2026-11-23",
+   "story": [
+    "L’agricoltura è organizzata nella valle del Nilo già intorno al 6000 a.C. e la scrittura geroglifica nasce tra il 3400 e il 3200 a.C. L’unificazione sotto un solo re, verso il 3150 a.C., è attribuita a Menes, probabilmente da identificare con Narmer.",
+    "La storia dell’Egitto alterna fasi di forte potere centrale a periodi intermedi in cui le regioni si governano da sole. Nell’Antico Regno (circa 2613–2181 a.C.) si costruiscono le grandi piramidi, con lavoratori pagati o prestazioni dovute dalle comunità, non con schiavi. Nel Nuovo Regno (circa 1570–1069 a.C.) l’Egitto è una potenza che commercia con Punt e Canaan e firma con gli Ittiti il trattato di Qadesh (1258 a.C.).",
+    "Al centro della cultura c’è maat, l’equilibrio che il re deve garantire, insieme al mito di Osiride e alla vita dopo la morte. Dopo le invasioni di Assiri e Persiani arriva Alessandro Magno (332 a.C.); con la morte di Cleopatra VII, nel 30 a.C., l’Egitto diventa provincia romana."
+   ],
+   "story_sources": [
+    "src-v-world-history-encyclopedia-ancient-egypt"
+   ]
   },
   {
    "id": "culture-ozieri",
@@ -809,7 +818,15 @@
      "l": "CC BY-SA 3.0"
     }
    ],
-   "verified_on": "2026-12-22"
+   "verified_on": "2026-12-22",
+   "story": [
+    "Nel 550 a.C. Ciro II, capo dei Persiani, si ribellò ai Medi e in pochi anni prese gran parte del Vicino Oriente, compresa Babilonia (539 a.C.). Si presentava come sovrano legittimo di ogni popolo, rispettandone religione e costumi.",
+    "Dario I, dal 522 a.C., diede all’impero una struttura stabile: venti province, le satrapie, sorvegliate da ispettori; una tassa regolare; una moneta comune; strade con stazioni di cambio dei cavalli a un giorno di viaggio l’una dall’altra. A Persepoli lavorarono artigiani di tutte le regioni.",
+    "I tentativi di sottomettere la Grecia fallirono a Maratona (490 a.C.) e poi con Serse (480–479 a.C.). L’impero restò comunque una potenza per un altro secolo e mezzo, finché Alessandro Magno sconfisse Dario III e ne raccolse l’eredità nel 330 a.C."
+   ],
+   "story_sources": [
+    "src-v-world-history-encyclopedia-achaemenid-empire"
+   ]
   },
   {
    "id": "state-italy-kingdom",
@@ -1554,7 +1571,10 @@
     "src-smithsonian-maya",
     "src-unesco-tikal",
     "src-unesco-calakmul",
-    "src-v-smithsonian-national-museum-of-the-american-indi-4"
+    "src-v-smithsonian-national-museum-of-the-american-indi-4",
+    "src-v-world-history-encyclopedia-maya-civilization",
+    "src-v-world-history-encyclopedia-maya-government",
+    "src-v-world-history-encyclopedia-maya-religion"
    ],
    "editorial_status": "source-checked",
    "notes": "Verificata il 23/11/2026: Confermati il Preclassico antico (circa 2000–1000 a.C., prima dei regni), i primi regni dal 1000 a.C. circa, il Classico (circa 250–900 d.C.) con iscrizioni geroglifiche regali, il Postclassico dal 900 d.C. e la conquista spagnola dal 1524 al 1697, quando caddero gli ultimi stati Maya indipendenti. La fonte parla di regni indipendenti più che di città-stato. Riscontro del 22/12/2026: calendari Haab (365 giorni) e Tzolk’in (260), combinati in un ciclo di 52 anni e basati sull’osservazione del cielo.",
@@ -1583,7 +1603,48 @@
      "l": "CC BY-SA 3.0"
     }
    ],
-   "verified_on": "2026-12-22"
+   "verified_on": "2026-12-22",
+   "story": [
+    "I Maya non ebbero mai un impero unico. Tra Messico meridionale e America centrale crebbero decine di città indipendenti, ciascuna con il proprio re: nel periodo Classico (circa 250–900) se ne contano una settantina, e una cinquantina esistevano nello stesso momento.",
+    "Tikal, Palenque, Copán e poi Uxmal e Chichén Itzá avevano templi a piramide, palazzi e campi per il gioco della palla. I sovrani, come Pakal di Palenque (615–683), erano considerati tramite tra uomini e dèi. Gli scribi usavano una scrittura geroglifica, seguivano il cammino di Venere e combinavano più calendari.",
+    "Tra l’VIII e il X secolo molte città delle terre basse furono abbandonate, a poco a poco. Non c’è una causa unica: si parla di guerre, carestie e cambiamenti dell’ambiente. Altri centri continuarono, soprattutto nello Yucatán. La conquista spagnola cominciò nel 1524 e finì solo nel 1697. I Maya di oggi sono milioni e parlano ancora le loro lingue."
+   ],
+   "story_sources": [
+    "src-v-world-history-encyclopedia-maya-civilization",
+    "src-v-world-history-encyclopedia-maya-government"
+   ],
+   "deep": [
+    {
+     "t": "Re, regine e città rivali",
+     "p": "Ogni grande città maya era sovrana. Il re, l’ajaw, era considerato a metà tra uomo e dio e il potere restava nella famiglia. A Copán la dinastia comincia nel 426 con K’inich Yax K’uk’ Mo’; a Tikal uno dei sovrani più noti è Jasaw Chan K’awiil, dal 682. Governarono anche donne: a Palenque Yohl Ik’nal e Sak K’uk’, a Waka’ la signora K’abel, che portava il titolo di suprema comandante militare. Nel Classico le guerre tra città aumentarono. Gli scavi più recenti mostrano una società meno rigida di quanto si pensasse: tra la corte e i più poveri c’erano molti livelli intermedi."
+    },
+    {
+     "t": "Un universo a tre piani",
+     "p": "Per i Maya il mondo aveva un cielo a tredici livelli, la terra e un mondo sotterraneo a nove, uniti da un grande albero, la ceiba. Il tempo procedeva per cicli: secondo il Popol Vuh, il libro dei K’iche’, dopo tentativi falliti gli dèi fecero gli uomini con il mais. Il rito più comune era il salasso, l’offerta del proprio sangue, compiuto soprattutto dalla famiglia reale. Il sacrificio umano era riservato alle grandi occasioni e colpiva soprattutto i prigionieri. Grotte e cenote, i pozzi naturali dello Yucatán, erano porte verso l’altro mondo e ricevevano offerte."
+    },
+    {
+     "t": "Il gioco della palla",
+     "p": "Due squadre dovevano tenere in gioco una palla e farla passare in un anello di pietra senza usare le mani, colpendola con fianchi, spalle e ginocchia. Non era solo uno sport: richiamava i miti della creazione e poteva finire con un sacrificio. Non sappiamo con certezza se a morire fosse chi perdeva o chi vinceva."
+    },
+    {
+     "t": "Contare il tempo",
+     "p": "Il calendario haab aveva 365 giorni, il tzolk’in 260: insieme tornavano allo stesso punto ogni 52 anni. Per le date più lunghe serviva il Computo lungo, che parte da un giorno dell’agosto 3114 a.C. Il ciclo chiuso nel dicembre 2012 non annunciava la fine del mondo: in una stanza di Xultun, usata da chi calcolava i calendari verso l’800, ci sono date che vanno molto oltre. Tra i pochi libri rimasti, il Codice di Dresda segue i movimenti di Venere."
+    },
+    {
+     "t": "Che cosa accadde alle città",
+     "p": "Palenque fu abbandonata verso l’800, Tikal verso il 900. Non fu un crollo improvviso: il declino delle terre basse durò a lungo e ogni città ebbe la sua storia. Guerre, carestie, cambiamenti dell’ambiente e mancanza di unità politica si sommarono; nessuna causa basta da sola. Non furono gli Spagnoli: quando arrivarono, quelle città erano vuote da secoli. Intanto a nord fiorivano Uxmal e Chichén Itzá."
+    },
+    {
+     "t": "La conquista e i Maya di oggi",
+     "p": "Nel 1524 i K’iche’ furono sconfitti a Utatlán. Nel 1562, a Maní, il frate Diego de Landa fece bruciare libri e immagini sacre; proprio la sua Relación, scritta pochi anni dopo, è oggi una delle fonti principali su quel mondo. Le ultime città indipendenti caddero nel 1697. I Maya di oggi sono più di sei milioni: molti uniscono cattolicesimo e riti antichi, e alcuni custodi dei giorni leggono ancora il tzolk’in."
+    }
+   ],
+   "deep_sources": [
+    "src-v-world-history-encyclopedia-maya-government",
+    "src-v-world-history-encyclopedia-maya-religion",
+    "src-v-world-history-encyclopedia-maya-civilization",
+    "src-v-smithsonian-national-museum-of-the-american-indi-4"
+   ]
   },
   {
    "id": "site-tikal",
@@ -2032,7 +2093,15 @@
      "l": "CC BY-SA 3.0"
     }
    ],
-   "verified_on": "2026-12-22"
+   "verified_on": "2026-12-22",
+   "story": [
+    "La civiltà dell’Indo matura da villaggi agricoli molto più antichi. Le sue città maggiori, Harappa e Mohenjo-daro, potevano avere 40.000–50.000 abitanti ciascuna: strade a griglia, mattoni di misura uguale, bagni e canali di scolo fanno pensare a un progetto deciso prima di costruire.",
+    "Non si conoscono con certezza palazzi, templi o eserciti, quindi non sappiamo chi governasse; l’uniformità delle città suggerisce però un’autorità comune. L’economia si basa su agricoltura, artigianato e commerci che arrivano fino in Mesopotamia, con pesi standard e sigilli in steatite. La scrittura incisa sui sigilli non è ancora stata decifrata.",
+    "Tra il 1900 e il 1500 a.C. circa le città si svuotano. Le cause sono incerte: si pensa a cambiamenti del clima, al prosciugarsi di un fiume e al calo dei commerci. La vecchia teoria di un’invasione ariana che le avrebbe distrutte è oggi screditata."
+   ],
+   "story_sources": [
+    "src-v-world-history-encyclopedia-indus-valley-civiliza"
+   ]
   },
   {
    "id": "civilization-shang",
@@ -2056,7 +2125,8 @@
    "related_entities": [],
    "source_ids": [
     "src-v-encyclopaedia-britannica-shang-dynasty",
-    "src-v-stanford-program-on-international-and-cross-cult"
+    "src-v-stanford-program-on-international-and-cross-cult",
+    "src-v-world-history-encyclopedia-shang-dynasty"
    ],
    "editorial_status": "source-checked",
    "notes": "Verificata il 23/11/2026: Prima dinastia cinese con testimonianze sia documentarie sia archeologiche; datazione corrente circa 1600–1046 a.C. (alcuni studiosi la spostano dalla metà del XVIII alla fine del XII secolo a.C.). Confermati iscrizioni oracolari, bronzi rituali e fondazioni palaziali (Erligang, Anyang).",
@@ -2083,7 +2153,15 @@
      "l": "CC0"
     }
    ],
-   "verified_on": "2026-11-23"
+   "verified_on": "2026-11-23",
+   "story": [
+    "Gli Shang sono la prima dinastia cinese documentata da testi scritti. Secondo la tradizione il fondatore, Tang, rovesciò l’ultimo re degli Xia, un tiranno. Il centro del regno era nel nord della Cina, dove il suolo di loess è fertile e facile da compattare per costruire mura in terra battuta.",
+    "Città come Erligang (Zhengzhou) avevano grandi fonderie di bronzo e officine per la giada e l’osso. Intorno al 1300 a.C. la capitale si spostò a Yin, vicino all’odierna Anyang. Il re faceva da tramite con gli antenati e con gli dèi: sotto Wu Ding, verso il 1250 a.C., le domande rivolte a loro venivano incise su ossa e gusci di tartaruga, i più antichi testi cinesi giunti fino a noi.",
+    "L’ultimo sovrano fu sconfitto nel 1046 a.C. dal re Wu degli Zhou. Scrittura, calendario e culto degli antenati passarono alle dinastie successive."
+   ],
+   "story_sources": [
+    "src-v-world-history-encyclopedia-shang-dynasty"
+   ]
   },
   {
    "id": "civilization-zhou",
@@ -2109,7 +2187,8 @@
    ],
    "source_ids": [
     "src-v-encyclopaedia-britannica-zhou-dynasty",
-    "src-v-world-history-encyclopedia-ancient-chinese-philo"
+    "src-v-world-history-encyclopedia-ancient-chinese-philo",
+    "src-v-world-history-encyclopedia-zhou-dynasty"
    ],
    "editorial_status": "source-checked",
    "notes": "Verificata il 23/11/2026: Confermato 1046–256 a.C.: Zhou occidentali fino al 771 a.C., poi Zhou orientali con il periodo delle Primavere e degli Autunni (770–476) e degli Stati Combattenti (475–221), quando maturano le «cento scuole» di pensiero. Riscontro del 22/12/2026: 1046–256 a.C., Zhou occidentali fino al 771; le «cento scuole» maturano tra Primavere e Autunni e Stati Combattenti.",
@@ -2136,7 +2215,15 @@
      "l": "CC0"
     }
    ],
-   "verified_on": "2026-12-22"
+   "verified_on": "2026-12-22",
+   "story": [
+    "Nel 1046 a.C. il re Wu rovesciò gli Shang. Gli Zhou giustificarono il cambio con il Mandato del Cielo: il potere spetta a chi governa bene, e si può perdere. L’idea resterà alla base della politica cinese per millenni.",
+    "Il re affidava le terre a nobili fedeli, che avevano leggi, tasse ed eserciti propri. Nel 771 a.C. il sovrano fu ucciso e la capitale spostata a est, a Luoyang: da allora l’autorità del re fu sempre più debole. Nei periodi delle Primavere e Autunni e degli Stati Combattenti (circa 481–221 a.C.) i regni si fecero guerra di continuo.",
+    "Proprio in quei secoli difficili nacquero le grandi scuole di pensiero: Confucio, Mozi, Mencio, il taoismo attribuito a Laozi. Lo Stato di Qin eliminò gli Zhou nel 256 a.C. e unificò la Cina pochi decenni dopo."
+   ],
+   "story_sources": [
+    "src-v-world-history-encyclopedia-zhou-dynasty"
+   ]
   },
   {
    "id": "civilization-maurya",
@@ -2160,7 +2247,8 @@
    "related_entities": [],
    "source_ids": [
     "src-v-encyclopaedia-britannica-mauryan-empire",
-    "src-v-the-metropolitan-museum-of-art-mauryan-empire-ca"
+    "src-v-the-metropolitan-museum-of-art-mauryan-empire-ca",
+    "src-v-world-history-encyclopedia-mauryan-empire"
    ],
    "editorial_status": "source-checked",
    "notes": "Verificata il 23/11/2026: Impero con capitale Pataliputra (Patna), circa 321–185 a.C., il primo a comprendere gran parte del subcontinente; Ashoka (circa 273–232 a.C.) fece incidere editti su rocce e pilastri e sostenne il Buddhismo. Inizio corretto da 322 a 321 a.C. come in Britannica e al Met. Tolta una fonte fuori tema.",
@@ -2187,7 +2275,15 @@
      "l": "CC BY-SA 3.0"
     }
    ],
-   "verified_on": "2026-11-23"
+   "verified_on": "2026-11-23",
+   "story": [
+    "Poco dopo la partenza di Alessandro Magno, Chandragupta Maurya conquistò il regno di Magadha e poi gran parte dell’India settentrionale. Nel 305 a.C. ottenne il Punjab da Seleuco, uno dei successori di Alessandro. Lo guidava il consigliere Kautilya, a cui è attribuito l’Arthashastra, un trattato sull’arte di governare.",
+    "Il re controllava esercito, giustizia e amministrazione, con una burocrazia ordinata, una rete di spie e province affidate spesso a principi. Lo Stato aveva il monopolio di monete, miniere, sale e armi.",
+    "Il nipote Ashoka conquistò il Kalinga verso il 260 a.C. Dopo quella guerra promosse il buddhismo e fece incidere i suoi editti su rocce e pilastri. Morto lui, nel 232 a.C., l’impero si frammentò; l’ultimo sovrano fu ucciso da un suo generale nel 185 a.C."
+   ],
+   "story_sources": [
+    "src-v-world-history-encyclopedia-mauryan-empire"
+   ]
   },
   {
    "id": "civilization-han",
@@ -2213,7 +2309,8 @@
    ],
    "source_ids": [
     "src-v-encyclopaedia-britannica-han-dynasty",
-    "src-v-the-metropolitan-museum-of-art-han-dynasty-206-b"
+    "src-v-the-metropolitan-museum-of-art-han-dynasty-206-b",
+    "src-v-world-history-encyclopedia-han-dynasty"
    ],
    "editorial_status": "source-checked",
    "notes": "Verificata il 23/11/2026: Confermati 206 a.C.–220 d.C. (Han occidentali con capitale Chang’an fino al 9/25 d.C., Han orientali con capitale Luoyang), il consolidamento imperiale e i contatti con le «regioni occidentali» dell’Asia centrale sotto l’imperatore Wu.",
@@ -2240,7 +2337,15 @@
      "l": "CC BY-SA 3.0"
     }
    ],
-   "verified_on": "2026-11-23"
+   "verified_on": "2026-11-23",
+   "story": [
+    "Liu Bang, nato contadino, vinse la guerra civile seguita alla caduta dei Qin e divenne imperatore nel 202 a.C. con il nome di Gaozu; le cronologie fanno spesso cominciare gli Han dal 206. Alleggerì le leggi dei Qin e lasciò più autonomia alle regioni.",
+    "L’imperatore Wu (141–87 a.C.) rafforzò invece il centro, fece del confucianesimo la dottrina dello Stato, allargò l’impero verso Corea e Vietnam e aprì i contatti con l’Asia centrale da cui nacque la Via della Seta. Sima Qian scrisse la prima grande storia della Cina. Agli Han si attribuisce anche la fabbricazione della carta, intorno al 105 d.C.",
+    "La dinastia fu interrotta da Wang Mang (9–23 d.C.) e poi restaurata. Nel II secolo lotte di corte, carestie e la rivolta dei Turbanti Gialli (184) la consumarono: nel 220 la Cina si divise in tre regni. Ancora oggi la maggioranza dei cinesi si definisce «Han»."
+   ],
+   "story_sources": [
+    "src-v-world-history-encyclopedia-han-dynasty"
+   ]
   },
   {
    "id": "civilization-gupta",
@@ -2347,7 +2452,15 @@
      "l": "Public domain"
     }
    ],
-   "verified_on": "2026-11-23"
+   "verified_on": "2026-11-23",
+   "story": [
+    "Nel 330 Costantino inaugurò la nuova capitale, Costantinopoli, sul sito dell’antica Bisanzio. La parte orientale dell’Impero romano sopravvisse di quasi mille anni a quella occidentale. I suoi abitanti si consideravano Romani: «bizantino» è un nome dato dagli storici nel Cinquecento.",
+    "Si parlava greco e si era cristiani; l’imperatore aveva un potere assoluto ma doveva governare con giustizia. Giustiniano fece riordinare il diritto romano (529–533) e costruire Santa Sofia (532–537). La città controllava i commerci tra Oriente e Occidente e la sua moneta d’oro era accettata ovunque.",
+    "Dal VII secolo gli Arabi tolsero all’impero vaste regioni. Seguirono la lotta sulle immagini sacre, lo scisma con Roma (1054), la sconfitta di Manzicerta (1071) e il saccheggio dei crociati nel 1204. Ridotto a poco più della capitale, cadde davanti agli Ottomani il 29 maggio 1453."
+   ],
+   "story_sources": [
+    "src-v-world-history-encyclopedia-byzantine-empire"
+   ]
   },
   {
    "id": "civilization-abbasid",
@@ -2372,7 +2485,8 @@
    "source_ids": [
     "src-v-encyclopaedia-britannica-abbasid-caliphate",
     "src-v-smarthistory-the-abbasids-7501258",
-    "src-v-world-history-encyclopedia-islamic-caliphates"
+    "src-v-world-history-encyclopedia-islamic-caliphates",
+    "src-v-world-history-encyclopedia-abbasid-dynasty"
    ],
    "editorial_status": "source-checked",
    "notes": "Verificata il 23/11/2026: Confermati 750–1258: gli Abbasidi rovesciano gli Omayyadi nel 750 e governano fino alla presa mongola di Baghdad nel 1258; la capitale passa da Damasco a Kufa e poi a Baghdad, fondata da al-Mansur nel 762. Dopo il 1258 un califfato abbaside solo nominale continua al Cairo fino al 1517. Riscontro del 22/12/2026: la Casa della Sapienza di Baghdad, dove le opere greche furono tradotte in arabo. Non verificato sulle fonti: le reti commerciali, non trattate negli estratti consultati.",
@@ -2399,7 +2513,15 @@
      "l": "Public domain"
     }
    ],
-   "verified_on": "2026-12-22"
+   "verified_on": "2026-12-22",
+   "story": [
+    "Nel 750 gli Abbasidi rovesciarono gli Omayyadi in nome della famiglia del Profeta. Il califfo al-Mansur fondò una nuova capitale, Baghdad, che diventò una metropoli. Il punto più alto è di solito indicato nel regno di Harun al-Rashid (786–809).",
+    "Nella Casa della Sapienza si traducevano in arabo le opere dei Greci: molte sono arrivate fino a noi anche grazie a questo lavoro. Califfi e corte sostenevano studiosi e artisti.",
+    "L’impero però era troppo grande per restare unito. Già dall’800 nacquero emirati autonomi; le guardie turche presero peso a corte e dal X secolo il potere reale passò ad altri, prima i Buidi e poi i Selgiuchidi (1055). Il califfo restava un’autorità religiosa. Nel 1258 i Mongoli distrussero Baghdad e lo uccisero."
+   ],
+   "story_sources": [
+    "src-v-world-history-encyclopedia-abbasid-dynasty"
+   ]
   },
   {
    "id": "civilization-song",
@@ -2452,7 +2574,15 @@
      "l": "Public domain"
     }
    ],
-   "verified_on": "2026-11-23"
+   "verified_on": "2026-11-23",
+   "story": [
+    "Nel 960 il generale Zhao Kuangyin cominciò a riunificare la Cina dopo mezzo secolo di divisioni. Per evitare nuovi colpi di Stato limitò il potere dei militari e puntò sui funzionari civili. Ai popoli del nord si pagavano tributi annuali in cambio della pace.",
+    "L’economia crebbe come mai prima: agricoltura, carbone, ferro, navi e moneta cartacea. Kaifeng, la capitale, aveva circa un milione di abitanti. Si diffusero caratteri mobili, polvere da sparo e bussola, mentre il neoconfucianesimo rinnovava il pensiero e fioriva la pittura di paesaggio.",
+    "Nel 1125 i Jin invasero il nord e la corte si spostò a sud, a Hangzhou. I Song meridionali restarono ricchi ma esposti: Kublai Khan prese Xiangyang nel 1273 e nel 1279 la battaglia navale di Yamen chiuse la dinastia."
+   ],
+   "story_sources": [
+    "src-v-world-history-encyclopedia-song-dynasty"
+   ]
   },
   {
    "id": "civilization-mali",
@@ -2491,7 +2621,15 @@
      "l": "Public domain"
     }
    ],
-   "verified_on": "2026-11-23"
+   "verified_on": "2026-11-23",
+   "story": [
+    "Sundiata Keita sconfisse il re di Sosso a Krina nel 1235 e riunì sotto di sé i popoli mandinka e l’eredità del Ghana. Un’assemblea lo riconobbe sovrano; la carica di mansa restò alla sua famiglia, spesso tra dispute.",
+    "L’impero controllava il commercio attraverso il Sahara: oro, sale, rame, avorio e schiavi. Con Mansa Musa (1312–1337) il territorio raddoppiò e fu diviso in province. Nel 1324, in viaggio verso la Mecca, distribuì al Cairo tanto oro da farne scendere il prezzo. Tornò con architetti e studiosi, e Timbuctù divenne un centro di moschee e scuole. Nelle campagne sopravvivevano le religioni tradizionali.",
+    "Nel XV secolo guerre di successione, attacchi dei Tuareg e nuove rotte portoghesi indebolirono il Mali. Verso il 1468 il re songhai Sunni Ali ne prese gran parte."
+   ],
+   "story_sources": [
+    "src-v-world-history-encyclopedia-mali-empire"
+   ]
   },
   {
    "id": "civilization-aztec",
@@ -2518,7 +2656,8 @@
    "source_ids": [
     "src-v-encyclopaedia-britannica-tenochtitlan",
     "src-v-encyclopaedia-britannica-aztec-establishment-of",
-    "src-inah-mexica"
+    "src-inah-mexica",
+    "src-v-world-history-encyclopedia-aztec-civilization"
    ],
    "editorial_status": "source-checked",
    "notes": "Verificata il 23/11/2026: Tenochtitlan fondata intorno al 1325 nelle paludi del lago Texcoco; sotto Itzcóatl (1428–1440) l’alleanza con Texcoco e Tlacopan rende i Mexica la potenza dominante del Messico centrale; la città cade nel 1521 per mano di Cortés e dei suoi alleati indigeni.",
@@ -2546,7 +2685,15 @@
      "l": "Public domain"
     }
    ],
-   "verified_on": "2026-11-23"
+   "verified_on": "2026-11-23",
+   "story": [
+    "I Mexica fondarono Tenochtitlan su un’isola del lago Texcoco. Nel 1428, con Texcoco e altri alleati, sconfissero la città dominante, Azcapotzalco. Nacque la Triplice alleanza con Texcoco e Tlacopan, in cui Tenochtitlan prese presto il comando.",
+    "All’inizio del Cinquecento la capitale aveva forse 200.000 abitanti. La nutrivano le chinampas, campi coltivati ricavati nel lago, e i tributi delle città sottomesse. La società andava dai nobili alla gente comune, fino ai servi e agli schiavi. Sul Templo Mayor si onoravano Huitzilopochtli, dio della guerra e del sole, e Tlaloc, dio della pioggia; i sacrifici umani, spesso di prigionieri, facevano parte del culto.",
+    "Nel 1519 arrivò Hernán Cortés. Dopo la rivolta del 1520 e la morte di Montezuma, un lungo assedio e le malattie piegarono la città, che cadde il 13 agosto 1521."
+   ],
+   "story_sources": [
+    "src-v-world-history-encyclopedia-aztec-civilization"
+   ]
   },
   {
    "id": "civilization-inca",
@@ -2603,7 +2750,15 @@
      "l": "Public domain"
     }
    ],
-   "verified_on": "2026-12-22"
+   "verified_on": "2026-12-22",
+   "story": [
+    "Per secoli gli Inca furono solo uno dei popoli della valle di Cusco. Nel 1438 Pachacuti sconfisse i Chanca e cominciò un’espansione rapidissima: in meno di un secolo il Tahuantinsuyo arrivò a circa dieci milioni di sudditi e oltre trenta lingue.",
+    "Al vertice stava il Sapa Inca, con quattro governatori per le quattro regioni. Non c’era moneta: le tasse si pagavano in prodotti e in giornate di lavoro. I conti si tenevano con i quipu, cordicelle annodate, e i corrieri portavano messaggi lungo oltre 40.000 km di strade. Terrazze e magazzini garantivano il cibo; i muri in pietra senza malta resistevano ai terremoti. Il culto principale era quello del Sole, Inti.",
+    "Il vaiolo arrivò prima degli Spagnoli e uccise l’imperatore; seguì la guerra civile tra Huascar e Atahualpa. Pizarro, arrivato nel 1532, ne approfittò: Cusco cadde nel novembre 1533."
+   ],
+   "story_sources": [
+    "src-v-world-history-encyclopedia-inca-civilization"
+   ]
   },
   {
    "id": "civilization-ottoman",
@@ -2657,7 +2812,15 @@
      "l": "Public domain"
     }
    ],
-   "verified_on": "2026-12-22"
+   "verified_on": "2026-12-22",
+   "story": [
+    "Nato intorno al 1299 dal piccolo dominio di Osman in Anatolia, l’impero passò presto nei Balcani. Nel 1453 Maometto II conquistò Costantinopoli e ne fece la capitale. Selim I aggiunse Siria ed Egitto (1516–1517); Solimano (1520–1566) arrivò fino in Ungheria, ma Vienna resistette.",
+    "Accanto al sultano governava il gran visir. Con il devshirme ragazzi cristiani dei Balcani venivano presi, convertiti e addestrati: molti diventavano giannizzeri, la fanteria scelta. L’impero controllava le vie tra Europa e Asia, e l’architetto Sinan riempì Istanbul di moschee.",
+    "Le rotte oceaniche tolsero peso ai commerci ottomani e dal 1699 cominciarono le grandi perdite territoriali. Le riforme dell’Ottocento, le Tanzimat, cercarono di modernizzare lo Stato. Entrato nella Prima guerra mondiale accanto alla Germania, durante la quale fu compiuto il genocidio degli Armeni, l’impero fu sconfitto; il sultanato venne abolito nel 1922."
+   ],
+   "story_sources": [
+    "src-v-world-history-encyclopedia-ottoman-empire"
+   ]
   },
   {
    "id": "civilization-ming",
@@ -2710,7 +2873,15 @@
      "l": "Public domain"
     }
    ],
-   "verified_on": "2026-11-23"
+   "verified_on": "2026-11-23",
+   "story": [
+    "Zhu Yuanzhang, capo di una rivolta contro i Mongoli, nel 1368 si proclamò imperatore con il nome di Hongwu. Accentrò il potere, fece scrivere un nuovo codice e riaprì gli esami per scegliere i funzionari. Nel 1421 la capitale passò a Pechino, dove era nata la Città Proibita.",
+    "Tra il 1405 e il 1433 l’ammiraglio Zheng He guidò sette spedizioni fino all’India, al Golfo Persico e all’Africa orientale. Dal Cinquecento l’argento straniero e le piante americane, come il mais, sostennero commercio e popolazione, che superò forse i 150 milioni. Fiorirono romanzi, teatro e porcellana bianca e blu.",
+    "Dopo il 1582 lotte di corte, guerre costose e carestie logorarono lo Stato. Nel 1644 il ribelle Li Zicheng entrò a Pechino e l’ultimo imperatore si tolse la vita; subito dopo i Manciù presero il potere."
+   ],
+   "story_sources": [
+    "src-v-world-history-encyclopedia-ming-dynasty"
+   ]
   },
   {
    "id": "civilization-mughal",
@@ -2737,7 +2908,9 @@
    "source_ids": [
     "src-v-encyclopaedia-britannica-mughal-dynasty",
     "src-v-encyclopaedia-britannica-mughal-dynasty-timeline",
-    "src-v-victoria-and-albert-museum-the-arts-of-the-mugha"
+    "src-v-victoria-and-albert-museum-the-arts-of-the-mugha",
+    "src-v-the-metropolitan-museum-of-art-the-art-of-the-mu",
+    "src-v-the-metropolitan-museum-of-art-south-asia-160018"
    ],
    "editorial_status": "source-checked",
    "notes": "Verificata il 23/11/2026: Confermati 1526–1857: Babur vince il sultano di Delhi a Panipat nel 1526 e prende Delhi e Agra; l’ultimo imperatore, Bahadur Shah II, viene deposto dopo la rivolta del 1857. Aggiunto il punto sulla mappa ad Agra, prima capitale (poi Fatehpur Sikri, Lahore e Delhi). Riscontro del 22/12/2026: fondazione nel 1526; grande stagione artistica circa 1580–1650; persiano lingua dell’amministrazione e ufficio centrale che raccoglie i rapporti dalle province.",
@@ -2764,7 +2937,16 @@
      "l": "Public domain"
     }
    ],
-   "verified_on": "2026-12-22"
+   "verified_on": "2026-12-22",
+   "story": [
+    "Babur, principe discendente di Timur, partì da Kabul e conquistò Delhi nel 1526. Suo figlio Humayun perse quasi tutto e lo recuperò solo nel 1555 con l’aiuto persiano. Il vero costruttore dell’impero fu Akbar (1556–1605), che lo estese a gran parte dell’India settentrionale e centrale e gli diede un’amministrazione solida.",
+    "Akbar discuteva alla sua corte con musulmani, hindu, jainisti, cristiani, ebrei e zoroastriani. Principi rajput comandavano i suoi eserciti. A Fatehpur Sikri e nelle botteghe reali nacque uno stile che fondeva Persia, India e influssi europei; sotto Shah Jahan sorse il Taj Mahal.",
+    "Nel Seicento l’impero sottomise anche i sultanati del Deccan. Dopo la morte di Aurangzeb (1707) perse forza: i Maratha lo attaccavano, molte province divennero di fatto autonome e la Compagnia britannica delle Indie prese piede. L’ultimo imperatore fu deposto dopo la rivolta del 1857."
+   ],
+   "story_sources": [
+    "src-v-the-metropolitan-museum-of-art-the-art-of-the-mu",
+    "src-v-the-metropolitan-museum-of-art-south-asia-160018"
+   ]
   },
   {
    "id": "civilization-qing",
@@ -2790,7 +2972,9 @@
    ],
    "source_ids": [
     "src-v-encyclopaedia-britannica-qing-dynasty",
-    "src-v-the-metropolitan-museum-of-art-the-qing-dynasty"
+    "src-v-the-metropolitan-museum-of-art-the-qing-dynasty",
+    "src-v-asia-for-educators-columbia-university-the-grand",
+    "src-v-asia-for-educators-columbia-university-china-and"
    ],
    "editorial_status": "source-checked",
    "notes": "Verificata il 23/11/2026: Ultima dinastia imperiale cinese (1644–1911/12): proclamata dai Mancesi nel 1636, prende Pechino nel 1644; finisce con la rivoluzione del 1911 e l’abdicazione dell’ultimo imperatore nel 1912. Aggiunto il punto sulla mappa a Pechino. Riscontro del 22/12/2026: ultima dinastia imperiale, dal 1644, con espansione verso Asia centrale, Tibet e Siberia. Il museo indica la fine nel 1911 (rivoluzione); l’atlante usa il 1912 (abdicazione).",
@@ -2817,7 +3001,16 @@
      "l": "CC BY-SA 3.0"
     }
    ],
-   "verified_on": "2026-12-22"
+   "verified_on": "2026-12-22",
+   "story": [
+    "Nel 1644 i Manciù, venuti dal nord-est, presero Pechino. Governarono con le istituzioni cinesi e allargarono l’impero ad Asia centrale e Tibet. Nel Settecento la Cina era un enorme mercato senza dogane interne, con banche, corporazioni e molto argento che arrivava dall’estero. Dagli anni 1760 il commercio con gli Occidentali fu limitato a Canton.",
+    "I Britannici vendevano oppio per pagare le merci cinesi. Quando la Cina cercò di fermarli fu sconfitta (1839–1842) e dovette firmare trattati che aprivano i porti e sottraevano gli stranieri alla sua giustizia. Intanto la rivolta dei Taiping (1851–1864) sconvolse il paese e spostò il potere militare nelle province.",
+    "Le riforme del 1898 furono bloccate dalla corte, e la rivolta dei Boxer (1899–1901) portò a una nuova invasione straniera. La rivoluzione del 1911 mise fine alla dinastia e a duemila anni di impero."
+   ],
+   "story_sources": [
+    "src-v-asia-for-educators-columbia-university-the-grand",
+    "src-v-asia-for-educators-columbia-university-china-and"
+   ]
   },
   {
    "id": "movement-silk-road",
@@ -3425,7 +3618,8 @@
    "source_ids": [
     "src-v-encyclopaedia-britannica-roman-republic",
     "src-v-encyclopaedia-britannica-ancient-rome-at-a-glanc",
-    "src-v-world-history-encyclopedia-roman-empire"
+    "src-v-world-history-encyclopedia-roman-empire",
+    "src-v-world-history-encyclopedia-roman-republic"
    ],
    "editorial_status": "source-checked",
    "notes": "Verificata il 23/11/2026: Confermati Repubblica 509–27 a.C., Impero dal 27 a.C. e fine dell’Impero d’Occidente nel 476 d.C.; l’Impero d’Oriente prosegue come Impero bizantino. Riscontro del 22/12/2026: fine in Occidente nel 476 con Romolo Augustolo (alcuni storici usano il 480), Impero d’Oriente fino al 1453.",
@@ -3452,7 +3646,16 @@
      "l": "Public domain"
     }
    ],
-   "verified_on": "2026-12-22"
+   "verified_on": "2026-12-22",
+   "story": [
+    "Cacciato l’ultimo re, alla fine del VI secolo a.C., Roma diventa una repubblica guidata da due consoli eletti ogni anno e da un senato che pesa su finanze e politica estera. La plebe ottiene i suoi tribuni nel 494 a.C. e leggi scritte, le Dodici Tavole, nel 450 a.C.",
+    "Entro il 275 a.C. Roma domina la penisola; con le guerre puniche (264–146 a.C.) esce dall’Italia. Le conquiste portano ricchezza ma anche conflitti: falliscono le riforme agrarie dei Gracchi, seguono le guerre civili, Cesare è ucciso nel 44 a.C. Nel 27 a.C. Ottaviano riceve il nome di Augusto e comincia l’Impero, con circa due secoli di relativa pace.",
+    "L’estensione massima è del 117, sotto Traiano. Nel 212 la cittadinanza va a tutti gli uomini liberi. Dopo la crisi del III secolo Diocleziano divide il governo e Costantino concede libertà di culto (313) e fonda Costantinopoli. In Occidente l’ultimo imperatore è deposto nel 476; in Oriente l’Impero dura fino al 1453."
+   ],
+   "story_sources": [
+    "src-v-world-history-encyclopedia-roman-republic",
+    "src-v-world-history-encyclopedia-roman-empire"
+   ]
   },
   {
    "id": "civilization-aksum",
@@ -4944,7 +5147,9 @@
    "source_ids": [
     "src-v-encyclopaedia-britannica-etruscan",
     "src-v-world-history-encyclopedia-etruscan-civilization",
-    "src-unesco-etruscan"
+    "src-unesco-etruscan",
+    "src-v-world-history-encyclopedia-etruscan-trade",
+    "src-v-world-history-encyclopedia-etruscan-religion"
    ],
    "editorial_status": "source-checked",
    "layer": "civilta",
@@ -4979,6 +5184,15 @@
      "a": "Vedi Wikimedia Commons",
      "l": "Public domain"
     }
+   ],
+   "story": [
+    "Gli Etruschi vivevano nell’Italia centrale in città autonome, senza uno Stato comune. La loro ricchezza nasceva dai metalli, soprattutto il ferro dell’Elba lavorato a Populonia. Cerveteri, Tarquinia e Vulci avevano porti dove arrivavano avorio egiziano, ambra del Baltico e ceramica greca.",
+    "Credevano di poter leggere la volontà degli dèi nel volo degli uccelli, nei fulmini e nelle viscere degli animali: molte di queste pratiche passarono ai Romani. Le tombe dipinte, con banchetti e danze, sono una delle fonti migliori sulla loro vita.",
+    "Alleati di Cartagine, fermarono i Greci ad Alalia verso il 540 a.C., ma furono sconfitti a Cuma nel 474 a.C. La perdita dei commerci, gli attacchi di Siracusa e l’avanzata di Roma portarono al declino molte città dal IV secolo a.C."
+   ],
+   "story_sources": [
+    "src-v-world-history-encyclopedia-etruscan-trade",
+    "src-v-world-history-encyclopedia-etruscan-religion"
    ]
   },
   {
@@ -5157,7 +5371,8 @@
    },
    "source_ids": [
     "src-v-the-metropolitan-museum-of-art-the-phoenicians-1",
-    "src-v-encyclopaedia-britannica-tyre"
+    "src-v-encyclopaedia-britannica-tyre",
+    "src-v-world-history-encyclopedia-phoenicia"
    ],
    "editorial_status": "source-checked",
    "layer": "civilta",
@@ -5191,6 +5406,14 @@
      "a": "NMB",
      "l": "CC BY-SA 3.0"
     }
+   ],
+   "story": [
+    "I Fenici non formarono uno Stato unico: erano città indipendenti lungo la costa dell’attuale Libano e delle zone vicine, ciascuna con il suo re. Tiro e Sidone erano le più potenti, Biblo un importante centro religioso.",
+    "Abili costruttori di navi, tra il 1500 e il 332 a.C. fecero da intermediari tra Mesopotamia, Egitto, Cipro e mondo greco. Vendevano vetro, oggetti di lusso e la porpora, il colorante di Tiro da cui viene probabilmente il nome che diedero loro i Greci. Fondarono colonie in tutto il Mediterraneo; la più importante fu Cartagine.",
+    "Il loro alfabeto, fatto di pochi segni per le consonanti, fu adottato dai Greci ed è alla base di molte scritture occidentali. Nel 332 a.C. Alessandro Magno prese Tiro dopo sette mesi di assedio; nel 64 a.C. la regione passò a Roma."
+   ],
+   "story_sources": [
+    "src-v-world-history-encyclopedia-phoenicia"
    ]
   },
   {
@@ -5373,7 +5596,8 @@
    "source_ids": [
     "src-v-encyclopaedia-britannica-carthage",
     "src-v-unesco-world-heritage-centre-archaeological-site",
-    "src-unesco-world-heritage-list"
+    "src-unesco-world-heritage-list",
+    "src-v-world-history-encyclopedia-carthage"
    ],
    "editorial_status": "source-checked",
    "layer": "civilta",
@@ -5407,6 +5631,14 @@
      "a": "damian entwistle",
      "l": "CC BY-SA 2.0"
     }
+   ],
+   "story": [
+    "Secondo la tradizione Cartagine fu fondata verso l’814 a.C. da coloni di Tiro guidati dalla regina Didone, figura forse leggendaria. Il nome significa «città nuova». La posizione, vicino all’odierna Tunisi, permetteva di controllare le rotte del Mediterraneo occidentale.",
+    "Era una repubblica con due magistrati eletti, i suffeti, un senato e un’assemblea di cittadini. Aveva un porto per i commerci e uno per le navi da guerra, e un’agricoltura avanzata: il trattato di Magone, in 28 volumi, era famoso. Tra gli dèi principali c’erano Tanit e Baal-Hammon.",
+    "Dopo le guerre con Siracusa arrivò lo scontro con Roma: tre guerre puniche tra il 264 e il 146 a.C., concluse con la distruzione della città. Rifondata sotto Cesare, Cartagine tornò grande come città romana."
+   ],
+   "story_sources": [
+    "src-v-world-history-encyclopedia-carthage"
    ]
   },
   {
@@ -6078,7 +6310,8 @@
    },
    "source_ids": [
     "src-v-encyclopaedia-britannica-sasanian-dynasty",
-    "src-v-the-metropolitan-museum-of-art-the-sasanian-empi"
+    "src-v-the-metropolitan-museum-of-art-the-sasanian-empi",
+    "src-v-world-history-encyclopedia-sasanian-empire"
    ],
    "editorial_status": "source-checked",
    "layer": "civilta",
@@ -6109,6 +6342,14 @@
      "a": "Marie-Lan Nguyen",
      "l": "Public domain"
     }
+   ],
+   "story": [
+    "Nel 224 Ardashir, signore della Persia propria (Fars), rovesciò i Parti e fondò l’ultimo impero persiano prima dell’islam. Rafforzò il potere centrale e appoggiò lo zoroastrismo come religione dello Stato, ma nell’impero vivevano anche ebrei, cristiani e manichei.",
+    "Per quattro secoli fu il grande rivale di Roma e poi di Bisanzio: nel 260 Shapur I catturò addirittura l’imperatore Valeriano. Cosroe I (531–579) riformò tasse ed esercito e divise il territorio in quattro regioni. Nell’accademia di Gundeshapur si traducevano opere greche e indiane.",
+    "Le lunghe guerre lasciarono l’impero indebolito di fronte agli Arabi. Dopo la sconfitta di Qadisiyya, negli anni 630, cadde in poco tempo; l’ultimo re, Yazdegerd III, morì nel 651. La cultura persiana continuò a segnare il mondo islamico."
+   ],
+   "story_sources": [
+    "src-v-world-history-encyclopedia-sasanian-empire"
    ]
   },
   {
@@ -6339,7 +6580,8 @@
    },
    "source_ids": [
     "src-v-the-metropolitan-museum-of-art-sahel-art-and-emp",
-    "src-v-encyclopaedia-britannica-ghana-historical-west-a"
+    "src-v-encyclopaedia-britannica-ghana-historical-west-a",
+    "src-v-world-history-encyclopedia-ghana-empire"
    ],
    "editorial_status": "source-checked",
    "layer": "civilta",
@@ -6366,6 +6608,14 @@
      "a": "Chloé Capel",
      "l": "CC BY-SA 4.0"
     }
+   ],
+   "story": [
+    "Il Ghana medievale non era dove si trova lo Stato che oggi porta quel nome, ma più a nord-ovest, tra le attuali Mauritania e Mali. Lo fondarono i Soninke; l’inizio è incerto e il massimo splendore va dal IX all’XI secolo. La capitale era probabilmente Koumbi Saleh.",
+    "La ricchezza veniva dal commercio attraverso il Sahara: oro, avorio, rame e schiavi verso nord, sale verso sud. Il re teneva per sé le pepite, lasciava ai mercanti la polvere d’oro e tassava le merci in entrata e in uscita. I sovrani seguivano la religione tradizionale, ma si servivano di funzionari musulmani, che nella capitale avevano il loro quartiere.",
+    "Dopo la crisi legata agli Almoravidi, verso il 1076, siccità, nuove rotte e ribellioni indebolirono il regno. Nel 1240 Sundiata Keita prese l’antica capitale e il Ghana entrò nell’Impero del Mali."
+   ],
+   "story_sources": [
+    "src-v-world-history-encyclopedia-ghana-empire"
    ]
   },
   {
@@ -6984,7 +7234,8 @@
    "source_ids": [
     "src-v-encyclopaedia-britannica-history-of-france-frank",
     "src-v-encyclopaedia-britannica-france-the-partitioning",
-    "src-unesco-world-heritage-list"
+    "src-unesco-world-heritage-list",
+    "src-v-world-history-encyclopedia-franks"
    ],
    "editorial_status": "source-checked",
    "layer": "civilta",
@@ -7015,6 +7266,14 @@
      "a": "CEphoto, Uwe Aranas",
      "l": "CC BY-SA 3.0"
     }
+   ],
+   "story": [
+    "I Franchi erano una confederazione di popoli germanici del basso Reno. Clodoveo (481–511) li unì, conquistò buona parte della Gallia e si convertì al cristianesimo cattolico verso il 496, guadagnando l’appoggio della Chiesa. I suoi eredi, i Merovingi, si divisero più volte il regno.",
+    "Il potere vero passò ai maestri di palazzo. Uno di loro, Carlo Martello, vinse a Poitiers nel 732; suo figlio Pipino depose l’ultimo Merovingio nel 751 con l’appoggio del papa. Carlo Magno, re dal 768, prese il regno longobardo (774), combatté a lungo i Sassoni e fu incoronato imperatore a Roma il giorno di Natale dell’800.",
+    "Alla sua corte rifiorirono scuole e copia dei libri, la «rinascita carolingia». Nell’843 i nipoti divisero l’impero in tre parti: da quella occidentale e da quella orientale si formeranno Francia e Germania."
+   ],
+   "story_sources": [
+    "src-v-world-history-encyclopedia-franks"
    ]
   },
   {
@@ -7090,7 +7349,9 @@
     "src-v-the-metropolitan-museum-of-art-al-andalus-the-ar",
     "src-v-the-metropolitan-museum-of-art-spain-10001200-ar",
     "src-v-world-history-encyclopedia-islamic-caliphates",
-    "src-v-world-history-encyclopedia-taifa"
+    "src-v-world-history-encyclopedia-taifa",
+    "src-v-the-metropolitan-museum-of-art-the-art-of-the-um",
+    "src-v-world-history-encyclopedia-reconquista"
    ],
    "editorial_status": "source-checked",
    "layer": "civilta",
@@ -7123,6 +7384,15 @@
      "a": "Emily Gorman",
      "l": "CC BY-SA 2.5"
     }
+   ],
+   "story": [
+    "Nel 711 un esercito di Arabi e Berberi sbarcò nella penisola iberica e in sette anni la controllò quasi tutta. Dal 756 la governò da Cordova Abd al-Rahman I, scampato alla strage degli Omayyadi. Un suo discendente, Abd al-Rahman III, si proclamò califfo nel 929.",
+    "Cordova divenne uno dei grandi centri culturali del tempo, con biblioteche, scuole e la Grande Moschea; fuori città sorse la residenza di Madinat al-Zahra. Avori intagliati, sete e bronzi ne mostrano il gusto raffinato.",
+    "Nel 1031 il califfato si spezzò in piccoli regni, le taifa. I regni cristiani del nord avanzarono, anche se alleanze e commerci superavano spesso le differenze di religione. Dopo la sconfitta di Las Navas de Tolosa (1212) restò solo Granada, che resistette fino al 1492."
+   ],
+   "story_sources": [
+    "src-v-the-metropolitan-museum-of-art-the-art-of-the-um",
+    "src-v-world-history-encyclopedia-reconquista"
    ]
   },
   {
@@ -7224,6 +7494,14 @@
      "a": "Vyacheslav Argenberg",
      "l": "CC BY 4.0"
     }
+   ],
+   "story": [
+    "Dopo la guerra civile seguita all’uccisione del califfo Uthman, nel 661 Muawiya, governatore della Siria, prese il potere e spostò il centro dell’islam a Damasco. Con lui la carica diventò ereditaria, una novità che molti contestarono. L’uccisione di Husayn, nipote del Profeta, a Karbala nel 680 segnò per sempre il mondo sciita.",
+    "Abd al-Malik (685–705) fece dell’arabo la lingua dell’amministrazione, coniò monete proprie e costruì la Cupola della Roccia a Gerusalemme. L’impero arrivò dalla Spagna all’Asia centrale, ma l’assedio di Costantinopoli del 717 fallì.",
+    "Nuove guerre interne aprirono la strada agli Abbasidi, che vinsero nel 750 sul fiume Zab. Un superstite della famiglia fuggì in Spagna e nel 756 fondò l’emirato di Cordova."
+   ],
+   "story_sources": [
+    "src-v-world-history-encyclopedia-umayyad-dynasty"
    ]
   },
   {
@@ -7435,6 +7713,14 @@
      "a": "Khalidsalewa",
      "l": "CC BY-SA 4.0"
     }
+   ],
+   "story": [
+    "Lungo la costa dell’Africa orientale popolazioni bantu e mercanti arabi e persiani si mescolarono per secoli. Ne nacquero una lingua e una cultura nuove: «swahili» viene dalla parola araba per «costa». I mercanti musulmani cominciarono a stabilirsi in modo permanente dall’VIII secolo.",
+    "C’erano più di trenta città indipendenti, governate da sultani e da famiglie di mercanti; tra le più ricche c’era Kilwa, che coniava monete proprie. Compravano oro, avorio e schiavi dall’interno, compresa la zona di Grande Zimbabwe, e li scambiavano nell’Oceano Indiano con porcellane, seta e vetro. L’islam si diffuse soprattutto dal XII secolo.",
+    "Nel 1498 arrivò Vasco da Gama. Nel secolo seguente i Portoghesi costruirono fortezze, attaccarono le città e deviarono i commerci. Lo swahili è oggi lingua nazionale in Kenya e Tanzania."
+   ],
+   "story_sources": [
+    "src-v-world-history-encyclopedia-swahili-coast"
    ]
   },
   {
@@ -7548,7 +7834,8 @@
    },
    "source_ids": [
     "src-v-the-metropolitan-museum-of-art-tang-dynasty-6189",
-    "src-v-encyclopaedia-britannica-tang-dynasty"
+    "src-v-encyclopaedia-britannica-tang-dynasty",
+    "src-v-world-history-encyclopedia-tang-dynasty"
    ],
    "editorial_status": "source-checked",
    "layer": "civilta",
@@ -7579,6 +7866,14 @@
      "a": "Han Gan",
      "l": "Public domain"
     }
+   ],
+   "story": [
+    "Nel 618 il generale Li Yuan prese il posto della breve dinastia Sui. Con il figlio Taizong (626–649) la Cina ebbe un codice di leggi, un’amministrazione efficiente e una certa tolleranza religiosa. Poco dopo regnò Wu Zetian, l’unica donna della storia cinese a governare come imperatore in nome proprio.",
+    "Sotto Xuanzong (712–756) i funzionari erano scelti per merito, la Via della Seta era sicura e il commercio marittimo cresceva. È l’età d’oro della poesia; si diffondeva la stampa con matrici di legno.",
+    "La rivolta di An Lushan (755–763) devastò il paese e la dinastia non si riprese mai del tutto. Tra persecuzioni dei buddhisti, rivolte e signori della guerra si arrivò alla fine nel 907. Il codice Tang restò un modello anche per Giappone, Corea e Vietnam."
+   ],
+   "story_sources": [
+    "src-v-world-history-encyclopedia-tang-dynasty"
    ]
   },
   {
@@ -7798,7 +8093,8 @@
    "source_ids": [
     "src-v-encyclopaedia-britannica-khmer-empire",
     "src-v-encyclopaedia-britannica-angkor-summary",
-    "src-unesco-world-heritage-list"
+    "src-unesco-world-heritage-list",
+    "src-v-world-history-encyclopedia-khmer-empire"
    ],
    "editorial_status": "source-checked",
    "layer": "civilta",
@@ -7829,6 +8125,14 @@
      "a": "Nesnad (Wikimedia Commons)",
      "l": "Public domain"
     }
+   ],
+   "story": [
+    "Nell’802 Jayavarman II si proclamò sovrano universale: è la data d’inizio dell’impero khmer. Al suo massimo comprendeva gran parte delle attuali Cambogia, Thailandia e Laos e il sud del Vietnam. Il centro era Angkor.",
+    "Grandi bacini e canali regolavano l’acqua e nutrivano una popolazione numerosa. Il regno era diviso in circa 23 province, con funzionari fino ai villaggi e censimenti periodici. Verso il 1122 Suryavarman II cominciò Angkor Wat, il più grande complesso religioso del mondo. Religione hindu, buddhismo e culti locali convivevano.",
+    "I Cham saccheggiarono Angkor nel 1177; Jayavarman VII li respinse e portò l’impero alla massima forza. Poi pesarono l’arrivo di popolazioni thai e il degrado delle opere idrauliche. Nel 1431 il regno di Ayutthaya prese Angkor."
+   ],
+   "story_sources": [
+    "src-v-world-history-encyclopedia-khmer-empire"
    ]
   },
   {
@@ -7903,7 +8207,8 @@
    "source_ids": [
     "src-v-the-metropolitan-museum-of-art-italian-peninsula",
     "src-v-encyclopaedia-britannica-history-of-europe-trade",
-    "src-unesco-world-heritage-list"
+    "src-unesco-world-heritage-list",
+    "src-v-treccani-repubbliche-marinare"
    ],
    "editorial_status": "source-checked",
    "layer": "civilta",
@@ -7928,6 +8233,15 @@
      "a": "Luca Aless",
      "l": "CC BY-SA 4.0"
     }
+   ],
+   "story": [
+    "Tra il 1080 e il 1130 circa molte città dell’Italia centro-settentrionale, che dipendevano dall’imperatore tedesco, cominciarono a governarsi da sole. Nel XII secolo si allargarono conquistando i centri vicini. Sulla costa Amalfi, Pisa, Genova e Venezia costruirono la loro forza su flotte e commerci nel Mediterraneo.",
+    "Federico Barbarossa cercò di riportarle sotto il suo controllo, ma con la pace di Costanza (1183) dovette venire a patti. Commercio e credito arricchirono le città: famiglie di banchieri come i Bardi e i Peruzzi finanziavano affari e artisti come Giotto. Si costruivano cattedrali e palazzi pubblici.",
+    "Dalla metà del Duecento in molte città il potere passò a un signore. Nel 1346 crollarono le banche fiorentine e nel 1347–1349 la peste uccise forse metà della popolazione. Venezia e Genova restarono repubbliche molto più a lungo."
+   ],
+   "story_sources": [
+    "src-v-the-metropolitan-museum-of-art-italian-peninsula",
+    "src-v-treccani-repubbliche-marinare"
    ]
   },
   {
@@ -8366,7 +8680,8 @@
     "src-v-encyclopaedia-britannica-kongo-historical-kingdo",
     "src-v-the-metropolitan-museum-of-art-central-africa-14",
     "src-unesco-world-heritage-list",
-    "src-v-the-history-files-kingdoms-of-central-africa"
+    "src-v-the-history-files-kingdoms-of-central-africa",
+    "src-v-world-history-encyclopedia-kingdom-of-kongo"
    ],
    "editorial_status": "source-checked",
    "layer": "civilta",
@@ -8397,6 +8712,14 @@
      "a": "Robert Benard",
      "l": "Public domain"
     }
+   ],
+   "story": [
+    "Alla fine del Trecento alcuni principati dell’Africa centro-occidentale si unirono sotto un solo re, con capitale Mbanza Kongo. Il regno, tra le attuali Repubblica Democratica del Congo e Angola, superò forse i due milioni di abitanti. Il sovrano nominava i governatori e riceveva tributi; si usavano come moneta le conchiglie nzimbu.",
+    "I Portoghesi arrivarono intorno al 1482. La corte si convertì al cristianesimo, che mise radici sotto Afonso I (1506–1543). Intanto cresceva la tratta degli schiavi, che alimentò guerre e deteriorò i rapporti.",
+    "Invasioni e guerre civili indebolirono il regno; la sconfitta di Mbwila contro i Portoghesi, nel 1665, fu il punto di svolta. Dall’inizio del Settecento non era più uno Stato davvero unito e indipendente, anche se il titolo di re sopravvisse fino al Novecento."
+   ],
+   "story_sources": [
+    "src-v-world-history-encyclopedia-kingdom-of-kongo"
    ]
   },
   {
@@ -8419,7 +8742,8 @@
    "source_ids": [
     "src-v-encyclopaedia-britannica-delhi-sultanate",
     "src-v-encyclopaedia-britannica-slave-mamluk-dynasty",
-    "src-v-smarthistory-the-qutb-complex-and-early-sultanat"
+    "src-v-smarthistory-the-qutb-complex-and-early-sultanat",
+    "src-v-world-history-encyclopedia-tughlaq-dynasty"
    ],
    "editorial_status": "source-checked",
    "layer": "civilta",
@@ -8450,6 +8774,14 @@
      "a": "Dennis G. Jarvis",
      "l": "CC BY-SA 2.0"
     }
+   ],
+   "story": [
+    "Conquistata alla fine del XII secolo da generali venuti dall’Afghanistan, Delhi fu per tre secoli la capitale di cinque dinastie musulmane, dai Mamelucchi ai Lodi. Tra i sovrani ci fu anche una donna, Raziya (1236–1240).",
+    "Con i Khalji (1290–1320) il sultanato si spinse fino all’India meridionale. Muhammad bin Tughluq (1325–1351) governò il territorio più esteso, ma le sue riforme fallirono: spostò la capitale a Daulatabad, introdusse monete di rame di valore convenzionale e alzò le tasse. Le rivolte si moltiplicarono.",
+    "Nel 1398 Timur saccheggiò Delhi e il sultanato si ridusse a poco più dei dintorni della città. Si riprese in parte, finché nel 1526 Babur sconfisse l’ultimo dei Lodi e fondò l’Impero moghul."
+   ],
+   "story_sources": [
+    "src-v-world-history-encyclopedia-tughlaq-dynasty"
    ]
   },
   {
@@ -9727,7 +10059,9 @@
    },
    "source_ids": [
     "src-v-encyclopaedia-britannica-viceroyalty-of-new-spai",
-    "src-unesco-world-heritage-list"
+    "src-unesco-world-heritage-list",
+    "src-v-world-history-encyclopedia-colonial-government-i",
+    "src-v-world-history-encyclopedia-the-silver-of-the-con"
    ],
    "editorial_status": "source-checked",
    "layer": "civilta",
@@ -9752,6 +10086,15 @@
      "a": "Windrain",
      "l": "CC BY-SA 4.0"
     }
+   ],
+   "story": [
+    "Il vicereame fu creato nel 1535, dopo la conquista del Messico. Comprendeva anche America centrale, Antille, parte dell’attuale sud degli Stati Uniti e, più tardi, le Filippine. Il viceré rappresentava il re; accanto a lui le audiencias, tribunali con poteri di governo, ne limitavano l’autorità, e da Madrid vigilava il Consiglio delle Indie. La Corona controllava anche la Chiesa.",
+    "L’argento era la ricchezza principale: le miniere di Zacatecas (1547–1548) e Guanajuato (1550) funzionavano con il lavoro imposto alle comunità indigene e con quello degli schiavi africani, oltre 100.000 tra il 1521 e il 1650. Dal 1565 i galeoni di Manila portavano l’argento in Asia.",
+    "Tutto quell’argento fece salire i prezzi in Europa e legò tra loro i mercati di tre continenti. Il vicereame finì nel 1821 con l’indipendenza del Messico."
+   ],
+   "story_sources": [
+    "src-v-world-history-encyclopedia-colonial-government-i",
+    "src-v-world-history-encyclopedia-the-silver-of-the-con"
    ]
   },
   {
@@ -10182,7 +10525,9 @@
    "source_ids": [
     "src-v-encyclopaedia-britannica-india-government-of-ind",
     "src-v-encyclopaedia-britannica-partition-of-india",
-    "src-v-uk-parliament-government-of-the-raj-18581914"
+    "src-v-uk-parliament-government-of-the-raj-18581914",
+    "src-v-world-history-encyclopedia-sepoy-mutiny",
+    "src-v-world-history-encyclopedia-indian-princely-state"
    ],
    "editorial_status": "source-checked",
    "layer": "civilta",
@@ -10213,6 +10558,15 @@
      "a": "Vedi Wikimedia Commons",
      "l": "Public domain"
     }
+   ],
+   "story": [
+    "Nel maggio 1857 i soldati indiani della Compagnia delle Indie si ribellarono a Meerut e presero Delhi. Pesavano paghe basse, tasse, principi spodestati e il timore per le proprie tradizioni. La rivolta fu domata nel 1858 con molte più vittime indiane che britanniche; subito dopo la Corona tolse l’India alla Compagnia.",
+    "Il Raj non governava tutto direttamente. Circa due quinti del territorio restavano a centinaia di stati di principi indiani, legati da trattati e senza politica estera propria. Nel 1877 la regina Vittoria fu proclamata imperatrice d’India. Nel 1885 nacque il Congresso nazionale indiano, che diventerà la voce del movimento per l’indipendenza.",
+    "Dopo la Prima guerra mondiale il malcontento crebbe e Londra non seppe rispondere. Nell’agosto 1947 l’India britannica fu divisa in due Stati indipendenti, India e Pakistan; alcuni territori, come il Kashmir, sono contesi ancora oggi."
+   ],
+   "story_sources": [
+    "src-v-world-history-encyclopedia-sepoy-mutiny",
+    "src-v-world-history-encyclopedia-indian-princely-state"
    ]
   },
   {
@@ -13781,6 +14135,14 @@
      "a": "Autore sconosciuto",
      "l": "Public domain"
     }
+   ],
+   "story": [
+    "Nel sud della Mesopotamia, la terra dei Sumeri, alcuni villaggi diventarono città vere e proprie. Uruk fu la più grande: tra il 4100 e il 3000 a.C. circa fu il principale centro di commercio e amministrazione, e i suoi oggetti si trovano in tutta la Mesopotamia e perfino in Egitto.",
+    "La città aveva due grandi quartieri sacri, uno dedicato ad Anu e uno, l’Eanna, alla dea Inanna. Per gestire scorte e lavoratori servivano strumenti nuovi: ciotole prodotte in serie, sigilli a cilindro per firmare e segnare la proprietà e, verso la fine del IV millennio, la scrittura.",
+    "Uruk è anche la città di Gilgamesh, il re protagonista di uno dei più antichi poemi conosciuti. Perse importanza dopo il 1750 a.C. circa, ma restò abitata ancora per molti secoli."
+   ],
+   "story_sources": [
+    "src-v-world-history-encyclopedia-uruk-the-first-great"
    ]
   },
   {
@@ -14105,6 +14467,14 @@
      "a": "Sayf al-Vâhidî",
      "l": "Public domain"
     }
+   ],
+   "story": [
+    "Temujin riunì le tribù nomadi della steppa e nel 1206 un’assemblea lo proclamò Gengis Khan. La sua cavalleria, armata di archi compositi, attaccò la Cina del nord e distrusse il ricco impero di Corasmia, con Bukhara e Samarcanda. Alla violenza verso chi resisteva si univa un uso abile della diplomazia.",
+    "I successori presero Kiev (1240) e arrivarono in Europa centrale, che si salvò anche per la morte del gran khan Ögödei. L’impero aveva leggi, censimenti, una capitale, Karakorum, e lo yam, una rete di stazioni per i messaggeri.",
+    "Dopo il 1260 si divise in quattro grandi regni; in Cina Kublai fondò la dinastia Yuan e completò la conquista nel 1279. Lungo le vie mongole viaggiarono mercanti come Marco Polo, tecniche come la stampa e la polvere da sparo, e anche la peste. I Ming cacciarono i Mongoli dalla Cina nel 1368."
+   ],
+   "story_sources": [
+    "src-v-world-history-encyclopedia-mongol-empire"
    ]
   },
   {
@@ -14904,7 +15274,15 @@
     }
    ],
    "notes": "Verificata il 23/11/2026: Confermati il passaggio dei Dardanelli nella primavera del 334 a.C., la conquista dell’impero persiano e la morte a Babilonia il 13 giugno 323 a.C. Punto sulla mappa spostato da un centro generico a Babilonia. Riscontro del 22/12/2026: Granico 334, Isso 333, Gaugamela 331 a.C.; inizio del periodo ellenistico alla sua morte nel 323 a.C.",
-   "verified_on": "2026-12-22"
+   "verified_on": "2026-12-22",
+   "story": [
+    "Alessandro, educato da Aristotele, diventò re di Macedonia nel 336 a.C., a vent’anni. Suo padre Filippo II aveva già sottomesso le città greche. Nel 334 passò in Asia e vinse i Persiani al Granico, a Isso (333) e a Gaugamela (331); in mezzo prese Tiro e l’Egitto, dove fondò Alessandria.",
+    "Nel 330 a.C. Persepoli bruciò e Dario III fu ucciso. Alessandro proseguì in Asia centrale e fino all’Indo, dove i soldati, esausti, rifiutarono di andare oltre. Rispettava i popoli che collaboravano e reprimeva con durezza chi si ribellava; adottò usi persiani e nel 324 organizzò a Susa matrimoni tra Macedoni e donne persiane, tra il malumore dei suoi.",
+    "Morì a Babilonia nel 323 a.C., a 32 anni. I generali si divisero l’impero: ai Tolomei toccò l’Egitto, a Seleuco gran parte dell’Asia. La lingua e la cultura greca si diffusero fino all’India."
+   ],
+   "story_sources": [
+    "src-v-world-history-encyclopedia-alexander-the-great"
+   ]
   },
   {
    "id": "event-ashoka-edicts",
@@ -17127,7 +17505,8 @@
    },
    "source_ids": [
     "src-v-world-history-encyclopedia-greek-colonization",
-    "src-v-the-metropolitan-museum-of-art-ancient-greece-10"
+    "src-v-the-metropolitan-museum-of-art-ancient-greece-10",
+    "src-v-world-history-encyclopedia-ancient-greece"
    ],
    "editorial_status": "source-checked",
    "layer": "eventi",
@@ -17157,6 +17536,14 @@
      "a": "Rattiane",
      "l": "Public domain"
     }
+   ],
+   "story": [
+    "Dopo la caduta dei palazzi micenei la Grecia attraversò secoli di cui sappiamo poco. Dall’800 a.C. circa la ripresa prese una forma nuova: la polis, una comunità di cittadini con il suo territorio, i suoi culti e le sue leggi.",
+    "Il paese è montuoso e la terra coltivabile scarsa: molti Greci cercarono fortuna per mare. Fondarono città sulle isole, sulle coste dell’Anatolia e in tutto il Mediterraneo, compresa l’Italia meridionale. Ogni colonia era indipendente, ma manteneva lingua, dèi e feste comuni, come i Giochi olimpici.",
+    "In questi secoli, l’età arcaica, si diffusero anche le monete e l’alfabeto preso dai Fenici. Le poleis non si unirono mai in uno Stato: la rivalità tra loro, soprattutto tra Atene e Sparta, segnerà l’età classica."
+   ],
+   "story_sources": [
+    "src-v-world-history-encyclopedia-ancient-greece"
    ]
   },
   {
@@ -17233,7 +17620,9 @@
    "source_ids": [
     "src-v-encyclopaedia-britannica-parthenon-summary",
     "src-v-world-history-encyclopedia-athens-timeline",
-    "src-unesco-world-heritage-list"
+    "src-unesco-world-heritage-list",
+    "src-v-world-history-encyclopedia-athenian-democracy",
+    "src-v-world-history-encyclopedia-ancient-greece"
    ],
    "editorial_status": "source-checked",
    "layer": "eventi",
@@ -17263,6 +17652,15 @@
      "a": "Lawrence Alma-Tadema",
      "l": "Public domain"
     }
+   ],
+   "story": [
+    "Dopo le vittorie sui Persiani a Maratona (490 a.C.), Salamina (480) e Platea (479), Atene divenne la città più influente della Grecia. Pericle guidò la sua stagione più brillante e fece costruire il Partenone (447–432 a.C.).",
+    "I cittadini decidevano di persona: l’assemblea votava leggi, guerre e trattati per alzata di mano; un consiglio di 500 estratti a sorte ne preparava i lavori; circa 6.000 giurati formavano i tribunali. Era però la democrazia di una minoranza: donne, schiavi e stranieri residenti ne erano esclusi.",
+    "Negli stessi anni lavoravano Socrate, gli storici e i grandi autori di teatro. La lunga guerra del Peloponneso contro Sparta (431–404 a.C.) finì con la sconfitta di Atene; la democrazia, sospesa più volte, fu ristabilita nel 403 a.C."
+   ],
+   "story_sources": [
+    "src-v-world-history-encyclopedia-athenian-democracy",
+    "src-v-world-history-encyclopedia-ancient-greece"
    ]
   },
   {
@@ -31951,7 +32349,8 @@
    "url": "https://www.worldhistory.org/article/2049/the-silver-of-the-conquistadors/",
    "source_type": "encyclopedia",
    "supports": [
-    "event-potosi-silver"
+    "event-potosi-silver",
+    "state-new-spain"
    ],
    "notes": "Fonte specifica usata nella verifica del 19 novembre 2026."
   },
@@ -33738,7 +34137,8 @@
    "url": "https://www.worldhistory.org/Abbasid_Dynasty/",
    "source_type": "encyclopedia",
    "supports": [
-    "event-battle-of-talas"
+    "event-battle-of-talas",
+    "civilization-abbasid"
    ],
    "notes": "Fonte specifica usata nella verifica del 19/11/2026."
   },
@@ -34656,7 +35056,8 @@
    "url": "https://www.worldhistory.org/article/2017/colonial-government-in-the-spanish-empire/",
    "source_type": "encyclopedia",
    "supports": [
-    "state-viceroyalty-peru"
+    "state-viceroyalty-peru",
+    "state-new-spain"
    ],
    "notes": "Fonte specifica usata nella verifica del 19/11/2026."
   },
@@ -35706,7 +36107,8 @@
    "url": "https://www.worldhistory.org/Sepoy_Mutiny/",
    "source_type": "encyclopedia",
    "supports": [
-    "event-indian-rebellion-1857"
+    "event-indian-rebellion-1857",
+    "state-british-raj"
    ],
    "notes": "Fonte specifica usata nella verifica del 19/11/2026."
   },
@@ -39136,7 +39538,8 @@
    "url": "https://www.worldhistory.org/Shang_Dynasty/",
    "source_type": "encyclopedia",
    "supports": [
-    "event-shang-oracle"
+    "event-shang-oracle",
+    "civilization-shang"
    ],
    "notes": "Fonte specifica usata nella verifica del 23/11/2026."
   },
@@ -46952,6 +47355,337 @@
     "event-covid19"
    ],
    "notes": "Fonte aggiunta come riscontro indipendente il 22/12/2026."
+  },
+  {
+   "id": "src-v-world-history-encyclopedia-ancient-egypt",
+   "institution": "World History Encyclopedia",
+   "title": "Ancient Egypt",
+   "url": "https://www.worldhistory.org/egypt/",
+   "source_type": "encyclopedia",
+   "supports": [
+    "state-ancient-egypt"
+   ],
+   "notes": "Fonte usata per i testi di approfondimento (22/12/2026)."
+  },
+  {
+   "id": "src-v-world-history-encyclopedia-maya-civilization",
+   "institution": "World History Encyclopedia",
+   "title": "Maya Civilization",
+   "url": "https://www.worldhistory.org/Maya_Civilization/",
+   "source_type": "encyclopedia",
+   "supports": [
+    "culture-maya"
+   ],
+   "notes": "Fonte usata per i testi di approfondimento (22/12/2026)."
+  },
+  {
+   "id": "src-v-world-history-encyclopedia-maya-government",
+   "institution": "World History Encyclopedia",
+   "title": "Maya Government",
+   "url": "https://www.worldhistory.org/Maya_Government/",
+   "source_type": "encyclopedia",
+   "supports": [
+    "culture-maya"
+   ],
+   "notes": "Fonte usata per i testi di approfondimento (22/12/2026)."
+  },
+  {
+   "id": "src-v-world-history-encyclopedia-phoenicia",
+   "institution": "World History Encyclopedia",
+   "title": "Phoenicia",
+   "url": "https://www.worldhistory.org/phoenicia/",
+   "source_type": "encyclopedia",
+   "supports": [
+    "culture-phoenician"
+   ],
+   "notes": "Fonte usata per i testi di approfondimento (22/12/2026)."
+  },
+  {
+   "id": "src-v-world-history-encyclopedia-zhou-dynasty",
+   "institution": "World History Encyclopedia",
+   "title": "Zhou Dynasty",
+   "url": "https://www.worldhistory.org/Zhou_Dynasty/",
+   "source_type": "encyclopedia",
+   "supports": [
+    "civilization-zhou"
+   ],
+   "notes": "Fonte usata per i testi di approfondimento (22/12/2026)."
+  },
+  {
+   "id": "src-v-world-history-encyclopedia-etruscan-trade",
+   "institution": "World History Encyclopedia",
+   "title": "Etruscan Trade",
+   "url": "https://www.worldhistory.org/article/1014/etruscan-trade/",
+   "source_type": "encyclopedia",
+   "supports": [
+    "culture-etruscan"
+   ],
+   "notes": "Fonte usata per i testi di approfondimento (22/12/2026)."
+  },
+  {
+   "id": "src-v-world-history-encyclopedia-etruscan-religion",
+   "institution": "World History Encyclopedia",
+   "title": "Etruscan Religion",
+   "url": "https://www.worldhistory.org/Etruscan_Religion/",
+   "source_type": "encyclopedia",
+   "supports": [
+    "culture-etruscan"
+   ],
+   "notes": "Fonte usata per i testi di approfondimento (22/12/2026)."
+  },
+  {
+   "id": "src-v-world-history-encyclopedia-carthage",
+   "institution": "World History Encyclopedia",
+   "title": "Carthage",
+   "url": "https://www.worldhistory.org/carthage/",
+   "source_type": "encyclopedia",
+   "supports": [
+    "state-carthage"
+   ],
+   "notes": "Fonte usata per i testi di approfondimento (22/12/2026)."
+  },
+  {
+   "id": "src-v-world-history-encyclopedia-roman-republic",
+   "institution": "World History Encyclopedia",
+   "title": "Roman Republic",
+   "url": "https://www.worldhistory.org/Roman_Republic/",
+   "source_type": "encyclopedia",
+   "supports": [
+    "civilization-rome"
+   ],
+   "notes": "Fonte usata per i testi di approfondimento (22/12/2026)."
+  },
+  {
+   "id": "src-v-world-history-encyclopedia-mauryan-empire",
+   "institution": "World History Encyclopedia",
+   "title": "Mauryan Empire",
+   "url": "https://www.worldhistory.org/Mauryan_Empire/",
+   "source_type": "encyclopedia",
+   "supports": [
+    "civilization-maurya"
+   ],
+   "notes": "Fonte usata per i testi di approfondimento (22/12/2026)."
+  },
+  {
+   "id": "src-v-world-history-encyclopedia-han-dynasty",
+   "institution": "World History Encyclopedia",
+   "title": "Han Dynasty",
+   "url": "https://www.worldhistory.org/Han_Dynasty/",
+   "source_type": "encyclopedia",
+   "supports": [
+    "civilization-han"
+   ],
+   "notes": "Fonte usata per i testi di approfondimento (22/12/2026)."
+  },
+  {
+   "id": "src-v-world-history-encyclopedia-sasanian-empire",
+   "institution": "World History Encyclopedia",
+   "title": "Sasanian Empire",
+   "url": "https://www.worldhistory.org/Sasanian_Empire/",
+   "source_type": "encyclopedia",
+   "supports": [
+    "empire-sasanian"
+   ],
+   "notes": "Fonte usata per i testi di approfondimento (22/12/2026)."
+  },
+  {
+   "id": "src-v-world-history-encyclopedia-ghana-empire",
+   "institution": "World History Encyclopedia",
+   "title": "Ghana Empire",
+   "url": "https://www.worldhistory.org/Ghana_Empire/",
+   "source_type": "encyclopedia",
+   "supports": [
+    "empire-ghana"
+   ],
+   "notes": "Fonte usata per i testi di approfondimento (22/12/2026)."
+  },
+  {
+   "id": "src-v-world-history-encyclopedia-franks",
+   "institution": "World History Encyclopedia",
+   "title": "Franks",
+   "url": "https://www.worldhistory.org/Franks/",
+   "source_type": "encyclopedia",
+   "supports": [
+    "state-frankish-carolingian"
+   ],
+   "notes": "Fonte usata per i testi di approfondimento (22/12/2026)."
+  },
+  {
+   "id": "src-v-world-history-encyclopedia-tang-dynasty",
+   "institution": "World History Encyclopedia",
+   "title": "Tang Dynasty",
+   "url": "https://www.worldhistory.org/Tang_Dynasty/",
+   "source_type": "encyclopedia",
+   "supports": [
+    "state-dynasty-tang"
+   ],
+   "notes": "Fonte usata per i testi di approfondimento (22/12/2026)."
+  },
+  {
+   "id": "src-v-the-metropolitan-museum-of-art-the-art-of-the-um",
+   "institution": "The Metropolitan Museum of Art",
+   "title": "The Art of the Umayyad Period in Spain (711–1031)",
+   "url": "https://www.metmuseum.org/toah/hd/sumay/hd_sumay.htm",
+   "source_type": "museum_or_educational",
+   "supports": [
+    "state-al-andalus"
+   ],
+   "notes": "Fonte usata per i testi di approfondimento (22/12/2026)."
+  },
+  {
+   "id": "src-v-world-history-encyclopedia-reconquista",
+   "institution": "World History Encyclopedia",
+   "title": "Reconquista",
+   "url": "https://www.worldhistory.org/Reconquista/",
+   "source_type": "encyclopedia",
+   "supports": [
+    "state-al-andalus"
+   ],
+   "notes": "Fonte usata per i testi di approfondimento (22/12/2026)."
+  },
+  {
+   "id": "src-v-world-history-encyclopedia-khmer-empire",
+   "institution": "World History Encyclopedia",
+   "title": "Khmer Empire",
+   "url": "https://www.worldhistory.org/Khmer_Empire/",
+   "source_type": "encyclopedia",
+   "supports": [
+    "empire-khmer-angkor"
+   ],
+   "notes": "Fonte usata per i testi di approfondimento (22/12/2026)."
+  },
+  {
+   "id": "src-v-treccani-repubbliche-marinare",
+   "institution": "Treccani",
+   "title": "Repubbliche marinare",
+   "url": "https://www.treccani.it/enciclopedia/repubbliche-marinare_(Dizionario-di-Storia)/",
+   "source_type": "encyclopedia",
+   "supports": [
+    "movement-italian-communes"
+   ],
+   "notes": "Fonte usata per i testi di approfondimento (22/12/2026)."
+  },
+  {
+   "id": "src-v-world-history-encyclopedia-tughlaq-dynasty",
+   "institution": "World History Encyclopedia",
+   "title": "Tughlaq Dynasty",
+   "url": "https://www.worldhistory.org/Tughlaq_Dynasty/",
+   "source_type": "encyclopedia",
+   "supports": [
+    "state-delhi-sultanate"
+   ],
+   "notes": "Fonte usata per i testi di approfondimento (22/12/2026)."
+  },
+  {
+   "id": "src-v-world-history-encyclopedia-aztec-civilization",
+   "institution": "World History Encyclopedia",
+   "title": "Aztec Civilization",
+   "url": "https://www.worldhistory.org/Aztec_Civilization/",
+   "source_type": "encyclopedia",
+   "supports": [
+    "civilization-aztec"
+   ],
+   "notes": "Fonte usata per i testi di approfondimento (22/12/2026)."
+  },
+  {
+   "id": "src-v-world-history-encyclopedia-kingdom-of-kongo",
+   "institution": "World History Encyclopedia",
+   "title": "Kingdom of Kongo",
+   "url": "https://www.worldhistory.org/Kingdom_of_Kongo/",
+   "source_type": "encyclopedia",
+   "supports": [
+    "state-kongo-kingdom"
+   ],
+   "notes": "Fonte usata per i testi di approfondimento (22/12/2026)."
+  },
+  {
+   "id": "src-v-the-metropolitan-museum-of-art-the-art-of-the-mu",
+   "institution": "The Metropolitan Museum of Art",
+   "title": "The Art of the Mughals before 1600",
+   "url": "https://www.metmuseum.org/toah/hd/mugh/hd_mugh.htm",
+   "source_type": "museum_or_educational",
+   "supports": [
+    "civilization-mughal"
+   ],
+   "notes": "Fonte usata per i testi di approfondimento (22/12/2026)."
+  },
+  {
+   "id": "src-v-the-metropolitan-museum-of-art-south-asia-160018",
+   "institution": "The Metropolitan Museum of Art",
+   "title": "South Asia, 1600–1800 A.D.",
+   "url": "https://www.metmuseum.org/toah/ht/09/ssa.html",
+   "source_type": "museum_or_educational",
+   "supports": [
+    "civilization-mughal"
+   ],
+   "notes": "Fonte usata per i testi di approfondimento (22/12/2026)."
+  },
+  {
+   "id": "src-v-asia-for-educators-columbia-university-the-grand",
+   "institution": "Asia for Educators, Columbia University",
+   "title": "The Grandeur of the Qing: Economy",
+   "url": "https://afe.easia.columbia.edu/qing/economy.html",
+   "source_type": "encyclopedia",
+   "supports": [
+    "civilization-qing"
+   ],
+   "notes": "Fonte usata per i testi di approfondimento (22/12/2026)."
+  },
+  {
+   "id": "src-v-asia-for-educators-columbia-university-china-and",
+   "institution": "Asia for Educators, Columbia University",
+   "title": "China and the West: Imperialism, Opium, and Self-Strengthening",
+   "url": "http://afe.easia.columbia.edu/main_pop/kpct/kp_imperialism.htm",
+   "source_type": "encyclopedia",
+   "supports": [
+    "civilization-qing"
+   ],
+   "notes": "Fonte usata per i testi di approfondimento (22/12/2026)."
+  },
+  {
+   "id": "src-v-world-history-encyclopedia-indian-princely-state",
+   "institution": "World History Encyclopedia",
+   "title": "Indian Princely States",
+   "url": "https://www.worldhistory.org/Indian_Princely_States/",
+   "source_type": "encyclopedia",
+   "supports": [
+    "state-british-raj"
+   ],
+   "notes": "Fonte usata per i testi di approfondimento (22/12/2026)."
+  },
+  {
+   "id": "src-v-world-history-encyclopedia-ancient-greece",
+   "institution": "World History Encyclopedia",
+   "title": "Ancient Greece",
+   "url": "https://www.worldhistory.org/greece/&v=20220323/",
+   "source_type": "encyclopedia",
+   "supports": [
+    "event-greek-colonization",
+    "event-classical-athens"
+   ],
+   "notes": "Fonte usata per i testi di approfondimento (22/12/2026)."
+  },
+  {
+   "id": "src-v-world-history-encyclopedia-athenian-democracy",
+   "institution": "World History Encyclopedia",
+   "title": "Athenian Democracy",
+   "url": "https://www.worldhistory.org/Athenian_Democracy/",
+   "source_type": "encyclopedia",
+   "supports": [
+    "event-classical-athens"
+   ],
+   "notes": "Fonte usata per i testi di approfondimento (22/12/2026)."
+  },
+  {
+   "id": "src-v-world-history-encyclopedia-maya-religion",
+   "institution": "World History Encyclopedia",
+   "title": "Maya Religion",
+   "url": "https://www.worldhistory.org/Maya_Religion/",
+   "source_type": "encyclopedia",
+   "supports": [
+    "culture-maya"
+   ],
+   "notes": "Fonte usata per i testi di approfondimento (22/12/2026)."
   }
  ],
  "editorial_notes": [
@@ -46975,7 +47709,8 @@
   "Voce nuova della v0.71 (tecnologie e idee), con fonti specifiche.",
   "v0.74 storia contemporanea: 31 voci dal 1901 al 2026 in tutte le aree del mondo",
   "v0.75 storia contemporanea (secondo blocco): voce nuova con fonti verificate il 25/11/2026",
-  "v0.80: attestazioni tecniche verificate e seconda fonte indipendente per le voci principali"
+  "v0.80: attestazioni tecniche verificate e seconda fonte indipendente per le voci principali",
+  "v0.81: secondo livello di lettura per 40 voci principali e primo affondo (Maya)"
  ],
  "technology_domains": [
   {

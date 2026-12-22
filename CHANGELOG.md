@@ -1,5 +1,17 @@
 # Registro delle versioni
 
+## v0.81 · 22 dicembre 2026
+
+- **Livelli di lettura nelle schede** (idea di Luca: zoom storico per livelli successivi). La sintesi resta il primo sguardo; «Continua a leggere» apre un testo da libro di storia (113–159 parole); «Affondi» apre i temi di approfondimento. Un livello aperto resta aperto passando a un'altra voce.
+  - Secondo livello per **40 voci**: le 35 civiltà e Stati di rilevanza 1, più Uruk, le poleis greche, Atene classica, l'Impero mongolo e Alessandro Magno.
+  - Primo **affondo: i Maya**, con sei temi. Gli altri testi seguiranno a blocchi.
+  - Testi scritti sulle fonti indicate nella scheda (30 fonti nuove); generatore in `tools/testi/`. La ricerca trova anche le parole dei testi lunghi.
+- **Pagina iniziale** (`#inizio`): ricerca al centro e tre ingressi, Mappa, Mosaico e **Sorprendimi** (in valutazione). Il titolo in alto riporta qui.
+- **Scheda**: testo e foto prima dei pulsanti; note e fonti chiuse in «Fonti e verifica»; un solo carattere per i titoletti.
+- **PC**: con la scheda aperta la barra del tempo sta sotto la mappa e non copre la scheda; la mappa resta visibile mentre si legge.
+- **Telefono**: in Esplora mappa a tutta larghezza (circa 20% più grande) e istruzioni in una riga.
+- Controllo nuovo in `build.py` (nessun testo lungo senza fonti) e test T68.
+
 ## v0.80 · 22 dicembre 2026
 
 - **Vista Tecnologia verificata**: tutte le 38 attestazioni hanno ora almeno due fonti (prima 32 ne avevano una sola) e una nota con l'esito. Tolta la fonte Wikipedia della bussola, sostituita da tre fonti; data della bussola riportata ad affidabilità media.

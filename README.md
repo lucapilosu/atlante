@@ -41,4 +41,6 @@ Coordinate e aree sono indicative: le aree storiche sono ricostruzioni approssim
 
 L’atlante copre la storia mondiale in 13 aree, dal Neolitico a oggi, con approfondimenti su Sardegna, Maya e Yucatán, Rapa Nui e Italia. Tutte le 580 voci e le 38 attestazioni tecniche hanno almeno una fonte specifica; dalla v0.80 le 127 voci più importanti (`relevance` 1) e tutte le attestazioni tecniche hanno fonti di almeno due editori diversi. In qualche caso la seconda fonte è un comunicato o una scheda sullo stesso studio: la nota lo dice. Il campo `notes` riporta che cosa è stato riscontrato, dove le fonti non concordano e che cosa resta da verificare.
 
+Livelli di lettura: `summary` (sintesi), `story` (testo da libro di storia, con `story_sources`) e `deep` (affondi per temi, con `deep_sources`). I testi si generano con `tools/testi/`.
+
 Campi principali: `editorial_status` (`source-checked` o `deep-dive-sourced`), `verified_on`, `layer`, `relevance` (1–3), `world_area` e, se c’è, `focus`. Strumenti e registri delle verifiche: `tools/verifica/`.

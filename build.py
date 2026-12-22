@@ -47,6 +47,16 @@ def controlla(db):
         if len(v.get("images") or []) > 3:
             errori.append(f"{v['id']}: più di 3 immagini")
 
+        # v0.81 · livelli di lettura: ogni testo lungo deve avere le sue fonti
+        for k in ("story", "deep"):
+            if v.get(k) and not v.get(k + "_sources"):
+                errori.append(f"{v['id']}: testo «{k}» senza fonti")
+            for f in v.get(k + "_sources") or []:
+                if f not in (v.get("source_ids") or []):
+                    errori.append(f"{v['id']}: fonte di «{k}» non collegata alla voce: {f}")
+        if any(not isinstance(p, str) or not p.strip() for p in v.get("story") or []):
+            errori.append(f"{v['id']}: paragrafo vuoto")
+
     # v0.47 · vista Tecnologia: ogni attestazione deve avere ambito, area, anni e fonti valide
     ambiti = {d["id"] for d in db.get("technology_domains", [])}
     aree = {"Europa", "Asia", "Africa", "Americhe", "Oceania"}
