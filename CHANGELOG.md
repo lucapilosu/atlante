@@ -1,5 +1,16 @@
 # Registro delle versioni
 
+## v0.82 · 22 dicembre 2026
+
+Segnalazioni di Luca dalla prova sul telefono.
+
+- **Storia di un luogo, toccando un punto acceso**: dopo «Storia di un luogo» un tocco sopra un punto della mappa veniva ignorato, e tenere premuto su un punto non apriva la storia. Ora funzionano entrambi.
+- **Tocco impreciso**: se c'è una voce a pochi pixel si usa il suo luogo (a mappa intera un pixel del telefono vale circa 100 km, e le isole erano difficili da centrare).
+- **Epoca intera**: terzo periodo nella scheda («Medioevo», «Antichità»…). Con la storia aperta, i pulsanti delle epoche mostrano tutta l'epoca e non solo l'anno 1000 ± 50.
+- **Niente vicolo cieco**: se intorno a quell'anno non c'è nulla, la scheda lo dice e propone le voci più vicine, prima e dopo.
+- **«Sorprendimi» sempre visibile** sulla mappa di Esplora, accanto a «Storia di un luogo»: prima era solo nella pagina iniziale.
+- Test nuovo T69.
+
 ## v0.81 · 22 dicembre 2026
 
 - **Livelli di lettura nelle schede** (idea di Luca: zoom storico per livelli successivi). La sintesi resta il primo sguardo; «Continua a leggere» apre un testo da libro di storia (113–159 parole); «Affondi» apre i temi di approfondimento. Un livello aperto resta aperto passando a un'altra voce.

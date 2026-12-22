@@ -594,6 +594,41 @@ async def run_device(pw, name, ctx_kwargs, mobile):
         goToView('esplora');await w(300);return {f1:f1.length,slide,again,noFrom:!/tav-from/.test(css)}}""")
     ok66 = t66["f1"] > 0 and t66["slide"] == 0 and t66["again"] == 0 and t66["noFrom"]
     R.check("T66", "Mosaico: le tessere nuove sfumano al loro posto senza scivolare dall'angolo, e solo la prima volta (andando avanti e indietro restano ferme)", ok66, f"{t66}")
+    # T69 v0.82: storia di un luogo su Rapa Nui (segnalazione di Luca): tocco impreciso agganciato, epoca intera dal pulsante, niente vicolo cieco intorno all'anno 1000; Sorprendimi visibile in Esplora
+    t69 = await p.evaluate("""async()=>{const w=ms=>new Promise(r=>setTimeout(r,ms)),o={},D=()=>document.getElementById('detail').innerText,vis=e=>!!e&&e.getClientRects().length>0;
+        location.hash='#esplora';await w(300);closeDetail({instant:true});document.getElementById('zoomReset').click();await w(300);
+        o.btn=vis(document.getElementById('surpriseBtn'))&&vis(document.getElementById('placeBtn'));
+        const [ux,uy]=geoXY(-109.35,-27.12),m=worldSvg.getScreenCTM(),x=ux*m.a+m.e,y=uy*m.d+m.f;
+        openPlaceStory(x+4,y+3);await w(200);o.snap=kmBetween(placeCtx.lat,placeCtx.lon,-27.12,-109.35)<60;
+        document.querySelector('#epochNavigator [data-period=medieval]').click();await w(250);
+        o.year=chosenYear;o.epoch=placeCtx.mode==='epoca'&&D().includes('Medioevo')&&document.querySelectorAll('#detail .place-row').length>0&&/Rapa Nui/.test(D());
+        document.querySelector('[data-place-mode=anno]').click();await w(150);
+        o.near=/non ha voci per questo luogo/.test(D())&&document.querySelectorAll('#detail .place-near .place-row').length>0;
+        document.querySelector('#detail .place-more[data-place-mode=epoca]').click();await w(150);o.back=placeCtx.mode==='epoca';
+        chosenYear=1500;renderAll();document.querySelector('[data-place-mode=anno]').click();await w(150);o.y1500=document.querySelectorAll('#detail .place-epoch .place-row').length>0&&!document.querySelector('.place-near');
+        o.wide=document.documentElement.scrollWidth-document.documentElement.clientWidth;closeDetail({instant:true});
+        document.getElementById('surpriseBtn').click();await w(500);o.sur=!!selected&&detailOpen;closeDetail({instant:true});return o}""")
+    # tocco e pressione lunga proprio sopra un punto acceso (prima il punto si prendeva il gesto e la storia non si apriva)
+    pin = "()=>{const [x,y]=geoXY(-109.35,-27.12),m=worldSvg.getScreenCTM();return [x*m.a+m.e,y*m.d+m.f]}"
+    await p.evaluate("()=>{chosenYear=1500;renderAll();document.getElementById('zoomReset').click();document.querySelector('.mapstage').scrollIntoView({block:'center'})}"); await p.wait_for_timeout(700)
+    await p.evaluate("()=>document.getElementById('placeBtn').click()"); await p.wait_for_timeout(200)
+    x, y = await p.evaluate(pin)
+    if mobile: await p.touchscreen.tap(x, y)
+    else: await p.mouse.click(x, y)
+    await p.wait_for_timeout(500)
+    t69["onPin"] = await p.evaluate("()=>!!placeCtx&&kmBetween(placeCtx.lat,placeCtx.lon,-27.12,-109.35)<60&&(document.getElementById('mapPointPopup')?.hidden??true)")
+    t69["hold"] = True
+    if mobile:
+        await p.evaluate("()=>{closeDetail({instant:true});document.querySelector('.mapstage').scrollIntoView({block:'center'})}"); await p.wait_for_timeout(600)
+        x, y = await p.evaluate(pin); cdp = await ctx.new_cdp_session(p)
+        await cdp.send("Input.dispatchTouchEvent", {"type": "touchStart", "touchPoints": [{"x": x, "y": y}]}); await p.wait_for_timeout(750)
+        await cdp.send("Input.dispatchTouchEvent", {"type": "touchEnd", "touchPoints": []}); await p.wait_for_timeout(500)
+        t69["hold"] = await p.evaluate("()=>!!placeCtx&&(document.getElementById('mapPointPopup')?.hidden??true)")
+    await p.evaluate("()=>closeDetail({instant:true})")
+    t69["ok"] = t69["onPin"] and t69["hold"]
+    R.check("T69", "Storia di un luogo: tocco vicino agganciato (Rapa Nui), il pulsante dell'epoca mostra tutta l'epoca, se intorno all'anno non c'è niente indica le voci più vicine; «Sorprendimi» anche in Esplora",
+            all(t69[k] for k in ("btn","snap","epoch","near","back","y1500","sur","ok")) and t69["wide"] <= 1, f"{t69}")
+
     # T68 v0.81: pagina iniziale con tre ingressi, «Sorprendimi», livelli di lettura con fonti, «Fonti e verifica» chiuso, pulsanti dopo il testo, barra del tempo che non copre la scheda
     await p.evaluate("()=>{closeDetail({instant:true});location.hash='#inizio'}"); await p.wait_for_timeout(400)
     t68 = await p.evaluate("""async()=>{const vis=e=>!!e&&e.getClientRects().length>0,w=ms=>new Promise(r=>setTimeout(r,ms)),o={};
